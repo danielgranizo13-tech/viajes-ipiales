@@ -32,5 +32,5 @@ app.use((err,req,res,next)=>{
  const invalid=err.name==='ZodError'||err.name==='MulterError'||err.status===400||err.status===413;
  res.status(invalid?400:500).json({message:invalid?'Verifica los datos y el tamaño de la foto.':'No se pudo completar la solicitud.'});
 });
-const port=Number(process.env.PORT||8080),host=live?'0.0.0.0':'127.0.0.1';const server=app.listen(port,host,()=>{console.log(`✓ Viajes Ipiales corriendo en http://${host}:${port}`);console.log('Base de datos: SQLite ('+dir+'/viajes.sqlite)');});
+const port=Number(process.env.PORT||8080),host=live?'0.0.0.0':'127.0.0.1';const server=app.listen(port,host,()=>{console.log(`✓ Viajes Ipiales v2 corriendo en http://${host}:${port}`);console.log('Base de datos: SQLite ('+dir+'/viajes.sqlite)');console.log('Frontend compilado con nuevos cambios en formulario');});
 process.on('SIGTERM',()=>server.close(()=>db.close()));
