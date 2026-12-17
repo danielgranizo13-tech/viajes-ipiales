@@ -32,5 +32,5 @@ app.use((err,req,res,next)=>{
  const invalid=err.name==='ZodError'||err.name==='MulterError'||err.status===400||err.status===413;
  res.status(invalid?400:500).json({message:invalid?'Verifica los datos y el tamaño de la foto.':'No se pudo completar la solicitud.'});
 });
-const server=app.listen(Number(process.env.PORT||8080),live?'0.0.0.0':'127.0.0.1',()=>console.log('Viajes Ipiales listo'));
+const server=app.listen(Number(process.env.PORT||8080),live?'0.0.0.0':'127.0.0.1',()=>console.log('✓ Viajes Ipiales corriendo en puerto',process.env.PORT||8080));
 process.on('SIGTERM',()=>server.close(()=>db.close()));
