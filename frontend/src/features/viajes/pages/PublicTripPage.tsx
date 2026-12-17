@@ -444,7 +444,7 @@ export default function PublicTripPage() {
               <small aria-live="polite" className={normalizePlate(plate) ? "field-success" : "field-error"}>
                 {normalizePlate(plate)
                   ? `Se guardará en sistema como: ${normalizePlate(plate)}`
-                  : "Ingresa 3 letras y 3 o 4 números."
+                  : "Ingresa 3 letras y 3 o 4 números."}
               </small>
             )}
             <button className="button primary" disabled={busy || !normalizePlate(plate)}>{busy ? "Buscando turno…" : "Buscar turno"}</button>
