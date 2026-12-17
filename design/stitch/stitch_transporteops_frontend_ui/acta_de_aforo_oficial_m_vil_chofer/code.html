@@ -1,0 +1,414 @@
+<!DOCTYPE html>
+
+<html lang="es"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" name="viewport"/><meta content="mobile_stack" name="shell-type"/><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@500&amp;display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{width:100vw;margin:0;padding:0;}body{overscroll-behavior:none;}.pb-safe{padding-bottom:env(safe-area-inset-bottom,0px);}.pt-safe{padding-top:env(safe-area-inset-top,0px);}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { colors: { "on-primary": "#ffffff", "on-tertiary": "#ffffff", "surface-container-highest": "#d3e4fe", "error-container": "#ffdad6", "on-surface-variant": "#44474c", "tertiary-fixed": "#dce1ff", "outline-variant": "#c5c6cd", "on-secondary": "#ffffff", "on-secondary-container": "#fefcff", "on-secondary-fixed": "#00174b", "on-tertiary-container": "#6780d3", "tertiary-container": "#00164e", "on-primary-fixed": "#0e1c2f", "on-background": "#0b1c30", "surface-container-lowest": "#ffffff", "tertiary-fixed-dim": "#b6c4ff", "on-error-container": "#93000a", "secondary-fixed-dim": "#b4c5ff", "surface-container-high": "#dce9ff", "primary-container": "#0e1c2f", "on-surface": "#0b1c30", "tertiary": "#000000", "inverse-on-surface": "#eaf1ff", "inverse-primary": "#bac7e1", "primary": "#000000", "on-secondary-fixed-variant": "#003ea8", "surface-variant": "#d3e4fe", "secondary-container": "#316bf3", "surface-container": "#e5eeff", "surface-bright": "#f8f9ff", "primary-fixed": "#d6e3fe", "surface-dim": "#cbdbf5", "on-tertiary-fixed-variant": "#264191", "error": "#ba1a1a", "surface": "#f8f9ff", "on-primary-container": "#77849c", "secondary-fixed": "#dbe1ff", "secondary": "#0051d5", "on-error": "#ffffff", "primary-fixed-dim": "#bac7e1", "outline": "#75777d", "on-primary-fixed-variant": "#3a475c", "inverse-surface": "#213145", "on-tertiary-fixed": "#00164e", "surface-container-low": "#eff4ff", "background": "#f8f9ff", "surface-tint": "#525f75" }, borderRadius: { "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px" }, spacing: { "space-xl": "2rem", "space-xs": "0.25rem", "space-2xl": "3rem", "margin": "1rem", "space-md": "1rem", "space-lg": "1.5rem", "space-sm": "0.5rem", "gutter": "1rem", "margin-desktop": "2rem", "gutter-desktop": "1.5rem" }, fontFamily: { "headline-lg-mobile": ["Inter"], "body-md": ["Inter"], "headline-xl": ["Inter"], "title-sm": ["Inter"], "title-md": ["Inter"], "headline-lg": ["Inter"], "body-lg": ["Inter"], "headline-xl-mobile": ["Inter"], "data-mono": ["JetBrains Mono"], "label-md": ["Inter"], "label-lg": ["Inter"], "label-sm": ["Inter"], "body-sm": ["Inter"] }, fontSize: { "headline-lg-mobile": ["20px", { "lineHeight": "28px", "fontWeight": "600" }], "body-md": ["14px", { "lineHeight": "20px", "fontWeight": "400" }], "headline-xl": ["36px", { "lineHeight": "44px", "letterSpacing": "-0.02em", "fontWeight": "700" }], "title-sm": ["16px", { "lineHeight": "22px", "fontWeight": "600" }], "title-md": ["18px", { "lineHeight": "24px", "fontWeight": "600" }], "headline-lg": ["24px", { "lineHeight": "32px", "letterSpacing": "-0.01em", "fontWeight": "600" }], "body-lg": ["16px", { "lineHeight": "24px", "fontWeight": "400" }], "headline-xl-mobile": ["28px", { "lineHeight": "36px", "letterSpacing": "-0.01em", "fontWeight": "700" }], "data-mono": ["13px", { "lineHeight": "18px", "fontWeight": "500" }], "label-md": ["12px", { "lineHeight": "16px", "letterSpacing": "0.02em", "fontWeight": "600" }], "label-lg": ["14px", { "lineHeight": "20px", "fontWeight": "500" }], "label-sm": ["11px", { "lineHeight": "14px", "letterSpacing": "0.04em", "fontWeight": "700" }], "body-sm": ["12px", { "lineHeight": "16px", "fontWeight": "400" }] } } } };</script><style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head><body class="bg-surface font-body-md text-on-surface antialiased flex flex-col min-h-screen"><header class="fixed top-0 w-full z-50 pt-safe bg-surface/90 backdrop-blur-xl shadow-[0_1px_8px_rgba(0,0,0,0.04)]"><div class="h-16 px-margin flex items-center justify-between gap-space-sm"><div class="flex items-center gap-space-xs"><button aria-label="Volver" class="min-h-[44px] min-w-[44px] flex items-center justify-center text-on-surface hover:text-secondary transition-colors" onclick="history.back()" type="button"><span class="material-symbols-outlined text-[24px]">arrow_back</span></button><div class="flex flex-col"><h1 class="font-title-sm text-title-sm text-on-surface leading-tight truncate">Acta De Aforo Oficial</h1><div class="flex items-center gap-1.5 mt-0.5"><span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-[#dcfce7] text-[#15803d] font-label-sm text-label-sm font-semibold tracking-wide uppercase"><span class="w-1.5 h-1.5 rounded-full bg-[#15803d]"></span>Levante Autorizado</span></div></div></div><div class="flex items-center gap-space-xs"><button aria-label="Ayuda de despacho" class="min-h-[44px] min-w-[44px] flex items-center justify-center text-on-surface-variant hover:text-on-surface transition-colors" type="button"><span class="material-symbols-outlined text-[22px]">support_agent</span></button><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center shrink-0"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></div></header><main class="flex flex-col relative w-full pt-16 pb-36 px-margin bg-surface"><div class="flex flex-col w-full gap-space-md">
+<!-- Toast Notificación Copiado -->
+<div class="fixed top-20 left-1/2 -translate-x-1/2 z-50 px-space-md py-space-xs rounded-full bg-primary-container text-inverse-on-surface shadow-md font-label-md text-label-md flex items-center gap-space-xs transition-all duration-300 opacity-0 pointer-events-none translate-y-[-8px]" id="copy-toast">
+<span class="material-symbols-outlined text-[18px] text-[#22c55e]">check_circle</span>
+<span>Código CSV copiado al portapapeles</span>
+</div>
+<!-- Estado Offline / Disponibilidad en Cabina -->
+<div class="flex items-center justify-between px-space-md py-space-xs rounded-xl bg-surface-container-low shadow-sm">
+<div class="flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-secondary text-[18px]">cloud_done</span>
+<span class="font-label-md text-label-md text-on-surface">Disponible sin conexión en dispositivo</span>
+</div>
+<span class="font-data-mono text-body-sm text-on-surface-variant font-medium">MODO CABINA</span>
+</div>
+<!-- 1. Cabecera de Estado Operativo: Tarjeta Verde Esmeralda -->
+<section class="rounded-xl p-space-md bg-gradient-to-br from-[#065f46] via-[#047857] to-[#0f766e] text-on-primary shadow-sm flex flex-col gap-space-sm relative overflow-hidden">
+<div class="flex items-center justify-between">
+<span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-[#ecfdf5] text-[#047857] font-label-sm text-label-sm font-bold tracking-wider uppercase shadow-sm">
+<span class="material-symbols-outlined text-[15px]">verified</span>
+        LEVANTE AUTORIZADO
+      </span>
+<span class="font-label-sm text-label-sm text-[#d1fae5] flex items-center gap-1">
+<span class="w-2 h-2 rounded-full bg-[#34d399] animate-pulse"></span>
+        CANAL VERDE
+      </span>
+</div>
+<div class="flex flex-col gap-0.5">
+<h2 class="font-headline-lg-mobile text-headline-lg-mobile font-bold tracking-tight text-white">
+        Aforo Físico Binacional Conforme
+      </h2>
+<p class="font-body-sm text-body-sm text-[#a7f3d0]">
+        Tránsito Binacional • CEBAF Huaquillas (EC) – Tumbes (PE)
+      </p>
+</div>
+<!-- Metadatos Clave en Cabecera -->
+<div class="rounded-lg p-space-sm bg-black/20 flex flex-col gap-1.5 backdrop-blur-sm">
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-label-sm text-[#d1fae5]">Acta Oficial N°</span>
+<span class="font-data-mono text-body-sm font-bold text-white tracking-wide">ACT-BIN-2025-08491-AF</span>
+</div>
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-label-sm text-[#d1fae5]">Expediente Aduanero</span>
+<span class="font-data-mono text-body-sm font-semibold text-white">T8K-910-ECPE</span>
+</div>
+</div>
+<!-- CSV de Validación con Botón de Copiado Rápido -->
+<div class="flex items-center justify-between p-space-sm rounded-lg bg-black/30">
+<div class="flex flex-col min-w-0">
+<span class="font-label-sm text-label-sm text-[#a7f3d0]">Código Seguro de Verificación (CSV)</span>
+<span class="font-data-mono text-body-sm text-white font-bold truncate" id="csv-code">CSV-CAN-9849204-A8F1</span>
+</div>
+<button aria-label="Copiar código CSV" class="min-h-[44px] min-w-[44px] px-space-xs rounded-lg bg-white/15 hover:bg-white/25 active:bg-white/30 text-white flex items-center justify-center gap-1 transition-colors" onclick="copyCsvCode()" type="button">
+<span class="material-symbols-outlined text-[18px]">content_copy</span>
+<span class="font-label-sm text-label-sm">Copiar</span>
+</button>
+</div>
+<!-- Sello de Doble Firma Binacional -->
+<div class="grid grid-cols-2 gap-space-xs pt-1">
+<div class="flex items-center gap-1.5 p-space-xs rounded-lg bg-white/10">
+<span class="material-symbols-outlined text-[18px] text-[#86efac]">task_alt</span>
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm font-bold leading-tight">SENAE Ecuador</span>
+<span class="font-label-sm text-label-sm text-[#bbf7d0]">Validado ✓</span>
+</div>
+</div>
+<div class="flex items-center gap-1.5 p-space-xs rounded-lg bg-white/10">
+<span class="material-symbols-outlined text-[18px] text-[#86efac]">task_alt</span>
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm font-bold leading-tight">SUNAT Perú</span>
+<span class="font-label-sm text-label-sm text-[#bbf7d0]">Validado ✓</span>
+</div>
+</div>
+</div>
+</section>
+<!-- 2. Tarjeta QR de Control en Cabina (Pase Rápido de Fiscalización) -->
+<section class="rounded-xl p-space-md bg-surface-container-lowest shadow-sm flex flex-col items-center text-center gap-space-sm">
+<div class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-secondary-fixed text-on-secondary-fixed font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-[16px]">verified_user</span>
+      Válido Tránsito Andino • Decisión 399
+    </div>
+<div class="flex flex-col gap-0.5">
+<h3 class="font-title-sm text-title-sm text-on-surface">Pase Rápido de Fiscalización</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant max-w-[280px]">
+        Muestra este código al fiscalizador aduanero o policía en garita de control.
+      </p>
+</div>
+<!-- Contenedor QR con Alto Contraste -->
+<div class="p-space-sm bg-surface-container-lowest rounded-xl shadow-md my-1 relative group">
+<div class="w-48 h-48 bg-white p-2 flex items-center justify-center rounded-lg">
+<svg class="w-full h-full text-primary" fill="currentColor" viewbox="0 0 160 160">
+<!-- Esquinas QR Simulación Alta Definición -->
+<rect fill="#000" height="40" rx="3" width="40" x="10" y="10"></rect>
+<rect fill="#fff" height="28" width="28" x="16" y="16"></rect>
+<rect fill="#000" height="16" width="16" x="22" y="22"></rect>
+<rect fill="#000" height="40" rx="3" width="40" x="110" y="10"></rect>
+<rect fill="#fff" height="28" width="28" x="116" y="16"></rect>
+<rect fill="#000" height="16" width="16" x="122" y="22"></rect>
+<rect fill="#000" height="40" rx="3" width="40" x="10" y="110"></rect>
+<rect fill="#fff" height="28" width="28" x="16" y="116"></rect>
+<rect fill="#000" height="16" width="16" x="22" y="122"></rect>
+<!-- Cuadrícula / Matriz Datos Falsa Robusta -->
+<rect fill="#000" height="8" width="8" x="60" y="15"></rect>
+<rect fill="#000" height="16" width="8" x="76" y="15"></rect>
+<rect fill="#000" height="8" width="8" x="92" y="15"></rect>
+<rect fill="#000" height="8" width="16" x="60" y="32"></rect>
+<rect fill="#000" height="8" width="16" x="84" y="32"></rect>
+<rect fill="#000" height="8" width="8" x="15" y="60"></rect>
+<rect fill="#000" height="8" width="16" x="32" y="60"></rect>
+<rect fill="#000" height="8" width="16" x="15" y="76"></rect>
+<rect fill="#000" height="16" width="8" x="38" y="84"></rect>
+<rect fill="#0051d5" height="40" rx="4" width="40" x="60" y="60"></rect>
+<path d="M72 80l6 6 12-14" fill="none" stroke="#ffffff" stroke-linecap="round" stroke-linejoin="round" stroke-width="4"></path>
+<rect fill="#000" height="8" width="16" x="110" y="60"></rect>
+<rect fill="#000" height="16" width="16" x="134" y="60"></rect>
+<rect fill="#000" height="8" width="16" x="118" y="76"></rect>
+<rect fill="#000" height="8" width="8" x="110" y="92"></rect>
+<rect fill="#000" height="16" width="16" x="126" y="92"></rect>
+<rect fill="#000" height="16" width="8" x="60" y="110"></rect>
+<rect fill="#000" height="8" width="16" x="76" y="118"></rect>
+<rect fill="#000" height="16" width="16" x="68" y="134"></rect>
+<rect fill="#000" height="16" width="8" x="92" y="126"></rect>
+<rect fill="#000" height="8" width="16" x="110" y="118"></rect>
+<rect fill="#000" height="24" width="16" x="134" y="118"></rect>
+<rect fill="#000" height="8" width="16" x="110" y="134"></rect>
+</svg>
+</div>
+</div>
+<!-- Botón Ampliar QR -->
+<button class="w-full min-h-[44px] px-space-md py-space-xs rounded-lg bg-surface-container-high text-on-surface hover:bg-surface-variant font-label-lg text-label-lg flex items-center justify-center gap-space-xs transition-colors" onclick="openQrModal()" type="button">
+<span class="material-symbols-outlined text-[20px]">fullscreen</span>
+<span>Ampliar QR en Pantalla Completa</span>
+</button>
+</section>
+<!-- 3. Resumen Operativo Conductor & Unidad -->
+<section class="rounded-xl p-space-md bg-surface-container-lowest shadow-sm flex flex-col gap-space-sm">
+<div class="flex items-center justify-between pb-1">
+<div class="flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-secondary text-[22px]">local_shipping</span>
+<h3 class="font-title-sm text-title-sm text-on-surface">Unidad y Conductor</h3>
+</div>
+<span class="font-data-mono text-body-sm text-on-surface-variant">MIC/DTA-2025-08491</span>
+</div>
+<!-- Conductor Asignado -->
+<div class="p-space-sm rounded-lg bg-surface-container-low flex items-center gap-space-sm">
+<div class="w-10 h-10 rounded-full bg-secondary-container text-on-secondary flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-[22px]">badge</span>
+</div>
+<div class="flex flex-col min-w-0">
+<span class="font-label-sm text-label-sm text-on-surface-variant">Conductor Habilitado</span>
+<span class="font-title-sm text-title-sm text-on-surface truncate">Mario Guamán Ch.</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Licencia Binacional A-IIIc / Tipo E</span>
+</div>
+</div>
+<!-- Placas y Vehículo -->
+<div class="grid grid-cols-2 gap-space-xs">
+<div class="p-space-sm rounded-lg bg-surface-container-low flex flex-col gap-1">
+<span class="font-label-sm text-label-sm text-on-surface-variant">Tracto (Perú)</span>
+<span class="font-data-mono text-title-sm text-on-surface font-bold">T8K-910</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant truncate">Volvo FH 540 6x4</span>
+</div>
+<div class="p-space-sm rounded-lg bg-surface-container-low flex flex-col gap-1">
+<span class="font-label-sm text-label-sm text-on-surface-variant">Semirremolque</span>
+<span class="font-data-mono text-title-sm text-on-surface font-bold">R8B-992</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant truncate">Furgón Frigorífico</span>
+</div>
+</div>
+<!-- Métricas Clave de la Carga -->
+<div class="grid grid-cols-3 gap-space-xs pt-1">
+<div class="p-space-xs rounded-lg bg-surface-container-low flex flex-col items-center text-center">
+<span class="material-symbols-outlined text-[20px] text-secondary">inventory_2</span>
+<span class="font-data-mono text-body-md font-bold text-on-surface mt-1">1,080</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Cajas Banano</span>
+</div>
+<div class="p-space-xs rounded-lg bg-surface-container-low flex flex-col items-center text-center">
+<span class="material-symbols-outlined text-[20px] text-[#0284c7]">device_thermostat</span>
+<span class="font-data-mono text-body-md font-bold text-[#0284c7] mt-1">+13.2 °C</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Termógrafo OK</span>
+</div>
+<div class="p-space-xs rounded-lg bg-surface-container-low flex flex-col items-center text-center">
+<span class="material-symbols-outlined text-[20px] text-[#15803d]">scale</span>
+<span class="font-data-mono text-body-md font-bold text-on-surface mt-1">42,180 kg</span>
+<span class="font-label-sm text-label-sm text-[#15803d]">Báscula +0.2%</span>
+</div>
+</div>
+</section>
+<!-- 4. Precinto Satelital y Control de Sellos -->
+<section class="rounded-xl p-space-md bg-surface-container-lowest shadow-sm flex flex-col gap-space-sm">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-secondary text-[22px]">gavel</span>
+<h3 class="font-title-sm text-title-sm text-on-surface">Precinto Electrónico Aduanero</h3>
+</div>
+<span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-[#dcfce7] text-[#15803d] font-label-sm text-label-sm font-semibold">
+<span class="w-1.5 h-1.5 rounded-full bg-[#15803d]"></span>
+        Activo En Ruta
+      </span>
+</div>
+<div class="p-space-sm rounded-lg bg-surface-container-low flex flex-col gap-2">
+<div class="flex items-center justify-between">
+<span class="font-body-sm text-body-sm text-on-surface-variant">N° Nuevo Precinto Binacional</span>
+<span class="font-data-mono text-body-md font-bold text-on-surface tracking-wider">CAN-PE-550192</span>
+</div>
+<div class="flex items-center justify-between text-body-sm">
+<span class="text-on-surface-variant">Telemetría GPS Cabina</span>
+<span class="text-on-surface font-medium flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px] text-[#15803d]">battery_charging_90</span>
+          94% Batería • Enlazado
+        </span>
+</div>
+<div class="flex items-center gap-2 p-space-xs rounded bg-surface-container-lowest text-on-surface">
+<span class="material-symbols-outlined text-[#15803d] text-[18px]">lock_reset</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Cierre verificado en presencia de inspectores SENAE/SUNAT</span>
+</div>
+</div>
+</section>
+<!-- 5. Dictamen Oficial de Autoridades -->
+<section class="rounded-xl p-space-md bg-surface-container-lowest shadow-sm flex flex-col gap-space-sm">
+<div class="flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-secondary text-[22px]">assignment_turned_in</span>
+<h3 class="font-title-sm text-title-sm text-on-surface">Dictamen y Resoluciones</h3>
+</div>
+<div class="p-space-sm rounded-lg bg-surface-container-low flex flex-col gap-1.5">
+<p class="font-body-sm text-body-sm text-on-surface italic">
+        "Concluido el aforo físico conjunto en fosa de inspección CEBAF Huaquillas sin incidencias. Se autoriza el libre tránsito internacional por Corredor Huaquillas - Tumbes - Paita."
+      </p>
+<div class="grid grid-cols-2 gap-space-xs pt-2">
+<div class="flex flex-col p-2 rounded bg-surface-container-lowest">
+<span class="font-label-sm text-label-sm text-on-surface-variant">SENAE (Ecuador)</span>
+<span class="font-label-md text-label-md text-on-surface font-semibold truncate">Insp. Carlos Morales V.</span>
+<span class="font-label-sm text-label-sm text-[#15803d] flex items-center gap-0.5 mt-0.5">
+<span class="material-symbols-outlined text-[14px]">draw</span> Firma Digital
+          </span>
+</div>
+<div class="flex flex-col p-2 rounded bg-surface-container-lowest">
+<span class="font-label-sm text-label-sm text-on-surface-variant">SUNAT (Perú)</span>
+<span class="font-label-md text-label-md text-on-surface font-semibold truncate">Ing. Roberto Peña L.</span>
+<span class="font-label-sm text-label-sm text-[#15803d] flex items-center gap-0.5 mt-0.5">
+<span class="material-symbols-outlined text-[14px]">draw</span> Firma Digital
+          </span>
+</div>
+</div>
+</div>
+</section>
+<!-- 6. Botonera Táctil y Accesos Rápidos del Chofer -->
+<section class="flex flex-col gap-space-xs pt-1">
+<!-- Botón Primario Descarga -->
+<button class="w-full min-h-[48px] px-space-md py-space-sm rounded-lg bg-secondary hover:bg-on-secondary-fixed-variant active:bg-[#1d4ed8] text-on-secondary font-title-sm text-title-sm flex items-center justify-between shadow-sm transition-colors" onclick="downloadOfficialPdf()" type="button">
+<div class="flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-[22px]">picture_as_pdf</span>
+<span>Descargar Acta PDF Oficial</span>
+</div>
+<span class="px-2 py-0.5 rounded-full bg-white/20 text-white font-label-sm text-label-sm">842 KB • PDF/A</span>
+</button>
+<!-- Botón Secundario Compartir -->
+<button class="w-full min-h-[44px] px-space-md py-space-xs rounded-lg bg-surface-container-lowest hover:bg-surface-container-low text-on-surface font-label-lg text-label-lg flex items-center justify-center gap-space-xs shadow-sm transition-colors" onclick="shareWithDispatcher()" type="button">
+<span class="material-symbols-outlined text-[20px]">share</span>
+<span>Compartir Copia con Despachador / Central</span>
+</button>
+<!-- Enlace de Auxilio Operativo Garita -->
+<a class="w-full min-h-[44px] px-space-md py-space-xs rounded-lg bg-surface-container-low hover:bg-surface-container text-[#ba1a1a] font-label-lg text-label-lg flex items-center justify-center gap-space-xs transition-colors" href="tel:+59379920192">
+<span class="material-symbols-outlined text-[20px]">support</span>
+<span>Soporte Inmediato en Garita CEBAF (+593 7 992-0192)</span>
+</a>
+</section>
+<!-- Modal Pantalla Completa QR para Garita -->
+<div class="fixed inset-0 z-50 bg-black/80 backdrop-blur-md hidden flex-col items-center justify-center p-space-md" id="qr-fullscreen-modal">
+<div class="w-full max-w-sm bg-surface-container-lowest rounded-2xl p-space-lg flex flex-col items-center text-center gap-space-md shadow-2xl relative">
+<button aria-label="Cerrar modal QR" class="absolute top-4 right-4 min-w-[44px] min-h-[44px] flex items-center justify-center text-on-surface-variant hover:text-on-surface" onclick="closeQrModal()" type="button">
+<span class="material-symbols-outlined text-[24px]">close</span>
+</button>
+<div class="flex flex-col items-center gap-1">
+<span class="font-data-mono text-label-md text-secondary font-bold">CONTROL ADUANERO</span>
+<h4 class="font-title-md text-title-md text-on-surface">Tránsito Binacional Huaquillas</h4>
+<span class="font-data-mono text-body-sm text-on-surface-variant">ACT-BIN-2025-08491-AF</span>
+</div>
+<!-- QR a Gran Escala para Lectores de Garita -->
+<div class="p-space-md bg-white rounded-xl shadow-md w-64 h-64 flex items-center justify-center">
+<svg class="w-full h-full text-primary" fill="currentColor" viewbox="0 0 160 160">
+<rect fill="#000" height="40" rx="3" width="40" x="10" y="10"></rect>
+<rect fill="#fff" height="28" width="28" x="16" y="16"></rect>
+<rect fill="#000" height="16" width="16" x="22" y="22"></rect>
+<rect fill="#000" height="40" rx="3" width="40" x="110" y="10"></rect>
+<rect fill="#fff" height="28" width="28" x="116" y="16"></rect>
+<rect fill="#000" height="16" width="16" x="122" y="22"></rect>
+<rect fill="#000" height="40" rx="3" width="40" x="10" y="110"></rect>
+<rect fill="#fff" height="28" width="28" x="16" y="116"></rect>
+<rect fill="#000" height="16" width="16" x="22" y="122"></rect>
+<rect fill="#000" height="8" width="8" x="60" y="15"></rect>
+<rect fill="#000" height="16" width="8" x="76" y="15"></rect>
+<rect fill="#000" height="8" width="8" x="92" y="15"></rect>
+<rect fill="#000" height="8" width="16" x="60" y="32"></rect>
+<rect fill="#000" height="8" width="16" x="84" y="32"></rect>
+<rect fill="#000" height="8" width="8" x="15" y="60"></rect>
+<rect fill="#000" height="8" width="16" x="32" y="60"></rect>
+<rect fill="#000" height="8" width="16" x="15" y="76"></rect>
+<rect fill="#000" height="16" width="8" x="38" y="84"></rect>
+<rect fill="#0051d5" height="40" rx="4" width="40" x="60" y="60"></rect>
+<path d="M72 80l6 6 12-14" fill="none" stroke="#ffffff" stroke-linecap="round" stroke-linejoin="round" stroke-width="4"></path>
+<rect fill="#000" height="8" width="16" x="110" y="60"></rect>
+<rect fill="#000" height="16" width="16" x="134" y="60"></rect>
+<rect fill="#000" height="8" width="16" x="118" y="76"></rect>
+<rect fill="#000" height="8" width="8" x="110" y="92"></rect>
+<rect fill="#000" height="16" width="16" x="126" y="92"></rect>
+<rect fill="#000" height="16" width="8" x="60" y="110"></rect>
+<rect fill="#000" height="8" width="16" x="76" y="118"></rect>
+<rect fill="#000" height="16" width="16" x="68" y="134"></rect>
+<rect fill="#000" height="16" width="8" x="92" y="126"></rect>
+<rect fill="#000" height="8" width="16" x="110" y="118"></rect>
+<rect fill="#000" height="24" width="16" x="134" y="118"></rect>
+<rect fill="#000" height="8" width="16" x="110" y="134"></rect>
+</svg>
+</div>
+<div class="flex flex-col gap-1 w-full">
+<span class="font-data-mono text-body-sm font-bold text-on-surface">Unidad: T8K-910 / Precinto: CAN-PE-550192</span>
+<button class="w-full min-h-[44px] mt-2 rounded-lg bg-secondary text-on-secondary font-title-sm text-title-sm flex items-center justify-center" onclick="closeQrModal()" type="button">
+          Regresar al Resumen
+        </button>
+</div>
+</div>
+</div>
+</div>
+<script>
+  function copyCsvCode() {
+    const csvElement = document.getElementById('csv-code');
+    const toast = document.getElementById('copy-toast');
+    if (!csvElement) return;
+
+    const textToCopy = csvElement.innerText.trim();
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(textToCopy).then(() => {
+        showToast();
+      }).catch(() => {
+        fallbackCopy(textToCopy);
+      });
+    } else {
+      fallbackCopy(textToCopy);
+    }
+  }
+
+  function fallbackCopy(text) {
+    const textArea = document.createElement('textarea');
+    textArea.value = text;
+    textArea.style.position = 'fixed';
+    textArea.style.opacity = '0';
+    document.body.appendChild(textArea);
+    textArea.focus();
+    textArea.select();
+    try {
+      document.execCommand('copy');
+      showToast();
+    } catch (e) {
+      console.error('No se pudo copiar');
+    }
+    document.body.removeChild(textArea);
+  }
+
+  function showToast() {
+    const toast = document.getElementById('copy-toast');
+    if (!toast) return;
+    toast.classList.remove('opacity-0', 'pointer-events-none', 'translate-y-[-8px]');
+    toast.classList.add('opacity-100', 'translate-y-0');
+    setTimeout(() => {
+      toast.classList.remove('opacity-100', 'translate-y-0');
+      toast.classList.add('opacity-0', 'pointer-events-none', 'translate-y-[-8px]');
+    }, 2400);
+  }
+
+  function openQrModal() {
+    const modal = document.getElementById('qr-fullscreen-modal');
+    if (modal) {
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+    }
+  }
+
+  function closeQrModal() {
+    const modal = document.getElementById('qr-fullscreen-modal');
+    if (modal) {
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+    }
+  }
+
+  function downloadOfficialPdf() {
+    const toast = document.getElementById('copy-toast');
+    if (toast) {
+      toast.querySelector('span:last-child').textContent = 'Descargando Acta Oficial (PDF/A-3b)...';
+      showToast();
+      setTimeout(() => {
+        toast.querySelector('span:last-child').textContent = 'Código CSV copiado al portapapeles';
+      }, 2500);
+    }
+  }
+
+  function shareWithDispatcher() {
+    if (navigator.share) {
+      navigator.share({
+        title: 'Acta de Aforo Binacional Aprobada',
+        text: 'Levante Autorizado T8K-910 / Semirremolque R8B-992. Acta ACT-BIN-2025-08491-AF.',
+        url: window.location.href,
+      }).catch(() => {});
+    } else {
+      copyCsvCode();
+    }
+  }
+</script></main><aside class="fixed bottom-0 w-full z-50 pb-safe bg-surface/95 backdrop-blur-xl shadow-[0_-4px_16px_rgba(0,0,0,0.06)]"><div class="p-margin flex flex-col gap-space-xs"><button class="w-full min-h-[48px] px-space-md py- space-sm rounded-lg bg-secondary hover:bg-on-secondary-fixed-variant active:bg-[#1d4ed8] text-on-secondary font-title-sm text-title-sm flex items-center justify-center gap-space-xs transition-colors shadow-sm" type="button"><span class="material-symbols-outlined text-[22px]">qr_code_2</span><span>Mostrar QR de Tránsito a Fiscalizador</span></button><button class="w-full min-h-[44px] px-space-md py-space-xs rounded-lg bg-surface-container-lowest text-on-surface font-label-lg text-label-lg flex items-center justify-center gap-space-xs transition-colors hover:bg-surface-container-low" type="button"><span class="material-symbols-outlined text-[20px]">download</span><span>Descargar PDF Oficial</span></button></div></aside></body></html>

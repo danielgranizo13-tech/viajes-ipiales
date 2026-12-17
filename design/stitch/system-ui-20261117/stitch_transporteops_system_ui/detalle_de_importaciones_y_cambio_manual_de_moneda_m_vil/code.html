@@ -1,0 +1,529 @@
+<!DOCTYPE html>
+
+<html lang="es"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" name="viewport"/><meta content="mobile_tab" name="shell-type"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{width:100vw;margin:0;padding:0;}body{overscroll-behavior:none;}.pb-safe{padding-bottom:env(safe-area-inset-bottom,0px);}.pt-safe{padding-top:env(safe-area-inset-top,0px);}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { colors: { "primary-fixed-dim": "#bac7e1", "error": "#ba1a1a", "secondary-fixed-dim": "#b4c5ff", "on-tertiary-fixed": "#00210a", "on-secondary-fixed-variant": "#003ea8", "error-container": "#ffdad6", "inverse-on-surface": "#eaf1ff", "on-secondary-container": "#fefcff", "secondary": "#0051d5", "on-error": "#ffffff", "tertiary-fixed-dim": "#79db8d", "on-secondary": "#ffffff", "secondary-container": "#316bf3", "on-tertiary": "#ffffff", "primary-container": "#0e1c2f", "outline-variant": "#c5c6cd", "inverse-primary": "#bac7e1", "surface-container-highest": "#d3e4fe", "on-surface-variant": "#44474c", "surface-container-low": "#eff4ff", "on-primary-fixed-variant": "#3a475c", "on-primary-fixed": "#0e1c2f", "on-primary-container": "#77849c", "surface-variant": "#d3e4fe", "tertiary": "#000000", "on-primary": "#ffffff", "background": "#f8f9ff", "surface-container": "#e5eeff", "tertiary-container": "#00210a", "surface-tint": "#525f75", "secondary-fixed": "#dbe1ff", "on-secondary-fixed": "#00174b", "on-surface": "#0b1c30", "primary": "#000000", "surface-container-lowest": "#ffffff", "primary-fixed": "#d6e3fe", "surface-dim": "#cbdbf5", "on-tertiary-container": "#339650", "surface-container-high": "#dce9ff", "on-background": "#0b1c30", "tertiary-fixed": "#95f8a7", "on-error-container": "#93000a", "surface": "#f8f9ff", "on-tertiary-fixed-variant": "#005323", "surface-bright": "#f8f9ff", "outline": "#75777d", "inverse-surface": "#213145" }, borderRadius: { "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px" }, spacing: { "space-sm": "0.5rem", "space-md": "1rem", "margin": "1.5rem", "space-xs": "0.25rem", "margin-mobile": "1rem", "gutter": "1rem", "gutter-mobile": "0.75rem", "space-xl": "2rem", "space-lg": "1.5rem" }, fontFamily: { "title-sm": ["Inter"], "code-sm": ["JetBrains Mono"], "label-caps": ["Inter"], "headline-xl": ["Inter"], "headline-lg": ["Inter"], "body-sm": ["Inter"], "headline-md": ["Inter"], "headline-xl-mobile": ["Inter"], "code-lg": ["JetBrains Mono"], "body-md": ["Inter"], "code-md": ["JetBrains Mono"] }, fontSize: { "title-sm": ["16px", { lineHeight: "24px", fontWeight: "600" }], "code-sm": ["11px", { lineHeight: "16px", fontWeight: "500" }], "label-caps": ["11px", { lineHeight: "16px", letterSpacing: "0.05em", fontWeight: "600" }], "headline-xl": ["32px", { lineHeight: "40px", letterSpacing: "-0.02em", fontWeight: "700" }], "headline-lg": ["24px", { lineHeight: "32px", letterSpacing: "-0.01em", fontWeight: "600" }], "body-sm": ["12px", { lineHeight: "16px", fontWeight: "400" }], "headline-md": ["20px", { lineHeight: "28px", fontWeight: "600" }], "headline-xl-mobile": ["24px", { lineHeight: "32px", letterSpacing: "-0.01em", fontWeight: "700" }], "code-lg": ["16px", { lineHeight: "24px", fontWeight: "600" }], "body-md": ["14px", { lineHeight: "20px", fontWeight: "400" }], "code-md": ["13px", { lineHeight: "18px", fontWeight: "500" }] } } } };</script><style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head><body class="bg-surface font-body-md text-body-md text-on-surface antialiased flex flex-col min-h-screen"><header class="fixed top-0 w-full z-50 bg-surface/90 backdrop-blur-xl shadow-[0_1px_8px_rgba(0,0,0,0.04)] pt-safe"><div class="h-16 px-gutter-mobile flex items-center justify-between gap-space-xs"><div class="flex items-center gap-space-sm min-w-0 flex-1"><div class="w-9 h-9 rounded-lg bg-primary-container text-on-secondary-container flex items-center justify-center shrink-0"><span class="material-symbols-outlined text-[20px] text-secondary">local_shipping</span></div><div class="flex flex-col min-w-0"><div class="flex items-center gap-space-xs"><span class="font-label-caps text-label-caps text-secondary uppercase font-bold tracking-wider truncate">TransporteOps</span><span class="inline-flex items-center gap-1 px-1.5 py-0.5 rounded-full bg-surface-container-high"><span class="w-1.5 h-1.5 rounded-full bg-tertiary-fixed-dim"></span><span class="font-code-sm text-code-sm text-on-tertiary-fixed-variant">DIAN/SUNAT</span></span></div><h1 class="font-title-sm text-title-sm text-on-surface truncate">Contabilidad</h1></div></div><div class="flex items-center gap-1 shrink-0"><button aria-label="Notificaciones" class="w-11 h-11 flex items-center justify-center text-on-surface-variant hover:text-on-surface rounded-full transition-colors relative"><span class="material-symbols-outlined text-[22px]">notifications</span><span class="absolute top-2.5 right-2.5 w-2 h-2 rounded-full bg-error"></span></button><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></div></header><main class="flex flex-col relative w-full px-gutter-mobile pt-16 pb-24 bg-surface min-h-screen"><div class="flex flex-col w-full max-w-[390px] mx-auto gap-space-md text-on-surface pb-6">
+<!-- Header Contextual -->
+<section class="flex flex-col gap-space-xs pt-1">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-1.5">
+<span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-surface-container-high font-code-sm text-code-sm text-secondary font-semibold">
+<span class="w-1.5 h-1.5 rounded-full bg-secondary animate-pulse"></span>
+          USD Base
+        </span>
+<span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-surface-container-high font-code-sm text-code-sm text-on-surface-variant">
+          DIAN / SUNAT
+        </span>
+</div>
+<div class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-[#FEF3C7] text-[#B45309] font-label-caps text-label-caps font-bold">
+<span class="w-1.5 h-1.5 rounded-full bg-[#B45309]"></span>
+        2 TASAS MANUALES
+      </div>
+</div>
+<div>
+<h2 class="font-headline-xl-mobile text-headline-xl-mobile text-on-surface font-bold tracking-tight">
+        Importaciones &amp; Cambio
+      </h2>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+        Manifiestos aduaneros binacionales y liquidación multimoneda
+      </p>
+</div>
+</section>
+<!-- Navigation Switcher Tabs -->
+<nav aria-label="Secciones" class="flex p-1 bg-surface-container-high rounded-lg gap-1">
+<button class="flex-1 py-1.5 px-2 rounded-md font-body-sm text-body-sm font-semibold transition-all bg-surface-container-lowest text-secondary shadow-sm text-center" id="tab-rates" onclick="switchTab('rates')">
+      Tasas de Cambio
+    </button>
+<button class="flex-1 py-1.5 px-2 rounded-md font-body-sm text-body-sm font-medium transition-all text-on-surface-variant hover:text-on-surface text-center" id="tab-imports" onclick="switchTab('imports')">
+      Historial (142)
+    </button>
+<button class="flex-1 py-1.5 px-2 rounded-md font-body-sm text-body-sm font-medium transition-all text-on-surface-variant hover:text-on-surface text-center" id="tab-audit" onclick="switchTab('audit')">
+      Auditoría
+    </button>
+</nav>
+<!-- Live FX Rate Grid -->
+<section class="flex flex-col gap-space-sm">
+<div class="flex items-center justify-between">
+<span class="font-label-caps text-label-caps text-on-surface-variant uppercase tracking-wider">
+        Cotización Operativa Vigente
+      </span>
+<span class="font-code-sm text-code-sm text-on-surface-variant flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px] text-tertiary-fixed-variant">sync</span>
+        09 Mar 2026 - 11:42 COT
+      </span>
+</div>
+<div class="grid grid-cols-2 gap-2">
+<!-- Card USD / COP -->
+<div class="bg-surface-container-lowest p-3 rounded-lg shadow-sm flex flex-col justify-between relative overflow-hidden">
+<div class="absolute top-0 left-0 right-0 h-1 bg-[#B45309]"></div>
+<div class="flex flex-col gap-1">
+<div class="flex items-center justify-between mt-1">
+<span class="font-code-md text-code-md font-bold text-on-surface">USD / COP</span>
+<span class="px-1.5 py-0.5 rounded bg-[#FEF3C7] text-[#B45309] font-label-caps text-[10px] font-bold">MANUAL</span>
+</div>
+<div class="flex flex-col mt-1">
+<span class="font-body-sm text-body-sm text-on-surface-variant">Oficial DIAN:</span>
+<span class="font-code-sm text-code-sm text-on-surface">COP 3,920.00</span>
+</div>
+<div class="flex flex-col mt-0.5">
+<span class="font-label-caps text-label-caps text-secondary font-semibold">Liquidación:</span>
+<span class="font-code-lg text-code-lg font-bold text-on-surface">3,945.50</span>
+</div>
+</div>
+<div class="mt-2 pt-2 bg-surface-container-low -mx-3 -mb-3 px-3 py-1.5 flex items-center justify-between">
+<span class="font-code-sm text-[10px] text-on-surface-variant">Spread Operativo</span>
+<span class="font-code-sm text-[11px] font-semibold text-[#15803D]">+25.50 COP</span>
+</div>
+</div>
+<!-- Card USD / PEN -->
+<div class="bg-surface-container-lowest p-3 rounded-lg shadow-sm flex flex-col justify-between relative overflow-hidden">
+<div class="absolute top-0 left-0 right-0 h-1 bg-[#B45309]"></div>
+<div class="flex flex-col gap-1">
+<div class="flex items-center justify-between mt-1">
+<span class="font-code-md text-code-md font-bold text-on-surface">USD / PEN</span>
+<span class="px-1.5 py-0.5 rounded bg-[#FEF3C7] text-[#B45309] font-label-caps text-[10px] font-bold">MANUAL</span>
+</div>
+<div class="flex flex-col mt-1">
+<span class="font-body-sm text-body-sm text-on-surface-variant">Oficial SUNAT:</span>
+<span class="font-code-sm text-code-sm text-on-surface">PEN 3.742</span>
+</div>
+<div class="flex flex-col mt-0.5">
+<span class="font-label-caps text-label-caps text-secondary font-semibold">Liquidación:</span>
+<span class="font-code-lg text-code-lg font-bold text-on-surface">3.760</span>
+</div>
+</div>
+<div class="mt-2 pt-2 bg-surface-container-low -mx-3 -mb-3 px-3 py-1.5 flex items-center justify-between">
+<span class="font-code-sm text-[10px] text-on-surface-variant">Spread Operativo</span>
+<span class="font-code-sm text-[11px] font-semibold text-[#15803D]">+0.018 PEN</span>
+</div>
+</div>
+</div>
+<!-- Toggle Quick Form Button -->
+<button class="w-full flex items-center justify-center gap-2 py-2 px-3 rounded-md bg-secondary-container text-on-secondary font-title-sm text-body-md font-semibold shadow-sm active:opacity-90 transition-opacity" onclick="toggleQuickRateForm()">
+<span class="material-symbols-outlined text-[18px]">currency_exchange</span>
+<span>Ajustar Tasa Manual</span>
+<span class="material-symbols-outlined text-[18px] transition-transform" id="rate-form-chevron">expand_more</span>
+</button>
+</section>
+<!-- Interactive Quick FX Form -->
+<div class="bg-surface-container-lowest p-4 rounded-xl shadow-md flex flex-col gap-3" id="quick-rate-form">
+<div class="flex items-center justify-between pb-1">
+<div class="flex items-center gap-1.5">
+<div class="w-6 h-6 rounded-full bg-surface-container-high flex items-center justify-center text-secondary">
+<span class="material-symbols-outlined text-[16px]">edit_calendar</span>
+</div>
+<span class="font-title-sm text-title-sm text-on-surface">Modificación Rápida</span>
+</div>
+<span class="font-code-sm text-code-sm text-on-surface-variant">Operador: C. Mendoza</span>
+</div>
+<!-- Pair Segment Control -->
+<div class="flex flex-col gap-1">
+<label class="font-label-caps text-label-caps text-on-surface-variant uppercase">Par de Divisa</label>
+<div class="grid grid-cols-2 gap-2 bg-surface-container-high p-1 rounded-lg">
+<button class="py-1 px-2 rounded-md font-code-sm text-code-sm font-bold bg-surface-container-lowest text-secondary shadow-sm text-center" id="btn-pair-cop" onclick="selectPair('COP')" type="button">
+          USD → COP (Col)
+        </button>
+<button class="py-1 px-2 rounded-md font-code-sm text-code-sm font-semibold text-on-surface-variant hover:text-on-surface text-center" id="btn-pair-pen" onclick="selectPair('PEN')" type="button">
+          USD → PEN (Per)
+        </button>
+</div>
+</div>
+<!-- Rate Input -->
+<div class="flex flex-col gap-1">
+<div class="flex justify-between items-center">
+<label class="font-label-caps text-label-caps text-on-surface-variant uppercase">Nueva Tasa Operativa</label>
+<span class="font-code-sm text-code-sm text-on-surface-variant" id="current-official-badge">Oficial: 3,920.00</span>
+</div>
+<div class="relative flex items-center">
+<span class="absolute left-3 font-code-md text-code-md text-on-surface-variant font-bold" id="currency-addon">COP</span>
+<input class="w-full bg-surface-container-low pl-14 pr-3 py-2.5 rounded-lg font-code-lg text-code-lg font-bold text-on-surface focus:outline-none focus:bg-surface-container-lowest focus:shadow-md transition-all" id="input-rate" type="text" value="3,945.50"/>
+</div>
+</div>
+<!-- Reason Input -->
+<div class="flex flex-col gap-1">
+<label class="font-label-caps text-label-caps text-on-surface-variant uppercase flex items-center justify-between">
+<span>Motivo Obligatorio DIAN/SUNAT</span>
+<span class="text-error font-body-sm text-[10px]">*Requerido</span>
+</label>
+<input class="w-full bg-surface-container-low px-3 py-2 rounded-lg font-body-sm text-body-sm text-on-surface placeholder:text-on-surface-variant focus:outline-none focus:bg-surface-container-lowest focus:shadow-md transition-all" id="input-reason" placeholder="Ej: Volatilidad cambiaria en frontera Ipiales..." type="text" value="Cobertura por brecha bancaria fin de semana Ipiales"/>
+</div>
+<!-- Alert Note -->
+<div class="flex items-start gap-2 bg-[#FEF3C7] p-2.5 rounded-lg text-[#B45309]">
+<span class="material-symbols-outlined text-[18px] shrink-0 mt-0.5">verified_user</span>
+<p class="font-body-sm text-[11px] leading-tight text-[#B45309]">
+        La liquidación afectará de inmediato los fletes y aranceles de despachos pendientes de nacionalización.
+      </p>
+</div>
+<!-- Action Buttons -->
+<div class="flex flex-col gap-2 pt-1">
+<button class="w-full py-2.5 px-3 rounded-lg bg-secondary text-on-secondary font-title-sm text-body-md font-semibold shadow-md active:bg-[#1D4ED8] transition-colors flex items-center justify-center gap-2" onclick="applyRateUpdate()">
+<span class="material-symbols-outlined text-[18px]">save</span>
+        Actualizar Tasa y Registrar Auditoría
+      </button>
+<button class="w-full py-2 px-3 rounded-lg bg-surface-container-high text-on-surface font-title-sm text-body-sm font-semibold hover:bg-surface-container-highest transition-colors flex items-center justify-center gap-1.5" onclick="resetOfficialRate()">
+<span class="material-symbols-outlined text-[16px]">restart_alt</span>
+        Restablecer a Tasa Oficial DIAN
+      </button>
+</div>
+</div>
+<!-- Logistics Metrics Cards -->
+<section class="grid grid-cols-2 gap-2">
+<div class="bg-surface-container-lowest p-3 rounded-xl shadow-sm flex flex-col justify-between">
+<div class="flex items-center justify-between text-on-surface-variant">
+<span class="font-label-caps text-[10px] uppercase font-bold">Importaciones Mes</span>
+<span class="material-symbols-outlined text-[18px] text-secondary">payments</span>
+</div>
+<div class="mt-2">
+<span class="font-label-caps text-[10px] text-on-surface-variant">Total FOB / CIF</span>
+<div class="font-code-md text-code-md font-bold text-on-surface truncate">
+          USD 845,200.00
+        </div>
+</div>
+<span class="font-code-sm text-[10px] text-on-surface-variant mt-1">142 Despachos</span>
+</div>
+<div class="bg-surface-container-lowest p-3 rounded-xl shadow-sm flex flex-col justify-between">
+<div class="flex items-center justify-between text-on-surface-variant">
+<span class="font-label-caps text-[10px] uppercase font-bold">Desvío Cambiario</span>
+<span class="material-symbols-outlined text-[18px] text-[#15803D]">trending_up</span>
+</div>
+<div class="mt-2">
+<span class="font-label-caps text-[10px] text-on-surface-variant">Diferencial Neto</span>
+<div class="font-code-md text-code-md font-bold text-[#15803D] truncate">
+          +USD 4,120.30
+        </div>
+</div>
+<span class="font-code-sm text-[10px] text-[#15803D] mt-1 font-semibold">+0.49% margen flete</span>
+</div>
+</section>
+<!-- Filter & Manifests Workspace -->
+<section class="flex flex-col gap-2">
+<div class="flex items-center justify-between">
+<h3 class="font-title-sm text-title-sm text-on-surface font-semibold">
+        Manifiestos y Despachos
+      </h3>
+<span class="font-code-sm text-code-sm text-secondary font-semibold">Mostrando 3 de 142</span>
+</div>
+<!-- Search & Pills Filter -->
+<div class="flex flex-col gap-2">
+<div class="relative w-full">
+<span class="material-symbols-outlined absolute left-2.5 top-2.5 text-on-surface-variant text-[18px]">search</span>
+<input class="w-full bg-surface-container-lowest pl-9 pr-3 py-2 rounded-lg font-body-sm text-body-sm text-on-surface placeholder:text-on-surface-variant shadow-sm focus:outline-none focus:ring-1 focus:ring-secondary" placeholder="Buscar por DUA, manifiesto o cliente..." type="text"/>
+</div>
+<div class="flex items-center gap-1.5 overflow-x-auto pb-0.5 no-scrollbar">
+<button class="px-2.5 py-1 rounded-full bg-primary-container text-on-secondary font-code-sm text-code-sm font-semibold shrink-0">
+          Todas
+        </button>
+<button class="px-2.5 py-1 rounded-full bg-surface-container-highest text-on-surface-variant hover:text-on-surface font-code-sm text-code-sm font-medium shrink-0 flex items-center gap-1">
+<span class="w-1.5 h-1.5 rounded-full bg-[#15803D]"></span> Ipiales (COL)
+        </button>
+<button class="px-2.5 py-1 rounded-full bg-surface-container-highest text-on-surface-variant hover:text-on-surface font-code-sm text-code-sm font-medium shrink-0 flex items-center gap-1">
+<span class="w-1.5 h-1.5 rounded-full bg-secondary"></span> Tumbes (PER)
+        </button>
+<button class="px-2.5 py-1 rounded-full bg-surface-container-highest text-on-surface-variant hover:text-on-surface font-code-sm text-code-sm font-medium shrink-0">
+          Tasa Manual (18)
+        </button>
+</div>
+</div>
+<!-- Card 1: Star Manifest (Despacho Estrella) -->
+<article class="bg-surface-container-lowest p-3.5 rounded-xl shadow-sm flex flex-col gap-2.5 relative overflow-hidden">
+<!-- Status Bar Top -->
+<div class="flex items-center justify-between gap-1">
+<div class="flex items-center gap-1.5 min-w-0">
+<span class="px-2 py-0.5 rounded bg-primary-container text-on-secondary font-code-sm text-code-sm font-bold shrink-0">
+            VJ-2026-0011
+          </span>
+<span class="font-code-sm text-code-sm text-on-surface-variant truncate">
+            DUA: 01824-2026
+          </span>
+</div>
+<span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-[#DCFCE7] text-[#15803D] font-label-caps text-label-caps font-bold shrink-0">
+<span class="w-1.5 h-1.5 rounded-full bg-[#15803D]"></span>
+          NACIONALIZADO
+        </span>
+</div>
+<!-- Route & Client -->
+<div class="flex flex-col gap-1 bg-surface-container-low p-2.5 rounded-lg">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-1 text-on-surface font-semibold font-body-sm text-body-sm">
+<span>Ipiales (COL)</span>
+<span class="material-symbols-outlined text-[14px] text-secondary">arrow_forward</span>
+<span>Lima (PER)</span>
+</div>
+<span class="font-code-sm text-[10px] text-on-surface-variant font-mono">MCI-CO-PE-2026-904</span>
+</div>
+<div class="flex items-center justify-between text-on-surface-variant font-body-sm text-body-sm">
+<span class="truncate">Alimentos del Sur S.A.C.</span>
+<span class="font-code-sm text-[11px] text-secondary font-bold shrink-0">Carga Seca 24T</span>
+</div>
+</div>
+<!-- Tabular Financial Breakdown (Horizontal Scroll Safe) -->
+<div class="overflow-x-auto -mx-1 px-1">
+<div class="min-w-[290px] grid grid-cols-3 gap-2 bg-surface-container-high/50 p-2 rounded-lg">
+<div class="flex flex-col">
+<span class="font-label-caps text-[9px] uppercase text-on-surface-variant font-bold">Flete Base</span>
+<span class="font-code-sm text-code-sm font-bold text-on-surface">USD 5,200.00</span>
+</div>
+<div class="flex flex-col">
+<span class="font-label-caps text-[9px] uppercase text-on-surface-variant font-bold">Tasa Aplicada</span>
+<span class="font-code-sm text-code-sm font-bold text-[#B45309]">3,945.50 (M)</span>
+</div>
+<div class="flex flex-col items-end">
+<span class="font-label-caps text-[9px] uppercase text-on-surface-variant font-bold">Total Liquidado</span>
+<span class="font-code-sm text-code-sm font-bold text-secondary">COP 20,516,600</span>
+</div>
+</div>
+</div>
+<!-- Audit Metadata Ribbon -->
+<div class="flex items-center gap-1.5 text-on-surface-variant font-body-sm text-[11px] bg-surface-container-low px-2.5 py-1.5 rounded-md">
+<span class="material-symbols-outlined text-[15px] text-[#B45309] shrink-0">history_edu</span>
+<span class="truncate">Ajuste por Carlos Mendoza (Supervisor) - 09/Mar/26 08:30</span>
+</div>
+<!-- Fast Action Buttons -->
+<div class="grid grid-cols-2 gap-2 pt-0.5">
+<button class="py-1.5 px-2 rounded-md bg-surface-container-high text-on-surface font-title-sm text-[12px] font-semibold hover:bg-surface-container-highest transition-colors flex items-center justify-center gap-1" onclick="showConversionModal('VJ-2026-0011')">
+<span class="material-symbols-outlined text-[16px] text-secondary">calculate</span>
+          Ver Conversión
+        </button>
+<button class="py-1.5 px-2 rounded-md bg-secondary text-on-secondary font-title-sm text-[12px] font-semibold active:opacity-90 transition-opacity flex items-center justify-center gap-1">
+<span class="material-symbols-outlined text-[16px]">file_download</span>
+          Descargar DUA
+        </button>
+</div>
+</article>
+<!-- Card 2: Transit Manifest -->
+<article class="bg-surface-container-lowest p-3.5 rounded-xl shadow-sm flex flex-col gap-2.5">
+<div class="flex items-center justify-between gap-1">
+<div class="flex items-center gap-1.5 min-w-0">
+<span class="px-2 py-0.5 rounded bg-surface-container-high text-on-surface font-code-sm text-code-sm font-bold shrink-0">
+            VJ-2026-0008
+          </span>
+<span class="font-code-sm text-code-sm text-on-surface-variant truncate">
+            DUA: 01799-2026
+          </span>
+</div>
+<span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-secondary-fixed text-on-secondary-fixed font-label-caps text-label-caps font-bold shrink-0">
+<span class="w-1.5 h-1.5 rounded-full bg-secondary animate-pulse"></span>
+          EN TRÁNSITO
+        </span>
+</div>
+<div class="flex flex-col gap-1 bg-surface-container-low p-2.5 rounded-lg">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-1 text-on-surface font-semibold font-body-sm text-body-sm">
+<span>Tumbes (PER)</span>
+<span class="material-symbols-outlined text-[14px] text-secondary">arrow_forward</span>
+<span>Cali (COL)</span>
+</div>
+<span class="font-code-sm text-[10px] text-on-surface-variant font-mono">MCI-CO-PE-2026-882</span>
+</div>
+<div class="flex items-center justify-between text-on-surface-variant font-body-sm text-body-sm">
+<span class="truncate">AgroExport del Pacífico</span>
+<span class="font-code-sm text-[11px] text-on-surface font-semibold shrink-0">Contenedor 40' RF</span>
+</div>
+</div>
+<div class="overflow-x-auto -mx-1 px-1">
+<div class="min-w-[290px] grid grid-cols-3 gap-2 bg-surface-container-high/50 p-2 rounded-lg">
+<div class="flex flex-col">
+<span class="font-label-caps text-[9px] uppercase text-on-surface-variant font-bold">Flete Base</span>
+<span class="font-code-sm text-code-sm font-bold text-on-surface">USD 4,100.00</span>
+</div>
+<div class="flex flex-col">
+<span class="font-label-caps text-[9px] uppercase text-on-surface-variant font-bold">Tasa Oficial</span>
+<span class="font-code-sm text-code-sm font-bold text-on-surface">PEN 3.742</span>
+</div>
+<div class="flex flex-col items-end">
+<span class="font-label-caps text-[9px] uppercase text-on-surface-variant font-bold">Liquidación PEN</span>
+<span class="font-code-sm text-code-sm font-bold text-secondary">PEN 15,342.20</span>
+</div>
+</div>
+</div>
+<div class="flex items-center justify-between text-on-surface-variant font-body-sm text-[11px] pt-0.5">
+<span class="flex items-center gap-1 text-[#15803D]">
+<span class="material-symbols-outlined text-[15px]">verified</span>
+          Validado con SUNAT RUC 2049102941
+        </span>
+<button class="font-title-sm text-[12px] text-secondary font-semibold hover:underline flex items-center">
+          Detalle
+          <span class="material-symbols-outlined text-[14px]">chevron_right</span>
+</button>
+</div>
+</article>
+<!-- Card 3: Physical Inspection Manifest -->
+<article class="bg-surface-container-lowest p-3.5 rounded-xl shadow-sm flex flex-col gap-2.5">
+<div class="flex items-center justify-between gap-1">
+<div class="flex items-center gap-1.5 min-w-0">
+<span class="px-2 py-0.5 rounded bg-surface-container-high text-on-surface font-code-sm text-code-sm font-bold shrink-0">
+            VJ-2026-0005
+          </span>
+<span class="font-code-sm text-code-sm text-on-surface-variant truncate">
+            MCI-CO-PE-2026-851
+          </span>
+</div>
+<span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-[#FEF3C7] text-[#B45309] font-label-caps text-label-caps font-bold shrink-0">
+<span class="material-symbols-outlined text-[12px]">security</span>
+          AFORO DIAN
+        </span>
+</div>
+<div class="flex items-center justify-between text-body-sm text-on-surface">
+<span class="font-body-sm font-medium truncate">Textiles Andinos S.A.</span>
+<span class="font-code-sm font-bold text-on-surface shrink-0">USD 6,800.00</span>
+</div>
+<div class="flex items-center justify-between bg-surface-container-low p-2 rounded-lg">
+<div class="flex flex-col">
+<span class="font-label-caps text-[9px] uppercase text-on-surface-variant font-bold">Tasa Registrada</span>
+<span class="font-code-sm text-code-sm text-on-surface">COP 3,920.00 (Oficial)</span>
+</div>
+<div class="flex flex-col items-end">
+<span class="font-label-caps text-[9px] uppercase text-on-surface-variant font-bold">Canal de Aduana</span>
+<span class="font-label-caps text-label-caps font-bold text-[#DC2626]">ROJO - INSPECCIÓN</span>
+</div>
+</div>
+</article>
+</section>
+<!-- Legal & Immutability Traceability Footer -->
+<footer class="mt-1 bg-surface-container-low p-3 rounded-xl flex flex-col gap-2">
+<div class="flex items-center gap-2">
+<div class="w-7 h-7 rounded-full bg-surface-container-highest flex items-center justify-center text-secondary shrink-0">
+<span class="material-symbols-outlined text-[18px]">gavel</span>
+</div>
+<div class="flex flex-col">
+<span class="font-label-caps text-label-caps text-on-surface font-bold">Trazabilidad Fiscal DIAN / SUNAT</span>
+<span class="font-code-sm text-[10px] text-on-surface-variant font-mono truncate">HASH: 8f4b7a12..9e02c1</span>
+</div>
+</div>
+<p class="font-body-sm text-[11px] leading-relaxed text-on-surface-variant">
+      Todos los cambios manuales quedan firmados digitalmente con hash inmutable según regulaciones tributarias de DIAN (Colombia) y SUNAT (Perú).
+    </p>
+</footer>
+<!-- Detail Conversion Modal Sheet (Hidden by default, triggered via JS) -->
+<div class="fixed inset-0 z-50 bg-[#0B192C]/40 backdrop-blur-sm hidden items-end justify-center transition-all" id="conversion-sheet">
+<div class="w-full max-w-[390px] bg-surface-container-lowest rounded-t-2xl p-4 flex flex-col gap-3 shadow-xl">
+<div class="flex items-center justify-between pb-1 border-b-0">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-secondary">receipt_long</span>
+<h4 class="font-title-sm text-title-sm text-on-surface">Detalle de Conversión</h4>
+</div>
+<button class="w-8 h-8 rounded-full bg-surface-container-high flex items-center justify-center text-on-surface-variant" onclick="closeConversionModal()">
+<span class="material-symbols-outlined text-[18px]">close</span>
+</button>
+</div>
+<div class="bg-surface-container-low p-3 rounded-lg flex flex-col gap-1.5 font-code-sm text-code-sm">
+<div class="flex justify-between">
+<span class="text-on-surface-variant">Despacho:</span>
+<span class="font-bold text-on-surface">VJ-2026-0011</span>
+</div>
+<div class="flex justify-between">
+<span class="text-on-surface-variant">Flete Base (CIF):</span>
+<span class="font-bold text-on-surface">USD 5,200.00</span>
+</div>
+<div class="flex justify-between">
+<span class="text-on-surface-variant">Tasa Oficial DIAN:</span>
+<span class="text-on-surface">COP 3,920.00</span>
+</div>
+<div class="flex justify-between">
+<span class="text-on-surface-variant">Tasa Aplicada (Manual):</span>
+<span class="font-bold text-[#B45309]">COP 3,945.50</span>
+</div>
+<div class="flex justify-between pt-1 text-secondary font-bold">
+<span>Diferencial Cambiario:</span>
+<span>+COP 132,600.00</span>
+</div>
+</div>
+<p class="font-body-sm text-[11px] text-on-surface-variant">
+        Ajustado por <strong>Carlos Mendoza</strong> el 09/03/2026 bajo autorización de despacho aduanero binacional.
+      </p>
+<button class="w-full py-2.5 rounded-lg bg-secondary text-on-secondary font-title-sm text-body-md font-semibold mt-1" onclick="closeConversionModal()">
+        Cerrar Detalle
+      </button>
+</div>
+</div>
+</div>
+<script>
+  let activePair = 'COP';
+
+  function switchTab(tabId) {
+    const tabs = ['rates', 'imports', 'audit'];
+    tabs.forEach(t => {
+      const el = document.getElementById('tab-' + t);
+      if (el) {
+        if (t === tabId) {
+          el.className = 'flex-1 py-1.5 px-2 rounded-md font-body-sm text-body-sm font-semibold transition-all bg-surface-container-lowest text-secondary shadow-sm text-center';
+        } else {
+          el.className = 'flex-1 py-1.5 px-2 rounded-md font-body-sm text-body-sm font-medium transition-all text-on-surface-variant hover:text-on-surface text-center';
+        }
+      }
+    });
+  }
+
+  function toggleQuickRateForm() {
+    const form = document.getElementById('quick-rate-form');
+    const chevron = document.getElementById('rate-form-chevron');
+    if (form.classList.contains('hidden')) {
+      form.classList.remove('hidden');
+      chevron.style.transform = 'rotate(180deg)';
+    } else {
+      form.classList.add('hidden');
+      chevron.style.transform = 'rotate(0deg)';
+    }
+  }
+
+  function selectPair(currency) {
+    activePair = currency;
+    const btnCop = document.getElementById('btn-pair-cop');
+    const btnPen = document.getElementById('btn-pair-pen');
+    const addon = document.getElementById('currency-addon');
+    const inputRate = document.getElementById('input-rate');
+    const officialBadge = document.getElementById('current-official-badge');
+
+    if (currency === 'COP') {
+      btnCop.className = 'py-1 px-2 rounded-md font-code-sm text-code-sm font-bold bg-surface-container-lowest text-secondary shadow-sm text-center';
+      btnPen.className = 'py-1 px-2 rounded-md font-code-sm text-code-sm font-semibold text-on-surface-variant hover:text-on-surface text-center';
+      addon.textContent = 'COP';
+      inputRate.value = '3,945.50';
+      officialBadge.textContent = 'Oficial: 3,920.00';
+    } else {
+      btnPen.className = 'py-1 px-2 rounded-md font-code-sm text-code-sm font-bold bg-surface-container-lowest text-secondary shadow-sm text-center';
+      btnCop.className = 'py-1 px-2 rounded-md font-code-sm text-code-sm font-semibold text-on-surface-variant hover:text-on-surface text-center';
+      addon.textContent = 'PEN';
+      inputRate.value = '3.760';
+      officialBadge.textContent = 'Oficial: 3.742';
+    }
+  }
+
+  function resetOfficialRate() {
+    const inputRate = document.getElementById('input-rate');
+    const reasonInput = document.getElementById('input-reason');
+    if (activePair === 'COP') {
+      inputRate.value = '3,920.00';
+      reasonInput.value = 'Reversión a tasa oficial DIAN TRM del día';
+    } else {
+      inputRate.value = '3.742';
+      reasonInput.value = 'Reversión a tasa oficial SUNAT del día';
+    }
+  }
+
+  function applyRateUpdate() {
+    const inputRate = document.getElementById('input-rate');
+    const reason = document.getElementById('input-reason').value.trim();
+    if (!reason) {
+      alert('Por favor ingrese el motivo obligatorio para la auditoría DIAN/SUNAT.');
+      return;
+    }
+    alert('Tasa manual actualizada exitosamente para USD/' + activePair + ': ' + inputRate.value + '. Auditoría guardada.');
+  }
+
+  function showConversionModal(code) {
+    const sheet = document.getElementById('conversion-sheet');
+    sheet.classList.remove('hidden');
+    sheet.classList.add('flex');
+  }
+
+  function closeConversionModal() {
+    const sheet = document.getElementById('conversion-sheet');
+    sheet.classList.add('hidden');
+    sheet.classList.remove('flex');
+  }
+</script></main><nav class="fixed bottom-0 w-full z-50 pb-safe bg-surface/90 backdrop-blur-xl shadow-[0_-1px_8px_rgba(0,0,0,0.04)]" data-active-classes="text-secondary font-semibold"><div class="flex justify-around items-center h-16 px-space-xs"><a class="flex flex-col items-center justify-center gap-0.5 min-w-[56px] h-12 text-on-surface-variant hover:text-on-surface transition-colors" data-path="inicio" href="#"><span class="material-symbols-outlined text-[22px]">dashboard</span><span class="font-label-caps text-label-caps">Inicio</span></a><a class="flex flex-col items-center justify-center gap-0.5 min-w-[56px] h-12 text-on-surface-variant hover:text-on-surface transition-colors" data-path="flota" href="#"><span class="material-symbols-outlined text-[22px]">rv_hookup</span><span class="font-label-caps text-label-caps">Flota</span></a><a class="flex flex-col items-center justify-center gap-0.5 min-w-[56px] h-12 text-on-surface-variant hover:text-on-surface transition-colors" data-path="viajes" href="#"><span class="material-symbols-outlined text-[22px]">route</span><span class="font-label-caps text-label-caps">Viajes</span></a><a aria-current="page" class="flex flex-col items-center justify-center gap-0.5 min-w-[56px] h-12 transition-colors text-secondary font-semibold" data-path="contabilidad" href="#"><span class="material-symbols-outlined text-[22px]">payments</span><span class="font-label-caps text-label-caps">Contabilidad</span></a><a class="flex flex-col items-center justify-center gap-0.5 min-w-[56px] h-12 text-on-surface-variant hover:text-on-surface transition-colors" data-path="mas" href="#"><span class="material-symbols-outlined text-[22px]">more_horiz</span><span class="font-label-caps text-label-caps">Más</span></a></div></nav></body></html>

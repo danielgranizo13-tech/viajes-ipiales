@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+
+<html lang="es"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" name="viewport"/><meta content="mobile_tab" name="shell-type"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { colors: { "primary-container": "#0e1c2f", "surface-container": "#e5eeff", "background": "#f8f9ff", "tertiary-fixed": "#95f8a7", "on-primary": "#ffffff", "on-secondary": "#ffffff", "on-primary-container": "#77849c", "on-error": "#ffffff", "surface-container-high": "#dce9ff", "secondary": "#0051d5", "surface-container-highest": "#d3e4fe", "surface-dim": "#cbdbf5", "on-background": "#0b1c30", "on-primary-fixed-variant": "#3a475c", "inverse-primary": "#bac7e1", "surface-container-low": "#eff4ff", "on-tertiary-container": "#339650", "primary-fixed": "#d6e3fe", "outline-variant": "#c5c6cd", "inverse-on-surface": "#eaf1ff", "on-tertiary-fixed-variant": "#005323", "secondary-fixed-dim": "#b4c5ff", "surface-variant": "#d3e4fe", "on-secondary-fixed": "#00174b", "secondary-container": "#316bf3", "on-primary-fixed": "#0e1c2f", "on-error-container": "#93000a", "error": "#ba1a1a", "surface-container-lowest": "#ffffff", "on-tertiary": "#ffffff", "surface-bright": "#f8f9ff", "error-container": "#ffdad6", "secondary-fixed": "#dbe1ff", "on-tertiary-fixed": "#00210a", "on-surface": "#0b1c30", "inverse-surface": "#213145", "tertiary-container": "#00210a", "primary-fixed-dim": "#bac7e1", "on-surface-variant": "#44474c", "surface": "#f8f9ff", "outline": "#75777d", "on-secondary-container": "#fefcff", "surface-tint": "#525f75", "tertiary": "#000000", "on-secondary-fixed-variant": "#003ea8", "primary": "#000000", "tertiary-fixed-dim": "#79db8d" }, borderRadius: { DEFAULT: "0.25rem", lg: "0.5rem", xl: "0.75rem", full: "9999px" }, spacing: { "gutter-mobile": "0.75rem", gutter: "1rem", "space-xs": "0.25rem", "space-lg": "1.5rem", "space-sm": "0.5rem", margin: "1.5rem", "space-xl": "2rem", "margin-mobile": "1rem", "space-md": "1rem" }, fontFamily: { "label-caps": ["Inter"], "code-md": ["JetBrains Mono"], "body-md": ["Inter"], "headline-md": ["Inter"], "headline-lg": ["Inter"], "headline-xl-mobile": ["Inter"], "code-sm": ["JetBrains Mono"], "title-sm": ["Inter"], "code-lg": ["JetBrains Mono"], "body-sm": ["Inter"], "headline-xl": ["Inter"] }, fontSize: { "label-caps": ["11px", { lineHeight: "16px", letterSpacing: "0.05em", fontWeight: "600" }], "code-md": ["13px", { lineHeight: "18px", fontWeight: "500" }], "body-md": ["14px", { lineHeight: "20px", fontWeight: "400" }], "headline-md": ["20px", { lineHeight: "28px", fontWeight: "600" }], "headline-lg": ["24px", { lineHeight: "32px", letterSpacing: "-0.01em", fontWeight: "600" }], "headline-xl-mobile": ["24px", { lineHeight: "32px", letterSpacing: "-0.01em", fontWeight: "700" }], "code-sm": ["11px", { lineHeight: "16px", fontWeight: "500" }], "title-sm": ["16px", { lineHeight: "24px", fontWeight: "600" }], "code-lg": ["16px", { lineHeight: "24px", fontWeight: "600" }], "body-sm": ["12px", { lineHeight: "16px", fontWeight: "400" }], "headline-xl": ["32px", { lineHeight: "40px", letterSpacing: "-0.02em", fontWeight: "700" }] } } } }</script><style>@layer base{html,body{width:100vw;margin:0;padding:0;min-height:100%;}body{overscroll-behavior-y:none;}.pb-safe{padding-bottom:env(safe-area-inset-bottom,0px);}.pt-safe{padding-top:env(safe-area-inset-top,0px);}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head><body class="bg-surface font-body-md text-body-md text-on-surface flex flex-col min-h-screen"><header class="fixed top-0 w-full z-50 bg-surface/90 backdrop-blur-xl shadow-[0_1px_8px_rgba(0,0,0,0.04)] pt-safe"><div class="h-16 px-gutter-mobile flex items-center justify-between gap-space-sm"><div class="flex items-center gap-space-sm min-w-0"><div class="w-9 h-9 rounded-lg bg-primary-container flex items-center justify-center shrink-0"><span class="material-symbols-outlined text-secondary text-[20px]">local_shipping</span></div><div class="flex flex-col min-w-0"><div class="flex items-center gap-1.5"><span class="font-title-sm text-title-sm text-on-surface font-bold tracking-tight truncate">TransporteOps</span></div><div class="flex items-center gap-1.5"><span class="w-2 h-2 rounded-full bg-on-tertiary-container animate-pulse"></span><span class="font-code-sm text-code-sm text-on-surface-variant font-medium tracking-wide uppercase">DIAN / SUNAT ONLINE</span></div></div></div><div class="flex items-center gap-space-xs shrink-0"><button aria-label="Notificaciones aduaneras" class="w-11 h-11 flex items-center justify-center rounded-lg text-on-surface-variant hover:text-on-surface hover:bg-surface-container-low transition-colors relative" type="button"><span class="material-symbols-outlined text-[22px]">notifications</span><span class="absolute top-2.5 right-2.5 w-2 h-2 rounded-full bg-error ring-2 ring-surface"></span></button><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center shrink-0"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></div></header><main class="flex-1 flex flex-col relative w-full pt-16 pb-24 bg-surface px-gutter-mobile"><div class="flex flex-col w-full space-y-space-md">
+<!-- Top Navigation & Context Bar -->
+<section class="flex flex-col w-full bg-surface-container-lowest rounded-xl p-space-md shadow-sm">
+<div class="flex items-center justify-between gap-space-sm">
+<div class="flex flex-col min-w-0">
+<span class="font-headline-xl-mobile text-headline-xl-mobile text-on-surface tracking-tight">Tarifas y Requisitos</span>
+<div class="flex flex-wrap items-center gap-space-xs mt-1">
+<span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-surface-container text-secondary font-label-caps text-label-caps">
+<span class="material-symbols-outlined text-[13px]">payments</span>
+            Moneda Base: USD
+          </span>
+<span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-surface-container text-on-surface-variant font-label-caps text-label-caps">
+<span class="w-1.5 h-1.5 rounded-full bg-on-tertiary-container"></span>
+            18 Rutas Activas
+          </span>
+</div>
+</div>
+<button aria-label="Crear nueva ruta binacional" class="w-11 h-11 shrink-0 bg-secondary hover:bg-secondary-container active:scale-95 text-on-secondary rounded-full flex items-center justify-center shadow-md transition-all" type="button">
+<span class="material-symbols-outlined text-[24px]">add</span>
+</button>
+</div>
+<!-- Live Border FX Ticker -->
+<div class="mt-space-md pt-space-xs flex items-center justify-between bg-surface-container-low px-space-sm py-1.5 rounded-lg text-on-surface-variant">
+<div class="flex items-center gap-1 min-w-0">
+<span class="material-symbols-outlined text-[15px] text-secondary shrink-0">currency_exchange</span>
+<span class="font-label-caps text-[10px] uppercase truncate">T.C. Frontera Oficial:</span>
+</div>
+<div class="flex items-center gap-2 shrink-0 font-code-sm text-code-sm">
+<span class="font-semibold text-on-surface">1 USD = 3,945 COP</span>
+<span class="text-outline-variant">|</span>
+<span class="font-semibold text-on-surface">3.76 PEN</span>
+</div>
+</div>
+</section>
+<!-- Search and Quick Category Filters -->
+<section class="flex flex-col w-full space-y-space-sm">
+<!-- Compact Search Box -->
+<div class="relative w-full flex items-center">
+<span class="material-symbols-outlined absolute left-3 text-[18px] text-outline">search</span>
+<input class="w-full pl-9 pr-9 py-2.5 bg-surface-container-lowest text-on-surface placeholder:text-outline rounded-lg font-body-md text-body-md shadow-sm outline-none focus:bg-surface-container-low transition-colors" placeholder="Buscar ruta (ej: Ipiales, Lima, R-COL...)" type="text"/>
+<button class="absolute right-2.5 w-6 h-6 flex items-center justify-center text-outline hover:text-on-surface" type="button">
+<span class="material-symbols-outlined text-[16px]">tune</span>
+</button>
+</div>
+<!-- Horizontal Swipe Filter Tabs -->
+<div class="flex items-center gap-space-xs overflow-x-auto pb-1 -mx-gutter-mobile px-gutter-mobile scrollbar-none">
+<button class="shrink-0 px-3 py-1.5 rounded-full bg-primary-container text-on-primary font-label-caps text-label-caps flex items-center gap-1.5 shadow-sm" type="button">
+<span>Todas</span>
+<span class="px-1.5 py-0.2 bg-on-primary-fixed-variant text-on-primary rounded-full text-[10px]">18</span>
+</button>
+<button class="shrink-0 px-3 py-1.5 rounded-full bg-surface-container-lowest text-on-surface-variant hover:text-on-surface font-label-caps text-label-caps flex items-center gap-1.5 shadow-sm" type="button">
+<span class="w-2 h-2 rounded-full bg-error"></span>
+<span>Por Vencer</span>
+<span class="text-error font-bold">4</span>
+</button>
+<button class="shrink-0 px-3 py-1.5 rounded-full bg-surface-container-lowest text-on-surface-variant hover:text-on-surface font-label-caps text-label-caps flex items-center gap-1 shadow-sm" type="button">
+<span>USD Fijas</span>
+<span class="text-outline text-[10px]">(12)</span>
+</button>
+<button class="shrink-0 px-3 py-1.5 rounded-full bg-surface-container-lowest text-on-surface-variant hover:text-on-surface font-label-caps text-label-caps flex items-center gap-1.5 shadow-sm" type="button">
+<span class="material-symbols-outlined text-[14px] text-secondary">verified_user</span>
+<span>Requisitos Especiales</span>
+</button>
+</div>
+</section>
+<!-- Route Cards Section -->
+<section class="flex flex-col w-full space-y-space-md">
+<!-- Card 1: Featured & High-Traffic Corridor -->
+<article class="flex flex-col w-full bg-surface-container-lowest rounded-xl p-space-md shadow-sm space-y-space-md">
+<!-- Card Header -->
+<div class="flex items-center justify-between gap-space-sm">
+<div class="flex items-center gap-2">
+<span class="px-2 py-0.5 bg-surface-container-high rounded text-on-surface font-code-sm text-code-sm uppercase font-semibold">R-COL-PER-01</span>
+<span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-surface-container-low text-on-tertiary-container font-label-caps text-label-caps">
+<span class="material-symbols-outlined text-[14px]">verified</span>
+            Vigente (294d)
+          </span>
+</div>
+<span class="font-code-sm text-code-sm text-on-surface-variant">CTR-2026-COPE</span>
+</div>
+<!-- Corridor Details -->
+<div class="flex flex-col space-y-1">
+<div class="flex items-center gap-2 text-on-surface">
+<span class="font-title-sm text-title-sm font-bold truncate">Ipiales (COL)</span>
+<span class="material-symbols-outlined text-secondary text-[18px] shrink-0">arrow_forward</span>
+<span class="font-title-sm text-title-sm font-bold truncate">Lima Callao (PER)</span>
+</div>
+<div class="flex items-center justify-between font-body-sm text-body-sm text-on-surface-variant">
+<span class="truncate">Transportes Nariño S.A.S.</span>
+<span class="font-code-sm text-code-sm shrink-0">1,840 km · 3 Aduanas</span>
+</div>
+</div>
+<!-- Financial Highlight Banner -->
+<div class="flex flex-col bg-surface-container-low rounded-lg p-space-sm space-y-space-xs">
+<div class="flex items-baseline justify-between">
+<span class="font-label-caps text-label-caps uppercase text-on-surface-variant">Flete Base Acordado</span>
+<span class="font-code-lg text-[22px] leading-tight font-bold text-secondary">$5,400.00 <span class="text-body-sm font-normal text-on-surface-variant">USD</span></span>
+</div>
+<div class="flex items-center justify-between pt-1 font-code-sm text-code-sm text-on-surface-variant">
+<span class="truncate">Equiv: COP 21,305,700 | PEN 20,304</span>
+<span class="shrink-0 text-outline">Hasta 31/Dic/2026</span>
+</div>
+</div>
+<!-- Scrollable Document Matrix -->
+<div class="flex flex-col space-y-1.5">
+<div class="flex items-center justify-between">
+<span class="font-label-caps text-label-caps uppercase text-on-surface-variant">Documentos de Control Operativo (6)</span>
+<span class="font-label-caps text-[10px] text-secondary">Deslizar →</span>
+</div>
+<div class="flex items-center gap-1.5 overflow-x-auto pb-1 -mx-space-sm px-space-sm scrollbar-none">
+<div class="shrink-0 flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg bg-surface-container text-on-surface font-code-sm text-code-sm">
+<span class="material-symbols-outlined text-secondary text-[15px]">check_circle</span>
+<span>CPI Frontera Obligatorio</span>
+</div>
+<div class="shrink-0 flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg bg-surface-container text-on-surface font-code-sm text-code-sm">
+<span class="material-symbols-outlined text-secondary text-[15px]">check_circle</span>
+<span>MCI Aduanero SUNAT/DIAN</span>
+</div>
+<div class="shrink-0 flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg bg-surface-container text-on-surface font-code-sm text-code-sm">
+<span class="material-symbols-outlined text-secondary text-[15px]">check_circle</span>
+<span>Factura CUFE</span>
+</div>
+<div class="shrink-0 flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg bg-surface-container text-on-surface font-code-sm text-code-sm">
+<span class="material-symbols-outlined text-secondary text-[15px]">check_circle</span>
+<span>Póliza Binacional</span>
+</div>
+<div class="shrink-0 flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg bg-error-container text-on-error-container font-code-sm text-code-sm">
+<span class="material-symbols-outlined text-error text-[15px]">lock</span>
+<span>Cumplido Firmado (Bloquea Liquidación)</span>
+</div>
+<div class="shrink-0 flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg bg-surface-container text-on-surface font-code-sm text-code-sm">
+<span class="material-symbols-outlined text-secondary text-[15px]">eco</span>
+<span>Cert. Fitosanitario (ICA/SENASA)</span>
+</div>
+</div>
+</div>
+<!-- Action Buttons -->
+<div class="grid grid-cols-2 gap-space-sm pt-space-xs">
+<button class="w-full py-2.5 px-3 rounded-lg bg-surface-container hover:bg-surface-container-high text-on-surface font-title-sm text-[13px] font-semibold flex items-center justify-center gap-1.5 transition-colors" type="button">
+<span class="material-symbols-outlined text-[17px]">edit_note</span>
+          Editar Tarifa
+        </button>
+<button class="w-full py-2.5 px-3 rounded-lg bg-secondary text-on-secondary hover:bg-secondary-container font-title-sm text-[13px] font-semibold flex items-center justify-center gap-1.5 shadow-sm transition-all active:scale-[0.98]" onclick="document.getElementById('docs-modal').classList.remove('hidden')" type="button">
+<span class="material-symbols-outlined text-[17px]">checklist</span>
+          Configurar Documentos
+        </button>
+</div>
+</article>
+<!-- Card 2: Warning / Expiring Soon -->
+<article class="flex flex-col w-full bg-surface-container-lowest rounded-xl p-space-md shadow-sm space-y-space-md">
+<!-- Top Alert Ribbon -->
+<div class="flex items-center justify-between p-2 rounded-lg bg-surface-container-high text-on-surface">
+<div class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-error text-[16px]">warning</span>
+<span class="font-label-caps text-label-caps text-error uppercase">Vencimiento Próximo</span>
+</div>
+<span class="font-code-sm text-code-sm font-bold text-error">19 días restantes</span>
+</div>
+<!-- Card Header & Route -->
+<div class="flex items-center justify-between gap-space-sm">
+<span class="px-2 py-0.5 bg-surface-container-high rounded text-on-surface font-code-sm text-code-sm uppercase font-semibold">R-COL-PER-02</span>
+<span class="font-code-sm text-code-sm text-on-surface-variant">TransBinacional Perú S.A.C.</span>
+</div>
+<div class="flex flex-col space-y-0.5">
+<div class="flex items-center gap-2 text-on-surface">
+<span class="font-title-sm text-title-sm font-bold">Cali (COL)</span>
+<span class="material-symbols-outlined text-secondary text-[16px]">arrow_forward</span>
+<span class="font-title-sm text-title-sm font-bold">Chiclayo (PER)</span>
+</div>
+<span class="font-body-sm text-body-sm text-on-surface-variant">1,450 km · Puente San Miguel</span>
+</div>
+<!-- Pricing Summary -->
+<div class="flex items-center justify-between py-1 bg-surface-container-low px-3 rounded-lg">
+<div class="flex flex-col">
+<span class="font-label-caps text-[10px] text-on-surface-variant uppercase">Flete Base</span>
+<span class="font-code-md text-code-md font-bold text-on-surface">$4,650.00 USD</span>
+</div>
+<div class="flex flex-col items-end">
+<span class="font-label-caps text-[10px] text-on-surface-variant uppercase">Vence Contrato</span>
+<span class="font-code-sm text-code-sm text-error font-medium">31/Mar/2026</span>
+</div>
+</div>
+<!-- Requisitos Quick State -->
+<div class="flex items-center justify-between text-on-surface-variant">
+<div class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-[16px] text-on-tertiary-container">task_alt</span>
+<span class="font-body-sm text-body-sm">5 Requisitos activos configurados</span>
+</div>
+<button class="py-1.5 px-3 rounded-lg bg-surface-container hover:bg-surface-container-high text-on-surface font-label-caps text-label-caps flex items-center gap-1 transition-colors" type="button">
+<span class="material-symbols-outlined text-[15px] text-secondary">update</span>
+          Renovar Vigencia
+        </button>
+</div>
+</article>
+<!-- Card 3: Extended Binational Trunk -->
+<article class="flex flex-col w-full bg-surface-container-lowest rounded-xl p-space-md shadow-sm space-y-space-sm">
+<div class="flex items-center justify-between gap-space-sm">
+<div class="flex items-center gap-2">
+<span class="px-2 py-0.5 bg-surface-container-high rounded text-on-surface font-code-sm text-code-sm uppercase font-semibold">R-COL-PER-03</span>
+<span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-surface-container-low text-on-tertiary-container font-label-caps text-label-caps">
+<span class="w-1.5 h-1.5 rounded-full bg-on-tertiary-container"></span>
+            Vigente
+          </span>
+</div>
+<span class="font-code-md text-code-md font-bold text-on-surface">$6,200.00 USD</span>
+</div>
+<div class="flex flex-col">
+<div class="flex items-center gap-2 text-on-surface">
+<span class="font-title-sm text-title-sm font-bold">Bogotá D.C. (COL)</span>
+<span class="material-symbols-outlined text-secondary text-[16px]">arrow_forward</span>
+<span class="font-title-sm text-title-sm font-bold">Lima (PER)</span>
+</div>
+<span class="font-body-sm text-body-sm text-on-surface-variant">2,450 km · Alianza Cootransur</span>
+</div>
+<div class="flex items-center justify-between pt-1">
+<div class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded bg-surface-container text-secondary font-code-sm text-code-sm font-medium">
+<span class="material-symbols-outlined text-[15px]">sensors</span>
+          + Precinto Satelital DIAN Obligatorio
+        </div>
+<button class="text-secondary font-title-sm text-[13px] font-semibold flex items-center gap-0.5" type="button">
+          Ver detalles
+          <span class="material-symbols-outlined text-[16px]">chevron_right</span>
+</button>
+</div>
+</article>
+</section>
+<!-- Interactive Modal / Slide-over: Document Rules Configuration -->
+<div class="hidden fixed inset-0 z-50 flex flex-col justify-end bg-inverse-surface/60 backdrop-blur-sm" id="docs-modal">
+<div class="flex flex-col w-full bg-surface-container-lowest rounded-t-2xl p-space-md max-h-[751px] overflow-y-auto space-y-space-md shadow-2xl">
+<!-- Modal Handle and Header -->
+<div class="flex flex-col space-y-1">
+<div class="w-10 h-1.5 bg-outline-variant rounded-full mx-auto mb-2"></div>
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-secondary text-[22px]">rule_settings</span>
+<span class="font-title-sm text-title-sm font-bold text-on-surface">Requisitos: R-COL-PER-01</span>
+</div>
+<button class="w-8 h-8 rounded-full bg-surface-container flex items-center justify-center text-on-surface-variant hover:text-on-surface" onclick="document.getElementById('docs-modal').classList.add('hidden')" type="button">
+<span class="material-symbols-outlined text-[18px]">close</span>
+</button>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Configure las condiciones de bloqueo y validación aduanera binacional.</p>
+</div>
+<!-- Currency Switcher Setting -->
+<div class="flex items-center justify-between p- space-sm bg-surface-container-low rounded-lg p-2.5">
+<span class="font-label-caps text-label-caps text-on-surface uppercase">Moneda de Liquidación:</span>
+<div class="flex items-center gap-1 bg-surface-container rounded-lg p-0.5 font-code-sm text-code-sm">
+<button class="px-2.5 py-1 bg-surface-container-lowest font-bold text-secondary rounded shadow-sm" type="button">USD</button>
+<button class="px-2.5 py-1 text-on-surface-variant hover:text-on-surface" type="button">COP</button>
+<button class="px-2.5 py-1 text-on-surface-variant hover:text-on-surface" type="button">PEN</button>
+</div>
+</div>
+<!-- Interactive Switch List -->
+<div class="flex flex-col space-y-space-sm">
+<!-- Toggle Item 1 -->
+<div class="flex items-center justify-between p-space-sm bg-surface-container rounded-xl gap-space-sm">
+<div class="flex flex-col min-w-0">
+<span class="font-title-sm text-[14px] font-semibold text-on-surface truncate">Carta de Porte Internacional (CPI)</span>
+<span class="font-body-sm text-[12px] text-error flex items-center gap-1">
+<span class="material-symbols-outlined text-[13px]">block</span>
+              Bloqueo automático en despacho terminal
+            </span>
+</div>
+<button aria-pressed="true" class="w-12 h-6 bg-secondary rounded-full relative transition-colors shrink-0 p-0.5" onclick="toggleSwitch(this)" type="button">
+<span class="block w-5 h-5 bg-on-secondary rounded-full shadow-md transform translate-x-6 transition-transform"></span>
+</button>
+</div>
+<!-- Toggle Item 2 -->
+<div class="flex items-center justify-between p-space-sm bg-surface-container rounded-xl gap-space-sm">
+<div class="flex flex-col min-w-0">
+<span class="font-title-sm text-[14px] font-semibold text-on-surface truncate">Manifiesto MCI DIAN / SUNAT</span>
+<span class="font-body-sm text-[12px] text-error flex items-center gap-1">
+<span class="material-symbols-outlined text-[13px]">block</span>
+              Bloqueo obligatorio en cruce de frontera
+            </span>
+</div>
+<button aria-pressed="true" class="w-12 h-6 bg-secondary rounded-full relative transition-colors shrink-0 p-0.5" onclick="toggleSwitch(this)" type="button">
+<span class="block w-5 h-5 bg-on-secondary rounded-full shadow-md transform translate-x-6 transition-transform"></span>
+</button>
+</div>
+<!-- Toggle Item 3 -->
+<div class="flex items-center justify-between p-space-sm bg-surface-container rounded-xl gap-space-sm">
+<div class="flex flex-col min-w-0">
+<span class="font-title-sm text-[14px] font-semibold text-on-surface truncate">Cumplido Físico con Firma</span>
+<span class="font-body-sm text-[12px] text-on-secondary-fixed-variant flex items-center gap-1">
+<span class="material-symbols-outlined text-[13px]">payments</span>
+              Bloquea saldo final y liquidación contable
+            </span>
+</div>
+<button aria-pressed="true" class="w-12 h-6 bg-secondary rounded-full relative transition-colors shrink-0 p-0.5" onclick="toggleSwitch(this)" type="button">
+<span class="block w-5 h-5 bg-on-secondary rounded-full shadow-md transform translate-x-6 transition-transform"></span>
+</button>
+</div>
+<!-- Toggle Item 4 (Disabled/Inactive Example) -->
+<div class="flex items-center justify-between p-space-sm bg-surface-container rounded-xl gap-space-sm">
+<div class="flex flex-col min-w-0">
+<span class="font-title-sm text-[14px] font-semibold text-on-surface truncate">Certificado Fitosanitario (ICA / SENASA)</span>
+<span class="font-body-sm text-[12px] text-on-surface-variant">Solo exigible para carga perecedera y alimentos</span>
+</div>
+<button aria-pressed="false" class="w-12 h-6 bg-outline-variant rounded-full relative transition-colors shrink-0 p-0.5" onclick="toggleSwitch(this)" type="button">
+<span class="block w-5 h-5 bg-surface-container-lowest rounded-full shadow-md transform translate-x-0.5 transition-transform"></span>
+</button>
+</div>
+</div>
+<!-- Action Footer -->
+<div class="flex items-center gap-space-sm pt-space-xs pb-safe">
+<button class="w-1/3 py-3 rounded-lg bg-surface-container hover:bg-surface-container-high text-on-surface font-title-sm text-title-sm font-semibold transition-colors" onclick="document.getElementById('docs-modal').classList.add('hidden')" type="button">
+          Cancelar
+        </button>
+<button class="w-2/3 py-3 rounded-lg bg-secondary hover:bg-secondary-container text-on-secondary font-title-sm text-title-sm font-semibold flex items-center justify-center gap-2 shadow-md transition-all active:scale-[0.98]" onclick="saveAndCloseModal()" type="button">
+<span class="material-symbols-outlined text-[19px]">save</span>
+          Guardar Configuración
+        </button>
+</div>
+</div>
+</div>
+<script>
+    function toggleSwitch(btn) {
+      const isPressed = btn.getAttribute('aria-pressed') === 'true';
+      const knob = btn.firstElementChild;
+      if (isPressed) {
+        btn.setAttribute('aria-pressed', 'false');
+        btn.className = 'w-12 h-6 bg-outline-variant rounded-full relative transition-colors shrink-0 p-0.5';
+        knob.className = 'block w-5 h-5 bg-surface-container-lowest rounded-full shadow-md transform translate-x-0.5 transition-transform';
+      } else {
+        btn.setAttribute('aria-pressed', 'true');
+        btn.className = 'w-12 h-6 bg-secondary rounded-full relative transition-colors shrink-0 p-0.5';
+        knob.className = 'block w-5 h-5 bg-on-secondary rounded-full shadow-md transform translate-x-6 transition-transform';
+      }
+    }
+
+    function saveAndCloseModal() {
+      const modal = document.getElementById('docs-modal');
+      modal.classList.add('hidden');
+    }
+  </script>
+</div></main><nav class="fixed bottom-0 w-full z-50 pb-safe bg-surface/90 backdrop-blur-xl shadow-[0_-2px_12px_rgba(0,0,0,0.05)]" data-active-classes="text-secondary font-semibold"><div class="flex items-center justify-around h-16 px-space-xs"><a class="flex flex-col items-center justify-center min-w-[60px] h-11 text-on-surface-variant hover:text-on-surface transition-all gap-0.5" data-path="inicio" href="#"><span class="material-symbols-outlined text-[20px]">grid_view</span><span class="font-label-caps text-[10px] leading-tight">Inicio</span></a><a class="flex flex-col items-center justify-center min-w-[60px] h-11 text-on-surface-variant hover:text-on-surface transition-all gap-0.5" data-path="flota" href="#"><span class="material-symbols-outlined text-[20px]">directions_bus</span><span class="font-label-caps text-[10px] leading-tight">Flota</span></a><a class="flex flex-col items-center justify-center min-w-[60px] h-11 text-on-surface-variant hover:text-on-surface transition-all gap-0.5" data-path="viajes" href="#"><span class="material-symbols-outlined text-[20px]">alt_route</span><span class="font-label-caps text-[10px] leading-tight">Viajes</span></a><a aria-current="page" class="flex flex-col items-center justify-center min-w-[60px] h-11 transition-all gap-0.5 text-secondary font-semibold" data-path="tarifas-y-requisitos" href="#"><span class="material-symbols-outlined text-[20px]">request_quote</span><span class="font-label-caps text-[10px] leading-tight">Tarifas</span></a><a class="flex flex-col items-center justify-center min-w-[60px] h-11 text-on-surface-variant hover:text-on-surface transition-all gap-0.5" data-path="mas" href="#"><span class="material-symbols-outlined text-[20px]">tune</span><span class="font-label-caps text-[10px] leading-tight">Más</span></a></div></nav></body></html>

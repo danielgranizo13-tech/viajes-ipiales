@@ -1,0 +1,440 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+enum Role {
+  ADMIN
+  SUPERVISOR
+  CONTADOR
+  GERENCIA
+}
+
+enum Stage {
+  PROGRAMADO
+  CARGANDO
+  EN_RUTA
+  DESCARGANDO
+  RETORNANDO
+  DESCANSO
+  DISPONIBLE
+  CANCELADO
+  HISTORICO
+}
+
+model User {
+  id           String          @id
+  name         String          @db.VarChar(120)
+  email        String          @unique @db.VarChar(254)
+  role         Role
+  passwordHash String
+  active       Boolean         @default(true)
+  lastLoginAt  DateTime?       @db.Timestamptz(3)
+  sessions     AuthSession[]
+  challenges   AuthChallenge[]
+  security     UserSecurity?
+}
+
+model AuthSession {
+  id        String    @id
+  userId    String
+  tokenHash String    @unique @db.VarChar(64)
+  createdAt DateTime  @db.Timestamptz(3)
+  expiresAt DateTime  @db.Timestamptz(3)
+  revokedAt DateTime? @db.Timestamptz(3)
+  ip        String    @db.VarChar(100)
+  user      User      @relation(fields: [userId], references: [id], onDelete: Restrict)
+
+  @@index([userId])
+  @@index([expiresAt])
+}
+
+model AuthChallenge {
+  id        String    @id
+  userId    String
+  tokenHash String    @unique @db.VarChar(64)
+  purpose   String    @db.VarChar(20)
+  createdAt DateTime  @db.Timestamptz(3)
+  expiresAt DateTime  @db.Timestamptz(3)
+  usedAt    DateTime? @db.Timestamptz(3)
+  attempts  Int       @default(0)
+  user      User      @relation(fields: [userId], references: [id], onDelete: Restrict)
+
+  @@index([userId])
+  @@index([expiresAt])
+}
+
+model UserSecurity {
+  userId                     String    @id
+  totpSecretEncrypted        String?
+  totpPendingSecretEncrypted String?
+  totpPendingExpiresAt       DateTime? @db.Timestamptz(3)
+  lastTotpTimeStep           Int?
+  user                       User      @relation(fields: [userId], references: [id], onDelete: Restrict)
+}
+
+model RolePermission {
+  role      Role     @id
+  permisos  String[]
+  updatedAt DateTime @db.Timestamptz(3)
+  updatedBy String?
+}
+
+model Company {
+  id       String    @id
+  name     String    @unique @db.VarChar(150)
+  ruc      String?   @db.VarChar(40)
+  active   Boolean   @default(true)
+  vehicles Vehicle[]
+  drivers  Driver[]
+  trailers Trailer[]
+  trips    Trip[]
+}
+
+model Trailer {
+  id        String   @id
+  plate     String   @unique @db.VarChar(30)
+  companyId String?
+  capacity  Float
+  active    Boolean  @default(true)
+  company   Company? @relation(fields: [companyId], references: [id], onDelete: Restrict)
+  trips     Trip[]
+}
+
+model Vehicle {
+  ownerDriverId String?  @unique
+  ownerDriver   Driver?  @relation(fields: [ownerDriverId], references: [id], onDelete: Restrict)
+  id            String   @id
+  plate         String   @unique @db.VarChar(30)
+  company       String   @db.VarChar(150)
+  capacity      Float
+  blocked       Boolean  @default(false)
+  companyId     String?
+  active        Boolean  @default(true)
+  companyRecord Company? @relation(fields: [companyId], references: [id], onDelete: Restrict)
+  trips         Trip[]
+  turnRequests  TurnRequest[]
+}
+
+model Driver {
+  ownedVehicles Vehicle[]
+  id            String   @id
+  name          String   @db.VarChar(120)
+  phone         String   @db.VarChar(40)
+  company       String   @db.VarChar(150)
+  companyId     String?
+  active        Boolean  @default(true)
+  companyRecord Company? @relation(fields: [companyId], references: [id], onDelete: Restrict)
+  trips         Trip[]
+  turnRequests  TurnRequest[]
+}
+
+model Route {
+  id          String  @id
+  name        String  @db.VarChar(150)
+  origin      String  @db.VarChar(120)
+  destination String  @db.VarChar(120)
+  country     String  @db.VarChar(20)
+  cycleDays   Float
+  yellowHours Float
+  active      Boolean @default(true)
+  trips       Trip[]
+}
+
+model Trip {
+  id                   String         @id
+  code                 String         @unique @db.VarChar(40)
+  vehicleId            String
+  driverId             String
+  routeId              String?
+  declaredRoute         String?        @db.VarChar(160)
+  companyId            String?
+  trailerId            String?
+  departureAt          DateTime       @db.Timestamptz(3)
+  estimatedAvailableAt DateTime?      @db.Timestamptz(3)
+  stage                Stage
+  cargo                String         @db.VarChar(500)
+  client               String         @db.VarChar(150)
+  blocked              Boolean        @default(false)
+  cancellationReason   String?
+  cancelledAt          DateTime?      @db.Timestamptz(3)
+  historical           Boolean        @default(false)
+  sourceReference      String?
+  vehicle              Vehicle        @relation(fields: [vehicleId], references: [id], onDelete: Restrict)
+  driver               Driver         @relation(fields: [driverId], references: [id], onDelete: Restrict)
+  route                Route?         @relation(fields: [routeId], references: [id], onDelete: Restrict)
+  trailer              Trailer?       @relation(fields: [trailerId], references: [id], onDelete: Restrict)
+  company              Company?       @relation(fields: [companyId], references: [id], onDelete: Restrict)
+  events               TripEvent[]
+  accounting           Accounting?
+  importRecords        ImportRecord[]
+  invoices             Invoice[]
+  payments             Payment[]
+  expenses             Expense[]
+  turnRequests         TurnRequest[]
+  // Active-assignment uniqueness is enforced by partial indexes in the SQL migration.
+
+  @@index([departureAt])
+  @@index([routeId, stage])
+}
+
+model TripEvent {
+  id       String   @id
+  tripId   String
+  stage    Stage
+  at       DateTime @db.Timestamptz(3)
+  note     String   @db.VarChar(2000)
+  userName String   @db.VarChar(120)
+  trip     Trip     @relation(fields: [tripId], references: [id], onDelete: Restrict)
+
+  @@index([tripId, at])
+}
+
+model Accounting {
+  tripId   String  @id
+  currency String  @default("USD") @db.VarChar(3)
+  freight  Decimal @db.Decimal(14, 2)
+  cost     Decimal @db.Decimal(14, 2)
+  fuel     Decimal @db.Decimal(14, 2)
+  advance  Decimal @db.Decimal(14, 2)
+  invoice  String  @default("") @db.VarChar(100)
+  paid     Boolean @default(false)
+  closed   Boolean @default(false)
+  trip     Trip    @relation(fields: [tripId], references: [id], onDelete: Restrict)
+}
+
+model Audit {
+  id       String   @id
+  at       DateTime @db.Timestamptz(3)
+  userName String   @db.VarChar(120)
+  action   String   @db.VarChar(100)
+  detail   String
+
+  @@index([at])
+}
+
+model ImportBatch {
+  id          String         @id
+  fileName    String
+  sha256      String         @db.VarChar(64)
+  sheetName   String
+  createdAt   DateTime       @db.Timestamptz(3)
+  createdBy   String
+  status      String         @db.VarChar(20)
+  confirmedAt DateTime?      @db.Timestamptz(3)
+  options     Json
+  rows        Json
+  summary     Json
+  records     ImportRecord[]
+
+  @@index([createdAt])
+}
+
+model ImportRecord {
+  id          String      @id
+  batchId     String
+  rowNumber   Int
+  fingerprint String      @unique
+  tripId      String
+  batch       ImportBatch @relation(fields: [batchId], references: [id], onDelete: Restrict)
+  trip        Trip        @relation(fields: [tripId], references: [id], onDelete: Restrict)
+
+  @@index([batchId])
+}
+
+model DocumentRecord {
+  id           String    @id
+  originalName String
+  storedName   String    @unique
+  mimeType     String    @db.VarChar(150)
+  size         Int
+  sha256       String    @db.VarChar(64)
+  entityType   String    @db.VarChar(20)
+  entityId     String
+  category     String    @db.VarChar(100)
+  expiresAt    DateTime? @db.Timestamptz(3)
+  createdAt    DateTime  @db.Timestamptz(3)
+  createdBy    String
+  active       Boolean   @default(true)
+
+  @@index([entityType, entityId])
+  @@index([expiresAt])
+}
+
+model Invoice {
+  id       String    @id
+  tripId   String
+  number   String    @db.VarChar(100)
+  currency String    @db.VarChar(3)
+  total    Decimal   @db.Decimal(14, 2)
+  issuedAt DateTime  @db.Timestamptz(3)
+  dueAt    DateTime? @db.Timestamptz(3)
+  status   String    @db.VarChar(10)
+  note     String
+  trip     Trip      @relation(fields: [tripId], references: [id], onDelete: Restrict)
+  payments Payment[]
+
+  @@index([tripId])
+}
+
+model Payment {
+  id           String    @id
+  tripId       String
+  invoiceId    String?
+  currency     String    @db.VarChar(3)
+  amount       Decimal   @db.Decimal(14, 2)
+  paidAt       DateTime  @db.Timestamptz(3)
+  reference    String    @db.VarChar(200)
+  reconciled   Boolean   @default(false)
+  reconciledAt DateTime? @db.Timestamptz(3)
+  reconciledBy String?
+  note         String
+  status       String    @default("ACTIVE") @db.VarChar(10)
+  trip         Trip      @relation(fields: [tripId], references: [id], onDelete: Restrict)
+  invoice      Invoice?  @relation(fields: [invoiceId], references: [id], onDelete: Restrict)
+
+  @@index([tripId])
+}
+
+model Expense {
+  id         String   @id
+  tripId     String
+  category   String   @db.VarChar(100)
+  amount     Decimal  @db.Decimal(14, 2)
+  currency   String   @db.VarChar(3)
+  incurredAt DateTime @db.Timestamptz(3)
+  reference  String   @db.VarChar(200)
+  note       String
+  status     String   @default("ACTIVE") @db.VarChar(10)
+  trip       Trip     @relation(fields: [tripId], references: [id], onDelete: Restrict)
+
+  @@index([tripId])
+}
+
+model TurnRequest {
+  id          String    @id
+  code        String    @unique @db.VarChar(20)
+  tripId      String
+  vehicleId   String
+  driverId    String
+  sequence    Int
+  arrivalAt   DateTime  @db.Timestamptz(3)
+  requestedAt DateTime  @db.Timestamptz(3)
+  status      String    @db.VarChar(20)
+  calledAt    DateTime? @db.Timestamptz(3)
+  calledBy    String?
+  fulfilledAt DateTime? @db.Timestamptz(3)
+  newTripId   String?
+  trip        Trip      @relation(fields: [tripId], references: [id], onDelete: Restrict)
+  vehicle     Vehicle   @relation(fields: [vehicleId], references: [id], onDelete: Restrict)
+  driver      Driver    @relation(fields: [driverId], references: [id], onDelete: Restrict)
+
+  @@index([status, requestedAt, sequence])
+  @@index([tripId])
+  @@index([vehicleId, driverId, status])
+}
+
+model TripDraft {
+  id          String    @id
+  routeId     String?
+  departureAt DateTime? @db.Timestamptz(3)
+  cargo       String    @default("") @db.VarChar(500)
+  client      String    @default("") @db.VarChar(150)
+  vehicleId   String?
+  driverId    String?
+  trailerId   String?
+  status      String    @db.VarChar(20)
+  tripId      String?
+  createdAt   DateTime  @db.Timestamptz(3)
+  updatedAt   DateTime  @db.Timestamptz(3)
+  createdBy   String
+
+  @@index([status, departureAt])
+}
+
+model RouteTariff {
+  id            String    @id
+  routeId       String
+  companyId     String?
+  currency      String    @db.VarChar(3)
+  amount        Decimal   @db.Decimal(14, 2)
+  effectiveFrom DateTime  @db.Timestamptz(3)
+  effectiveTo   DateTime? @db.Timestamptz(3)
+  active        Boolean   @default(true)
+  note          String    @default("")
+  updatedAt     DateTime  @db.Timestamptz(3)
+  updatedBy     String
+
+  @@index([routeId, companyId, effectiveFrom])
+}
+
+model RouteRequirement {
+  id                String   @id
+  routeId           String   @unique
+  requiredDocuments Json
+  active            Boolean  @default(false)
+  updatedAt         DateTime @db.Timestamptz(3)
+  updatedBy         String
+}
+
+model RouteWorkbookRow {
+  id        String @id
+  tipo      String
+  rowNumber Int
+  fields    Json
+  overrides Json
+}
+
+model OperationDetail {
+  id             String   @id
+  tripId         String   @unique
+  planilla       String   @default("") @db.VarChar(100)
+  cpi            String   @default("") @db.VarChar(100)
+  carrierInvoice String   @default("") @db.VarChar(100)
+  cashReference  String   @default("") @db.VarChar(100)
+  note           String   @default("")
+  reportFields   Json     @default("{}")
+  updatedAt      DateTime @db.Timestamptz(3)
+  updatedBy      String
+}
+
+model ImportAlias {
+  id        String   @id
+  source    String   @unique @db.VarChar(150)
+  routeId   String
+  active    Boolean  @default(true)
+  updatedAt DateTime @db.Timestamptz(3)
+  updatedBy String
+}
+
+model PublicAvailabilityCheckIn {
+  id         String   @id
+  sequence   Int      @unique
+  queuePosition Int?
+  assignedTurnNumber Int?
+  location   String   @db.VarChar(160)
+  loadStatus           String   @db.VarChar(10)
+  loadingWhen           String   @db.VarChar(10)
+  loadingDate           DateTime? @db.Date
+  enPlanta               Boolean?
+  horaEstimadaLlegada    String?  @db.VarChar(5)
+  plate                String   @db.VarChar(30)
+  driverName           String   @db.VarChar(120)
+  documentId           String   @unique
+  status               String   @default("WAITING") @db.VarChar(20)
+  invoiceNumber        String?  @db.VarChar(80)
+  trailerPlate         String?  @db.VarChar(30)
+  destination          String?  @db.VarChar(160)
+  dispatchedAt         DateTime? @db.Timestamptz(3)
+  completedAt          DateTime? @db.Timestamptz(3)
+  createdAt            DateTime @db.Timestamptz(3)
+
+  @@index([createdAt])
+  @@index([status, queuePosition])
+  @@index([status, loadingDate, queuePosition])
+  @@unique([loadingDate, queuePosition])
+}

@@ -1,0 +1,421 @@
+<!DOCTYPE html>
+
+<html lang="es"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" name="viewport"/><meta content="mobile_tab" name="shell-type"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@500;600&amp;display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{width:100vw;margin:0;padding:0;}body{overscroll-behavior:none;}.pb-safe{padding-bottom:env(safe-area-inset-bottom,0px);}.pt-safe{padding-top:env(safe-area-inset-top,0px);}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { colors: { "on-tertiary": "#ffffff", "on-primary-container": "#77849c", "surface-container-lowest": "#ffffff", "tertiary-fixed-dim": "#b6c4ff", "primary-container": "#0e1c2f", "surface-variant": "#d3e4fe", "inverse-surface": "#213145", "secondary-container": "#316bf3", "secondary-fixed": "#dbe1ff", "error-container": "#ffdad6", "on-primary-fixed-variant": "#3a475c", "on-primary-fixed": "#0e1c2f", "outline-variant": "#c5c6cd", "on-surface-variant": "#44474c", "surface-bright": "#f8f9ff", "surface-container": "#e5eeff", "surface-tint": "#525f75", "secondary": "#0051d5", "on-secondary-container": "#fefcff", "on-tertiary-container": "#6780d3", "surface-dim": "#cbdbf5", "primary-fixed": "#d6e3fe", "error": "#ba1a1a", "inverse-primary": "#bac7e1", "on-tertiary-fixed": "#00164e", "on-surface": "#0b1c30", "surface-container-highest": "#d3e4fe", "on-secondary": "#ffffff", "surface": "#f8f9ff", "on-primary": "#ffffff", "on-background": "#0b1c30", "primary": "#000000", "on-tertiary-fixed-variant": "#264191", "tertiary": "#000000", "on-error-container": "#93000a", "background": "#f8f9ff", "primary-fixed-dim": "#bac7e1", "on-secondary-fixed-variant": "#003ea8", "tertiary-container": "#00164e", "inverse-on-surface": "#eaf1ff", "on-secondary-fixed": "#00174b", "surface-container-low": "#eff4ff", "surface-container-high": "#dce9ff", "on-error": "#ffffff", "tertiary-fixed": "#dce1ff", "outline": "#75777d", "secondary-fixed-dim": "#b4c5ff" }, borderRadius: { "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px" }, spacing: { "space-xs": "0.25rem", "space-2xl": "3rem", "space-xl": "2rem", "space-lg": "1.5rem", "gutter-desktop": "1.5rem", "margin": "1rem", "space-sm": "0.5rem", "space-md": "1rem", "margin-desktop": "2rem", "gutter": "1rem" }, fontFamily: { "body-sm": ["Inter"], "body-lg": ["Inter"], "headline-lg": ["Inter"], "label-md": ["Inter"], "data-mono": ["JetBrains Mono"], "label-sm": ["Inter"], "headline-xl": ["Inter"], "body-md": ["Inter"], "title-sm": ["Inter"], "title-md": ["Inter"], "headline-lg-mobile": ["Inter"], "label-lg": ["Inter"], "headline-xl-mobile": ["Inter"] }, fontSize: { "body-sm": ["12px", { "lineHeight": "16px", "fontWeight": "400" }], "body-lg": ["16px", { "lineHeight": "24px", "fontWeight": "400" }], "headline-lg": ["24px", { "lineHeight": "32px", "letterSpacing": "-0.01em", "fontWeight": "600" }], "label-md": ["12px", { "lineHeight": "16px", "letterSpacing": "0.02em", "fontWeight": "600" }], "data-mono": ["13px", { "lineHeight": "18px", "fontWeight": "500" }], "label-sm": ["11px", { "lineHeight": "14px", "letterSpacing": "0.04em", "fontWeight": "700" }], "headline-xl": ["36px", { "lineHeight": "44px", "letterSpacing": "-0.02em", "fontWeight": "700" }], "body-md": ["14px", { "lineHeight": "20px", "fontWeight": "400" }], "title-sm": ["16px", { "lineHeight": "22px", "fontWeight": "600" }], "title-md": ["18px", { "lineHeight": "24px", "fontWeight": "600" }], "headline-lg-mobile": ["20px", { "lineHeight": "28px", "fontWeight": "600" }], "label-lg": ["14px", { "lineHeight": "20px", "fontWeight": "500" }], "headline-xl-mobile": ["28px", { "lineHeight": "36px", "letterSpacing": "-0.01em", "fontWeight": "700" }] } } } }</script><style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head><body class="bg-surface font-body-md text-body-md text-on-surface flex flex-col min-h-screen selection:bg-secondary-fixed"><header class="fixed top-0 w-full z-50 bg-surface/90 backdrop-blur-xl shadow-[0_1px_8px_rgba(0,0,0,0.04)] pt-safe"><div class="h-16 px-margin flex items-center justify-between gap-space-sm"><div class="flex items-center gap-space-sm min-w-0"><div class="w-9 h-9 rounded-lg bg-primary flex items-center justify-center flex-shrink-0"><span class="material-symbols-outlined text-on-primary text-[20px]">local_shipping</span></div><div class="flex flex-col min-w-0"><div class="flex items-center gap-space-xs"><span class="font-title-sm text-title-sm text-on-surface tracking-tight truncate">TransporteOps</span></div><div class="flex items-center gap-1.5"><span class="inline-block w-2 h-2 rounded-full bg-emerald-600 animate-pulse"></span><span class="font-data-mono text-body-sm text-on-surface-variant font-medium tracking-tight truncate">BINACIONAL: EC-PE EN LÍNEA</span></div></div></div><div class="flex items-center gap-1 flex-shrink-0"><button aria-label="Alertas operativas" class="w-11 h-11 rounded-lg flex items-center justify-center text-on-surface-variant hover:text-on-surface relative transition-colors"><span class="material-symbols-outlined text-[22px]">notifications</span><span class="absolute top-2.5 right-2.5 w-2 h-2 rounded-full bg-error ring-2 ring-surface"></span></button><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center ml-1 flex-shrink-0"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></div></header><main class="flex-1 flex flex-col relative w-full px-margin pt-16 pb-24 bg-surface"><div class="flex flex-col w-full pb-6 space-y-4">
+<!-- Sub-header & Mode Switcher -->
+<div class="flex items-center justify-between gap-2 pt-1">
+<div class="flex items-center gap-2">
+<h1 class="font-headline-lg-mobile text-headline-lg-mobile text-on-surface">Planificar Viaje</h1>
+<span class="inline-flex items-center px-2 py-0.5 rounded-full bg-secondary-fixed text-on-secondary-fixed font-label-sm text-label-sm tracking-wide">
+        NUEVO DESPACHO
+      </span>
+</div>
+<!-- Toggle View Mode Button -->
+<button class="flex items-center gap-1.5 px-3 py-2 rounded-lg bg-surface-container hover:bg-surface-container-high text-on-surface transition-colors" id="toggleViewBtn" type="button">
+<span class="material-symbols-outlined text-[18px] text-secondary">format_list_bulleted</span>
+<span class="font-label-md text-label-md">Ver viajes</span>
+</button>
+</div>
+<!-- Stepper Indicator -->
+<div class="bg-surface-container-lowest p-3 rounded-xl shadow-sm space-y-2">
+<div class="flex items-center justify-between text-on-surface">
+<!-- Step 1: Completed -->
+<div class="flex items-center gap-1.5 flex-1 min-w-0">
+<div class="w-6 h-6 rounded-full bg-emerald-600 text-surface-container-lowest flex items-center justify-center flex-shrink-0">
+<span class="material-symbols-outlined text-[16px] font-bold">check</span>
+</div>
+<div class="flex flex-col min-w-0 pr-1">
+<span class="font-label-sm text-label-sm text-on-surface truncate">Paso 1</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant truncate">Ruta y Carga</span>
+</div>
+</div>
+<div class="w-4 h-[2px] bg-secondary flex-shrink-0 mx-1"></div>
+<!-- Step 2: Active -->
+<div class="flex items-center gap-1.5 flex-1 min-w-0 bg-secondary-container/10 px-2 py-1 rounded-lg">
+<div class="w-6 h-6 rounded-full bg-secondary text-on-secondary flex items-center justify-center flex-shrink-0 font-label-sm text-label-sm font-bold">
+          2
+        </div>
+<div class="flex flex-col min-w-0">
+<span class="font-label-sm text-label-sm text-secondary truncate font-semibold">Paso 2</span>
+<span class="font-body-sm text-body-sm text-on-surface truncate font-medium">Asignación Flota</span>
+</div>
+</div>
+<div class="w-4 h-[2px] bg-surface-container-highest flex-shrink-0 mx-1"></div>
+<!-- Step 3: Pending -->
+<div class="flex items-center gap-1.5 flex-1 min-w-0 opacity-60">
+<div class="w-6 h-6 rounded-full bg-surface-container-highest text-on-surface-variant flex items-center justify-center flex-shrink-0 font-label-sm text-label-sm">
+          3
+        </div>
+<div class="flex flex-col min-w-0">
+<span class="font-label-sm text-label-sm text-on-surface-variant truncate">Paso 3</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant truncate">Resumen</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Collapsible Step 1 Summary Banner -->
+<details class="group bg-surface-container-low rounded-xl overflow-hidden shadow-sm transition-all">
+<summary class="flex items-center justify-between p-3.5 cursor-pointer list-none select-none">
+<div class="flex items-center gap-2.5 min-w-0">
+<span class="material-symbols-outlined text-secondary text-[20px]">verified</span>
+<div class="flex flex-col min-w-0">
+<div class="flex items-center gap-1.5">
+<span class="font-title-sm text-title-sm text-on-surface truncate">Quito [EC]</span>
+<span class="material-symbols-outlined text-[16px] text-on-surface-variant">arrow_forward</span>
+<span class="font-title-sm text-title-sm text-on-surface truncate">Ipiales [CO-PE]</span>
+</div>
+<span class="font-body-sm text-body-sm text-on-surface-variant truncate">26.0 Ton • Alimentos perecibles • $2,850 USD</span>
+</div>
+</div>
+<div class="flex items-center gap-1 flex-shrink-0 text-on-surface-variant group-open:rotate-180 transition-transform">
+<span class="material-symbols-outlined text-[20px]">expand_more</span>
+</div>
+</summary>
+<div class="px-3.5 pb-3.5 pt-1 space-y-2.5 bg-surface-container-lowest">
+<div class="grid grid-cols-2 gap-2 text-on-surface">
+<div class="p-2 rounded-lg bg-surface-container-low">
+<span class="block font-label-sm text-label-sm text-on-surface-variant">Aduana Binacional</span>
+<span class="font-data-mono text-data-mono font-semibold">Rumichaca (Paso Norte)</span>
+</div>
+<div class="p-2 rounded-lg bg-surface-container-low">
+<span class="block font-label-sm text-label-sm text-on-surface-variant">Ventana Despacho</span>
+<span class="font-data-mono text-data-mono font-semibold">29 Oct, 07:00 AM</span>
+</div>
+<div class="p-2 rounded-lg bg-surface-container-low">
+<span class="block font-label-sm text-label-sm text-on-surface-variant">Modalidad Carga</span>
+<span class="font-body-sm text-body-sm font-medium">Refrigerada (-4°C)</span>
+</div>
+<div class="p-2 rounded-lg bg-surface-container-low">
+<span class="block font-label-sm text-label-sm text-on-surface-variant">Código Booking</span>
+<span class="font-data-mono text-data-mono font-semibold">BKG-UIO-9941</span>
+</div>
+</div>
+<button class="w-full py-2 text-center text-secondary font-label-md text-label-md hover:underline" type="button">
+        Editar datos del Paso 1
+      </button>
+</div>
+</details>
+<!-- Step 2: Form Content Container -->
+<form class="space-y-4" id="fleetAssignmentForm" onsubmit="event.preventDefault();">
+<!-- Field 1: Empresa Transportista -->
+<div class="bg-surface-container-lowest p-4 rounded-xl shadow-sm space-y-2">
+<label class="flex items-center justify-between font-label-md text-label-md text-on-surface-variant" for="selectEmpresa">
+<span>Empresa Transportista Asignada *</span>
+<span class="text-emerald-700 font-label-sm text-label-sm flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px]">shield</span> Habilitada SENAE
+        </span>
+</label>
+<div class="relative">
+<select class="w-full h-14 pl-12 pr-10 bg-surface-container-low text-on-surface font-title-sm text-title-sm rounded-lg appearance-none focus:outline-none focus:bg-surface-container-lowest transition-colors" id="selectEmpresa">
+<option selected="" value="transandina">TransAndina Express S.A.</option>
+<option value="panamericana">Panamericana Carga Sur Ltda.</option>
+<option value="andina_flota">Consorcio Binacional Andino</option>
+</select>
+<div class="absolute inset-y-0 left-0 pl-3.5 flex items-center pointer-events-none text-secondary">
+<span class="material-symbols-outlined text-[24px]">corporate_fare</span>
+</div>
+<div class="absolute inset-y-0 right-0 pr-3.5 flex items-center pointer-events-none text-on-surface-variant">
+<span class="material-symbols-outlined text-[22px]">unfold_more</span>
+</div>
+</div>
+<div class="flex items-center justify-between px-1">
+<span class="font-data-mono text-body-sm text-on-surface-variant">RUC: 1792348192001</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Flota Total: 42 tractos</span>
+</div>
+</div>
+<!-- Field 2: Vehículo / Tracto with CONFLICT STATE -->
+<div class="bg-surface-container-lowest p-4 rounded-xl shadow-sm space-y-3">
+<div class="flex items-center justify-between">
+<label class="font-label-md text-label-md text-on-surface-variant" for="selectTracto">
+          Vehículo / Tracto Principal *
+        </label>
+<span class="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full bg-error-container text-on-error-container font-label-sm text-label-sm font-semibold" id="badgeEstadoTracto">
+<span class="material-symbols-outlined text-[14px]">cancel</span>
+          BLOQUEADO / NO DISP.
+        </span>
+</div>
+<div class="relative">
+<select class="w-full h-14 pl-12 pr-10 bg-error-container/30 text-on-surface font-data-mono text-title-sm rounded-lg appearance-none focus:outline-none transition-colors" id="selectTracto">
+<option selected="" value="PBX-1234">PBX-1234 • Kenworth T680 (En Atraso)</option>
+<option value="PDG-9012">PDG-9012 • Freightliner Cascadia (Disponible)</option>
+<option value="TBH-4410">TBH-4410 • International ProStar (Disponible)</option>
+<option value="PBA-7701">PBA-7701 • Scania R500 (Mantenimiento)</option>
+</select>
+<div class="absolute inset-y-0 left-0 pl-3.5 flex items-center pointer-events-none text-error">
+<span class="material-symbols-outlined text-[24px]">front_loader</span>
+</div>
+<div class="absolute inset-y-0 right-0 pr-3.5 flex items-center pointer-events-none text-on-surface-variant">
+<span class="material-symbols-outlined text-[22px]">unfold_more</span>
+</div>
+</div>
+<!-- CRITICAL ERROR & FLEET CONFLICT CARD -->
+<div class="p-4 rounded-xl bg-error-container text-on-error-container space-y-3" id="conflictAlertCard">
+<div class="flex items-start gap-2.5">
+<div class="w-8 h-8 rounded-full bg-error text-on-error flex items-center justify-center flex-shrink-0 mt-0.5">
+<span class="material-symbols-outlined text-[18px]">warning</span>
+</div>
+<div class="flex flex-col min-w-0">
+<span class="font-title-sm text-title-sm font-bold text-on-error-container">
+              Conflicto de flota: Vehículo ocupado / bloqueado
+            </span>
+<p class="font-body-md text-body-md text-on-error-container mt-1">
+              El tracto <span class="font-data-mono font-semibold">PBX-1234</span> no puede ser asignado para el 29 de Octubre. <strong>Motivo:</strong> Registro de atraso activo (+6h) en SENAE aduana Rumichaca por aforo físico en Viaje <strong>#VIA-2025-0892</strong>. Liberación prevista: <strong>30 Oct 04:00 AM</strong>.
+            </p>
+</div>
+</div>
+<!-- Quick Resolve Recommendation -->
+<div class="p-3 bg-surface-container-lowest/80 rounded-lg flex flex-col gap-2">
+<div class="flex items-center gap-1.5 text-on-surface">
+<span class="material-symbols-outlined text-[18px] text-secondary">tips_and_updates</span>
+<span class="font-label-md text-label-md font-semibold">Sugerencia inteligente de despacho:</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+            Unidad <span class="font-data-mono font-semibold text-on-surface">PDG-9012</span> (Disponible confirmado en Patio Carcelén, Quito con tanque lleno e inspección técnica al día).
+          </p>
+<button class="w-full h-11 flex items-center justify-center gap-2 rounded-lg bg-secondary text-on-secondary font-label-lg text-label-lg active:scale-[0.98] transition-transform shadow-sm" id="btnAutoAssign" type="button">
+<span class="material-symbols-outlined text-[18px]">swap_horiz</span>
+            Auto-asignar PDG-9012
+          </button>
+</div>
+</div>
+</div>
+<!-- Field 3: Conductor Acreditado -->
+<div class="bg-surface-container-lowest p-4 rounded-xl shadow-sm space-y-2">
+<div class="flex items-center justify-between">
+<label class="font-label-md text-label-md text-on-surface-variant" for="selectConductor">
+          Conductor Acreditado Binacional *
+        </label>
+<span class="font-label-sm text-label-sm text-on-surface-variant flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px]">badge</span> Licencia Tipo E
+        </span>
+</div>
+<div class="relative">
+<select class="w-full h-14 pl-12 pr-10 bg-surface-container-low text-on-surface font-title-sm text-title-sm rounded-lg appearance-none focus:outline-none transition-colors" id="selectConductor">
+<option selected="" value="manuel_soria">Manuel Soria (Turno Descansado • Cert. BASC)</option>
+<option value="raul_cardenas">Raúl Cárdenas (Disponible en Patio Quito)</option>
+<option value="jorge_mendoza">Jorge Mendoza (Disponible • En Reserva)</option>
+</select>
+<div class="absolute inset-y-0 left-0 pl-3.5 flex items-center pointer-events-none text-secondary">
+<span class="material-symbols-outlined text-[24px]">airline_seat_recline_normal</span>
+</div>
+<div class="absolute inset-y-0 right-0 pr-3.5 flex items-center pointer-events-none text-on-surface-variant">
+<span class="material-symbols-outlined text-[22px]">unfold_more</span>
+</div>
+</div>
+<div class="flex items-center justify-between px-1 text-on-surface-variant font-body-sm text-body-sm">
+<span>Horas de volante rest.: <strong>42h semana</strong></span>
+<span class="text-emerald-700 font-semibold flex items-center gap-0.5">
+<span class="material-symbols-outlined text-[14px]">check_circle</span> Doc. Vigente
+        </span>
+</div>
+</div>
+<!-- Field 4: Tipo de Arrastre / Remolque -->
+<div class="bg-surface-container-lowest p-4 rounded-xl shadow-sm space-y-2">
+<label class="font-label-md text-label-md text-on-surface-variant" for="selectRemolque">
+        Tipo de Arrastre / Remolque *
+      </label>
+<div class="relative">
+<select class="w-full h-14 pl-12 pr-10 bg-surface-container-low text-on-surface font-title-sm text-title-sm rounded-lg appearance-none focus:outline-none transition-colors" id="selectRemolque">
+<option selected="" value="furgon_refrigerado">Furgón Refrigerado 48ft (Thermo King Pre-enfriado)</option>
+<option value="plataforma_3ejes">Plataforma 3 Ejes (Estacas desmontables)</option>
+<option value="furgon_seco">Furgón Carga Seca 53ft</option>
+<option value="tolva">Tolva Granelera Binacional</option>
+</select>
+<div class="absolute inset-y-0 left-0 pl-3.5 flex items-center pointer-events-none text-secondary">
+<span class="material-symbols-outlined text-[24px]">rv_hookup</span>
+</div>
+<div class="absolute inset-y-0 right-0 pr-3.5 flex items-center pointer-events-none text-on-surface-variant">
+<span class="material-symbols-outlined text-[22px]">unfold_more</span>
+</div>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant px-1">
+        Capacidad requerida por Paso 1: <strong>26.0 Toneladas mínimas</strong> con termógrafo certificado.
+      </p>
+</div>
+<!-- Bottom Actions Area -->
+<div class="pt-2 space-y-2">
+<!-- Continue Validation Trigger Button -->
+<button class="w-full h-14 rounded-xl flex items-center justify-center gap-2 font-title-sm text-title-sm transition-all bg-surface-container text-on-surface-variant cursor-not-allowed opacity-90 shadow-sm" disabled="" id="btnContinue" type="button">
+<span class="material-symbols-outlined text-[20px]" id="btnContinueIcon">lock</span>
+<span id="btnContinueText">Resuelva el conflicto para continuar</span>
+</button>
+<div class="flex items-center gap-2">
+<button class="w-1/3 h-12 rounded-lg bg-surface-container-lowest hover:bg-surface-container text-on-surface font-label-lg text-label-lg flex items-center justify-center gap-1 shadow-sm" type="button">
+<span class="material-symbols-outlined text-[18px]">arrow_back</span>
+          Atrás
+        </button>
+<button class="w-2/3 h-12 rounded-lg bg-surface-container hover:bg-surface-container-high text-on-surface font-label-lg text-label-lg flex items-center justify-center gap-1.5 shadow-sm" type="button">
+<span class="material-symbols-outlined text-[18px]">save</span>
+          Guardar Borrador
+        </button>
+</div>
+</div>
+</form>
+<!-- Interactive List Overlay Modal / Drawer (Initially Hidden) -->
+<div class="hidden fixed inset-x-0 bottom-0 top-16 z-50 bg-surface flex flex-col px-margin pt-4 pb-20 overflow-y-auto" id="tripListDrawer">
+<div class="flex items-center justify-between pb-3">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-secondary text-[24px]">alt_route</span>
+<h2 class="font-headline-lg-mobile text-headline-lg-mobile text-on-surface">Viajes Binacionales</h2>
+</div>
+<button class="w-10 h-10 rounded-lg bg-surface-container flex items-center justify-center text-on-surface" id="closeDrawerBtn" type="button">
+<span class="material-symbols-outlined text-[20px]">close</span>
+</button>
+</div>
+<!-- Operational State Filter Chips -->
+<div class="flex gap-2 overflow-x-auto pb-2 scrollbar-none">
+<span class="px-3 py-1 rounded-full bg-primary text-on-primary font-label-sm text-label-sm whitespace-nowrap">Todos (14)</span>
+<span class="px-3 py-1 rounded-full bg-surface-container-high text-on-surface font-label-sm text-label-sm whitespace-nowrap">Activo (4)</span>
+<span class="px-3 py-1 rounded-full bg-surface-container-high text-on-surface font-label-sm text-label-sm whitespace-nowrap">Planificado (3)</span>
+<span class="px-3 py-1 rounded-full bg-error-container text-on-error-container font-label-sm text-label-sm whitespace-nowrap">En Retraso (2)</span>
+<span class="px-3 py-1 rounded-full bg-surface-container-high text-on-surface font-label-sm text-label-sm whitespace-nowrap">Borrador (5)</span>
+</div>
+<!-- Trip Cards List -->
+<div class="space-y-3 mt-3">
+<!-- Trip Item 1: Conflict Vehicle -->
+<div class="bg-surface-container-lowest p-3.5 rounded-xl shadow-sm space-y-2">
+<div class="flex items-center justify-between">
+<span class="font-data-mono text-data-mono font-bold text-on-surface">VIA-2025-0892</span>
+<span class="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full bg-error-container text-on-error-container font-label-sm text-label-sm font-semibold">
+<span class="material-symbols-outlined text-[13px]">alarm</span> DEMORA SENAE +6h
+          </span>
+</div>
+<div class="flex items-center gap-1.5 text-on-surface">
+<span class="font-title-sm text-title-sm">Tulcán [EC]</span>
+<span class="material-symbols-outlined text-[16px] text-on-surface-variant">arrow_forward</span>
+<span class="font-title-sm text-title-sm">Ipiales [CO]</span>
+</div>
+<div class="flex items-center justify-between text-on-surface-variant font-body-sm text-body-sm">
+<span>Tracto: <strong class="font-data-mono text-on-surface">PBX-1234</strong></span>
+<span>Aforo en Rumichaca</span>
+</div>
+</div>
+<!-- Trip Item 2: Active -->
+<div class="bg-surface-container-lowest p-3.5 rounded-xl shadow-sm space-y-2">
+<div class="flex items-center justify-between">
+<span class="font-data-mono text-data-mono font-bold text-on-surface">VIA-2025-0890</span>
+<span class="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full bg-emerald-100 text-emerald-800 font-label-sm text-label-sm font-semibold">
+<span class="material-symbols-outlined text-[13px]">navigation</span> EN TRÁNSITO
+          </span>
+</div>
+<div class="flex items-center gap-1.5 text-on-surface">
+<span class="font-title-sm text-title-sm">Huaquillas [EC]</span>
+<span class="material-symbols-outlined text-[16px] text-on-surface-variant">arrow_forward</span>
+<span class="font-title-sm text-title-sm">Tumbes [PE]</span>
+</div>
+<div class="flex items-center justify-between text-on-surface-variant font-body-sm text-body-sm">
+<span>Tracto: <strong class="font-data-mono text-on-surface">TBH-4410</strong></span>
+<span>ETA: Hoy 18:30</span>
+</div>
+</div>
+<!-- Trip Item 3: Planned -->
+<div class="bg-surface-container-lowest p-3.5 rounded-xl shadow-sm space-y-2">
+<div class="flex items-center justify-between">
+<span class="font-data-mono text-data-mono font-bold text-on-surface">VIA-2025-0895</span>
+<span class="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full bg-secondary-fixed text-on-secondary-fixed font-label-sm text-label-sm font-semibold">
+<span class="material-symbols-outlined text-[13px]">event_available</span> ASIGNADO
+          </span>
+</div>
+<div class="flex items-center gap-1.5 text-on-surface">
+<span class="font-title-sm text-title-sm">Guayaquil [EC]</span>
+<span class="material-symbols-outlined text-[16px] text-on-surface-variant">arrow_forward</span>
+<span class="font-title-sm text-title-sm">Piura [PE]</span>
+</div>
+<div class="flex items-center justify-between text-on-surface-variant font-body-sm text-body-sm">
+<span>Tracto: <strong class="font-data-mono text-on-surface">PDG-9012</strong></span>
+<span>Carga programada</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+<script>
+  (function initFleetConflictLogic() {
+    const selectTracto = document.getElementById('selectTracto');
+    const badgeEstado = document.getElementById('badgeEstadoTracto');
+    const conflictCard = document.getElementById('conflictAlertCard');
+    const btnAutoAssign = document.getElementById('btnAutoAssign');
+    const btnContinue = document.getElementById('btnContinue');
+    const btnContinueIcon = document.getElementById('btnContinueIcon');
+    const btnContinueText = document.getElementById('btnContinueText');
+
+    const toggleViewBtn = document.getElementById('toggleViewBtn');
+    const closeDrawerBtn = document.getElementById('closeDrawerBtn');
+    const tripListDrawer = document.getElementById('tripListDrawer');
+
+    // Handle Quick Auto-assign resolution
+    btnAutoAssign.addEventListener('click', () => {
+      selectTracto.value = 'PDG-9012';
+      resolveConflict();
+    });
+
+    // Handle manual select change
+    selectTracto.addEventListener('change', (e) => {
+      if (e.target.value === 'PDG-9012' || e.target.value === 'TBH-4410') {
+        resolveConflict();
+      } else {
+        triggerConflict(e.target.value);
+      }
+    });
+
+    function resolveConflict() {
+      // Styling for Tracto field
+      selectTracto.classList.remove('bg-error-container/30');
+      selectTracto.classList.add('bg-surface-container-low');
+
+      // Update badge
+      badgeEstado.className = 'inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full bg-emerald-100 text-emerald-800 font-label-sm text-label-sm font-semibold';
+      badgeEstado.innerHTML = '<span class="material-symbols-outlined text-[14px]">check_circle</span> DISPONIBLE PATIO';
+
+      // Hide or morph the conflict alert
+      conflictCard.className = 'p-3.5 rounded-xl bg-emerald-50 text-emerald-900 space-y-1 transition-all duration-300';
+      conflictCard.innerHTML = `
+        <div class="flex items-center gap-2">
+          <span class="material-symbols-outlined text-[20px] text-emerald-700">task_alt</span>
+          <span class="font-title-sm text-title-sm font-bold text-emerald-950">Validación de Flota Exitosa</span>
+        </div>
+        <p class="font-body-sm text-body-sm text-emerald-800 pl-7">
+          Unidad <strong>${selectTracto.value}</strong> verificada sin traslape de viajes en SENAE ni SUNAT. Listo para despacho.
+        </p>
+      `;
+
+      // Enable the Primary Action button
+      btnContinue.disabled = false;
+      btnContinue.className = 'w-full h-14 rounded-xl flex items-center justify-center gap-2 font-title-sm text-title-sm transition-all bg-secondary text-on-secondary active:scale-[0.99] shadow-md cursor-pointer';
+      btnContinueIcon.textContent = 'arrow_forward';
+      btnContinueText.textContent = 'Continuar a Resumen (Paso 3)';
+    }
+
+    function triggerConflict(val) {
+      selectTracto.classList.add('bg-error-container/30');
+      selectTracto.classList.remove('bg-surface-container-low');
+
+      badgeEstado.className = 'inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full bg-error-container text-on-error-container font-label-sm text-label-sm font-semibold';
+      badgeEstado.innerHTML = '<span class="material-symbols-outlined text-[14px]">cancel</span> BLOQUEADO / NO DISP.';
+
+      btnContinue.disabled = true;
+      btnContinue.className = 'w-full h-14 rounded-xl flex items-center justify-center gap-2 font-title-sm text-title-sm transition-all bg-surface-container text-on-surface-variant cursor-not-allowed opacity-90 shadow-sm';
+      btnContinueIcon.textContent = 'lock';
+      btnContinueText.textContent = 'Resuelva el conflicto para continuar';
+    }
+
+    // Toggle trips list modal view
+    toggleViewBtn.addEventListener('click', () => {
+      tripListDrawer.classList.remove('hidden');
+    });
+
+    closeDrawerBtn.addEventListener('click', () => {
+      tripListDrawer.classList.add('hidden');
+    });
+  })();
+</script></main><nav class="fixed bottom-0 w-full z-50 pb-safe bg-surface/90 backdrop-blur-xl shadow-[0_-2px_12px_rgba(0,0,0,0.05)]" data-active-classes="text-secondary font-semibold"><div class="flex items-center justify-around h-16 px-space-xs"><a class="flex flex-col items-center justify-center min-w-[56px] h-12 text-on-surface-variant hover:text-on-surface transition-colors" data-path="inicio" href="#"><span class="material-symbols-outlined text-[22px]">grid_view</span><span class="font-label-sm text-label-sm mt-0.5">Inicio</span></a><a class="flex flex-col items-center justify-center min-w-[56px] h-12 text-on-surface-variant hover:text-on-surface transition-colors" data-path="disponibilidad" href="#"><span class="material-symbols-outlined text-[22px]">rv_hookup</span><span class="font-label-sm text-label-sm mt-0.5">Disponibilidad</span></a><a aria-current="page" class="flex flex-col items-center justify-center min-w-[56px] h-12 transition-colors text-secondary font-semibold" data-path="viajes" href="#"><span class="material-symbols-outlined text-[22px]">alt_route</span><span class="font-label-sm text-label-sm mt-0.5">Viajes</span></a><a class="flex flex-col items-center justify-center min-w-[56px] h-12 text-on-surface-variant hover:text-on-surface transition-colors" data-path="alertas" href="#"><span class="material-symbols-outlined text-[22px]">warning</span><span class="font-label-sm text-label-sm mt-0.5">Alertas</span></a><a class="flex flex-col items-center justify-center min-w-[56px] h-12 text-on-surface-variant hover:text-on-surface transition-colors" data-path="menu" href="#"><span class="material-symbols-outlined text-[22px]">menu</span><span class="font-label-sm text-label-sm mt-0.5">Menú</span></a></div></nav></body></html>

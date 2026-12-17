@@ -1,0 +1,42 @@
+services:
+  db:
+    image: postgres:18
+    environment:
+      POSTGRES_USER: ruta
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?Define POSTGRES_PASSWORD para esta base local}
+      POSTGRES_DB: transporte
+    ports:
+      - "127.0.0.1:55432:5432"
+    volumes:
+      - transporte_postgres:/var/lib/postgresql
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ruta -d transporte"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+  api:
+    build:
+      context: .
+      dockerfile: backend/Dockerfile
+    environment:
+      NODE_ENV: production
+      HOST: 0.0.0.0
+      PORT: 3001
+      DATABASE_URL: postgresql://ruta:${POSTGRES_PASSWORD:?Define POSTGRES_PASSWORD}@db:5432/transporte?schema=public
+      FRONTEND_ORIGIN: http://localhost:5173
+      SEED_DEMO: ${SEED_DEMO:-false}
+      BOOTSTRAP_ADMIN_EMAIL: ${BOOTSTRAP_ADMIN_EMAIL:-}
+      BOOTSTRAP_ADMIN_PASSWORD: ${BOOTSTRAP_ADMIN_PASSWORD:-}
+      AUTH_ENCRYPTION_KEY: ${AUTH_ENCRYPTION_KEY:-}
+      APP_DATA_DIR: /app/backend/data
+    volumes:
+      - transporte_api_data:/app/backend/data
+    ports:
+      - "127.0.0.1:3001:3001"
+    depends_on:
+      db:
+        condition: service_healthy
+    restart: unless-stopped
+volumes:
+  transporte_postgres:
+  transporte_api_data:

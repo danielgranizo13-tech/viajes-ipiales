@@ -1,0 +1,115 @@
+@baseUrl = http://127.0.0.1:3001/api
+@token = COPIAR_TOKEN_DE_LOGIN
+@tripId = COPIAR_ID_DE_VIAJE
+@vehicleId = COPIAR_ID_DE_VEHICULO_LIBRE
+@driverId = COPIAR_ID_DE_CONDUCTOR_LIBRE
+@routeId = COPIAR_ID_DE_RUTA
+
+### Estado del servicio
+GET {{baseUrl}}/health
+
+### Iniciar sesión de demostración
+POST {{baseUrl}}/auth/login
+Content-Type: application/json
+
+{
+  "email": "admin@ruta.local",
+  "password": "RutaDemo2026!"
+}
+
+### Usuario autenticado
+GET {{baseUrl}}/auth/me
+Authorization: Bearer {{token}}
+
+### Inicio por permisos
+GET {{baseUrl}}/dashboard
+Authorization: Bearer {{token}}
+
+### Viajes operativos (no disponible para CONTADOR/GERENCIA)
+GET {{baseUrl}}/trips
+Authorization: Bearer {{token}}
+
+### Fichas financieras (ADMIN/CONTADOR)
+GET {{baseUrl}}/accounting/trips
+Authorization: Bearer {{token}}
+
+### Indicadores agregados (ADMIN/GERENCIA)
+GET {{baseUrl}}/reports/summary
+Authorization: Bearer {{token}}
+
+### Crear viaje (sustituir identificadores y fecha)
+POST {{baseUrl}}/trips
+Authorization: Bearer {{token}}
+Content-Type: application/json
+
+{
+  "vehicleId": "{{vehicleId}}",
+  "driverId": "{{driverId}}",
+  "routeId": "{{routeId}}",
+  "departureAt": "2026-12-01T08:00:00-05:00",
+  "cargo": "Carga de demostración",
+  "client": "Cliente de demostración"
+}
+
+### Registrar siguiente etapa, respetando el orden
+POST {{baseUrl}}/trips/{{tripId}}/events
+Authorization: Bearer {{token}}
+Content-Type: application/json
+
+{
+  "stage": "CARGANDO",
+  "note": "Supervisor confirma inicio de carga"
+}
+
+### Registrar incidente
+POST {{baseUrl}}/trips/{{tripId}}/incident
+Authorization: Bearer {{token}}
+Content-Type: application/json
+
+{
+  "blocked": true,
+  "note": "Vehículo en revisión, pendiente de liberación"
+}
+
+### Resolver incidente
+POST {{baseUrl}}/trips/{{tripId}}/incident
+Authorization: Bearer {{token}}
+Content-Type: application/json
+
+{
+  "blocked": false,
+  "note": "Revisión finalizada y confirmada por supervisor"
+}
+
+### Actualizar contabilidad (ADMIN o CONTADOR)
+PATCH {{baseUrl}}/trips/{{tripId}}/accounting
+Authorization: Bearer {{token}}
+Content-Type: application/json
+
+{
+  "freight": 1500,
+  "cost": 1100,
+  "fuel": 100,
+  "advance": 300,
+  "invoice": "DEMO-001",
+  "paid": false,
+  "closed": false
+}
+
+### Exportar CSV (ADMIN o CONTADOR)
+GET {{baseUrl}}/reports/export
+Authorization: Bearer {{token}}
+
+### Crear ruta (ADMIN)
+POST {{baseUrl}}/routes
+Authorization: Bearer {{token}}
+Content-Type: application/json
+
+{
+  "name": "Quito - Ipiales alterna",
+  "origin": "Quito",
+  "destination": "Ipiales",
+  "country": "Colombia",
+  "cycleDays": 9,
+  "yellowHours": 48
+}

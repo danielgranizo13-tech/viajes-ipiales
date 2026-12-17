@@ -1,0 +1,593 @@
+<!DOCTYPE html>
+
+<html lang="es"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" name="viewport"/><meta content="mobile_tab" name="shell-type"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{width:100%;margin:0;padding:0;background-color:#f8f9ff;}body{overscroll-behavior-y:none;-webkit-tap-highlight-color:transparent;}.pb-safe{padding-bottom:env(safe-area-inset-bottom,0px);}.pt-safe{padding-top:env(safe-area-inset-top,0px);}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { colors: { "on-tertiary": "#ffffff", "surface-tint": "#525f75", "on-primary-fixed": "#0e1c2f", "inverse-on-surface": "#eaf1ff", "outline-variant": "#c5c6cd", "on-primary": "#ffffff", "surface": "#f8f9ff", "primary-container": "#0e1c2f", "surface-bright": "#f8f9ff", "surface-container": "#e5eeff", "secondary-fixed-dim": "#b4c5ff", "inverse-surface": "#213145", "surface-dim": "#cbdbf5", "surface-container-low": "#eff4ff", "primary-fixed": "#d6e3fe", "on-background": "#0b1c30", "tertiary-container": "#00210a", "tertiary": "#000000", "on-error": "#ffffff", "inverse-primary": "#bac7e1", "error-container": "#ffdad6", "secondary-container": "#316bf3", "primary": "#000000", "on-secondary": "#ffffff", "on-secondary-fixed": "#00174b", "secondary": "#0051d5", "on-tertiary-fixed-variant": "#005323", "on-error-container": "#93000a", "error": "#ba1a1a", "surface-container-highest": "#d3e4fe", "on-tertiary-fixed": "#00210a", "secondary-fixed": "#dbe1ff", "background": "#f8f9ff", "on-secondary-fixed-variant": "#003ea8", "on-surface-variant": "#44474c", "surface-container-high": "#dce9ff", "on-tertiary-container": "#339650", "on-primary-container": "#77849c", "on-primary-fixed-variant": "#3a475c", "tertiary-fixed-dim": "#79db8d", "surface-variant": "#d3e4fe", "primary-fixed-dim": "#bac7e1", "surface-container-lowest": "#ffffff", "on-secondary-container": "#fefcff", "outline": "#75777d", "on-surface": "#0b1c30", "tertiary-fixed": "#95f8a7" }, borderRadius: { "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px" }, spacing: { "margin-mobile": "1rem", "space-sm": "0.5rem", "space-xs": "0.25rem", "space-xl": "2rem", "margin": "1.5rem", "space-md": "1rem", "gutter": "1rem", "gutter-mobile": "0.75rem", "space-lg": "1.5rem" }, fontFamily: { "body-sm": ["Inter"], "label-caps": ["Inter"], "code-sm": ["JetBrains Mono"], "headline-xl-mobile": ["Inter"], "code-md": ["JetBrains Mono"], "headline-md": ["Inter"], "headline-lg": ["Inter"], "code-lg": ["JetBrains Mono"], "body-md": ["Inter"], "headline-xl": ["Inter"], "title-sm": ["Inter"] }, fontSize: { "body-sm": ["12px", {"lineHeight": "16px", "fontWeight": "400"}], "label-caps": ["11px", {"lineHeight": "16px", "letterSpacing": "0.05em", "fontWeight": "600"}], "code-sm": ["11px", {"lineHeight": "16px", "fontWeight": "500"}], "headline-xl-mobile": ["24px", {"lineHeight": "32px", "letterSpacing": "-0.01em", "fontWeight": "700"}], "code-md": ["13px", {"lineHeight": "18px", "fontWeight": "500"}], "headline-md": ["20px", {"lineHeight": "28px", "fontWeight": "600"}], "headline-lg": ["24px", {"lineHeight": "32px", "letterSpacing": "-0.01em", "fontWeight": "600"}], "code-lg": ["16px", {"lineHeight": "24px", "fontWeight": "600"}], "body-md": ["14px", {"lineHeight": "20px", "fontWeight": "400"}], "headline-xl": ["32px", {"lineHeight": "40px", "letterSpacing": "-0.02em", "fontWeight": "700"}], "title-sm": ["16px", {"lineHeight": "24px", "fontWeight": "600"}] } } } };</script><style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head><body class="bg-surface font-body-md text-body-md text-on-surface flex flex-col min-h-screen selection:bg-secondary-container selection:text-on-secondary-container"><header class="fixed top-0 w-full z-50 bg-primary-container/95 backdrop-blur-xl shadow-[0_1px_8px_rgba(0,0,0,0.06)] pt-safe"><div class="h-16 px-margin-mobile flex items-center justify-between"><div class="flex items-center gap-space-sm"><img alt="TransporteOps Logo" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/ALJJyrCTE7t6JmZpxVPIl-TR3lO07iRQrvaRHG_mIp3moaYKP_hHc97w1ELhBoKsMTPEd1gbXcXPsGgV_R2rRw4PxwSboseDluXoAWVIpJZdX2mfR_ct4h_m3QYYs1pRXim1Jt61_hTlBab1168F3DVmW2wnEpptGJ4j_IHHLlPdoa2G7il7Faz9YJ0cY5u_AsiYVZCH9iyOaMZj85z61VNbe7OMWp6IG9RqVC49p8PYE1H4"/><div class="flex flex-col"><span class="font-label-caps text-label-caps text-on-primary-container uppercase tracking-wider">TransporteOps</span><h1 class="font-title-sm text-title-sm text-on-primary leading-tight line-clamp-1">Maestros</h1></div></div><div class="flex items-center gap-space-xs"><button aria-label="Notificaciones" class="relative w-11 h-11 flex items-center justify-center rounded-lg text-on-primary hover:bg-white/10 transition-colors" type="button"><span class="material-symbols-outlined text-[22px]">notifications</span><span class="absolute top-2.5 right-2.5 w-2 h-2 rounded-full bg-secondary ring-2 ring-primary-container"></span></button><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></div></header><main class="flex-1 flex flex-col relative w-full pt-16 pb-24 bg-surface min-h-screen"><div class="flex flex-col w-full px-margin-mobile pb-space-xl">
+<!-- Interactive Pill Tabs Carousel -->
+<div class="w-full -mx-margin-mobile px-margin-mobile pt-space-xs pb-space-sm overflow-x-auto no-scrollbar">
+<div class="flex items-center gap-space-xs w-max">
+<button class="px-space-md py-space-xs rounded-full bg-surface-container-low text-on-surface-variant font-label-caps text-label-caps transition-colors active:scale-95" type="button">
+        Vehículos
+      </button>
+<button class="px-space-md py-space-xs rounded-full bg-surface-container-low text-on-surface-variant font-label-caps text-label-caps transition-colors active:scale-95" type="button">
+        Conductores
+      </button>
+<button class="px-space-md py-space-xs rounded-full bg-surface-container-low text-on-surface-variant font-label-caps text-label-caps transition-colors active:scale-95" type="button">
+        Rutas
+      </button>
+<button class="px-space-md py-space-xs rounded-full bg-secondary-container text-on-secondary-container font-label-caps text-label-caps shadow-sm transition-all flex items-center gap-1.5" id="tab-empresas" onclick="switchView('empresas')" type="button">
+<span class="w-1.5 h-1.5 rounded-full bg-on-secondary-container"></span>
+        Empresas
+      </button>
+<button class="px-space-md py-space-xs rounded-full bg-surface-container-low text-on-surface-variant font-label-caps text-label-caps transition-all flex items-center gap-1.5" id="tab-arrastres" onclick="switchView('arrastres')" type="button">
+        Arrastres
+        <span class="px-1.5 py-0.5 rounded-full bg-surface-container-high text-on-surface text-[10px] font-code-sm font-semibold">38</span>
+</button>
+</div>
+</div>
+<!-- Operational Alert Banner (Assignment Conflict) -->
+<div class="mt-space-sm p-space-md rounded-xl bg-error-container text-on-error-container flex flex-col gap-space-sm shadow-sm transition-all duration-300" id="conflict-alert">
+<div class="flex items-start gap-space-sm">
+<span class="material-symbols-outlined text-error text-[22px] shrink-0 mt-0.5" style="font-variation-settings: 'FILL' 1;">warning</span>
+<div class="flex flex-col min-w-0">
+<span class="font-title-sm text-title-sm font-bold text-on-error-container">Restricción de Operación</span>
+<p class="font-body-sm text-body-sm text-on-error-container opacity-90 mt-0.5">
+          El arrastre <span class="font-code-sm text-code-sm font-semibold uppercase">TC-8492</span> se encuentra bloqueado por tránsito aduanero en despacho binacional.
+        </p>
+</div>
+</div>
+<div class="flex items-center justify-end gap-space-sm pt-space-xs">
+<button class="px-space-md py-1.5 rounded-lg bg-surface-container-lowest text-on-surface font-label-caps text-label-caps shadow-sm active:scale-95 transition-transform" onclick="dismissAlert()" type="button">
+        Cerrar
+      </button>
+<button class="px-space-md py-1.5 rounded-lg bg-error text-on-error font-label-caps text-label-caps flex items-center gap-1 shadow-sm active:scale-95 transition-transform" type="button">
+<span>Ver VJ-2026-0011</span>
+<span class="material-symbols-outlined text-[16px]">arrow_forward</span>
+</button>
+</div>
+</div>
+<!-- VIEW: EMPRESAS -->
+<div class="flex flex-col gap-space-md mt-space-md transition-opacity duration-200" id="view-empresas">
+<!-- Header Controls & New Button -->
+<div class="flex items-center justify-between gap-space-sm">
+<div class="flex flex-col">
+<span class="font-label-caps text-label-caps text-on-surface-variant uppercase tracking-wider">Directorio Maestro</span>
+<span class="font-headline-md text-headline-md font-bold text-on-surface">Empresas Aliadas</span>
+</div>
+<button class="px-space-md py-2 rounded-lg bg-secondary-container text-on-secondary-container font-label-caps text-label-caps font-semibold flex items-center gap-1.5 shadow-sm active:scale-95 transition-all shrink-0" onclick="openNewEmpresaModal()" type="button">
+<span class="material-symbols-outlined text-[18px]">add</span>
+<span>+ Nueva Empresa</span>
+</button>
+</div>
+<!-- Search & Micro Filter Chips -->
+<div class="flex flex-col gap-space-xs">
+<div class="flex items-center bg-surface-container-lowest rounded-xl px-space-md py-2 shadow-sm">
+<span class="material-symbols-outlined text-outline text-[20px] mr-2">search</span>
+<input class="w-full bg-transparent border-0 outline-none font-body-sm text-body-sm text-on-surface placeholder:text-outline" placeholder="Buscar por NIT, RUC o razón social..." type="text"/>
+</div>
+<div class="flex items-center gap-space-xs overflow-x-auto no-scrollbar py-1">
+<span class="px-space-sm py-1 rounded-md bg-secondary-fixed text-on-secondary-fixed font-label-caps text-label-caps font-medium shrink-0">Todas (14)</span>
+<span class="px-space-sm py-1 rounded-md bg-surface-container text-on-surface-variant font-label-caps text-label-caps shrink-0">Colombia 🇨🇴 (9)</span>
+<span class="px-space-sm py-1 rounded-md bg-surface-container text-on-surface-variant font-label-caps text-label-caps shrink-0">Perú 🇵🇪 (5)</span>
+<span class="px-space-sm py-1 rounded-md bg-surface-container text-on-surface-variant font-label-caps text-label-caps shrink-0">Solo Activas</span>
+</div>
+</div>
+<!-- Empresa Card 1: Colombia -->
+<div class="p-space-md rounded-xl bg-surface-container-lowest shadow-sm flex flex-col gap-space-sm cursor-pointer active:scale-[0.99] transition-transform" onclick="openEmpresaDetail('TransAndina Logística S.A.S.', '900.582.104-3', 'CO', 'Carlos Benavides', '4 vehículos', '3 conductores', 'Activa')">
+<div class="flex items-start justify-between gap-space-sm">
+<div class="flex flex-col min-w-0">
+<div class="flex items-center gap-1.5 mb-1">
+<span class="px-1.5 py-0.5 rounded bg-surface-container text-on-surface font-label-caps text-label-caps flex items-center gap-1">
+<span>🇨🇴</span>
+<span>COL</span>
+</span>
+<span class="font-code-sm text-code-sm text-on-surface-variant tracking-wider">NIT 900.582.104-3</span>
+</div>
+<h2 class="font-title-sm text-title-sm font-bold text-on-surface truncate">TransAndina Logística S.A.S.</h2>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Razón: Operador Fronterizo Ipiales</span>
+</div>
+<!-- Semaphore Activa -->
+<div class="px-2 py-1 rounded-full bg-tertiary-fixed text-on-tertiary-fixed font-label-caps text-label-caps flex items-center gap-1 shrink-0">
+<span class="material-symbols-outlined text-[14px]" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+<span>Activa</span>
+</div>
+</div>
+<!-- Quick Metrics Row -->
+<div class="flex items-center justify-between pt-space-xs bg-surface-container-low rounded-lg p-space-sm">
+<div class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-secondary text-[18px]">local_shipping</span>
+<span class="font-label-caps text-label-caps text-on-surface font-semibold">4 tractos</span>
+</div>
+<div class="h-3 w-px bg-outline-variant"></div>
+<div class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-secondary text-[18px]">badge</span>
+<span class="font-label-caps text-label-caps text-on-surface font-semibold">3 choferes</span>
+</div>
+<div class="h-3 w-px bg-outline-variant"></div>
+<div class="flex items-center gap-1 text-on-surface-variant font-body-sm text-body-sm truncate max-w-[110px]">
+<span class="material-symbols-outlined text-[16px]">person</span>
+<span class="truncate">C. Benavides</span>
+</div>
+</div>
+</div>
+<!-- Empresa Card 2: Perú -->
+<div class="p-space-md rounded-xl bg-surface-container-lowest shadow-sm flex flex-col gap-space-sm cursor-pointer active:scale-[0.99] transition-transform" onclick="openEmpresaDetail('Transportes del Pacífico Sur S.A.C.', '20549182301', 'PE', 'Mariana Valdivia', '7 vehículos', '6 conductores', 'Activa')">
+<div class="flex items-start justify-between gap-space-sm">
+<div class="flex flex-col min-w-0">
+<div class="flex items-center gap-1.5 mb-1">
+<span class="px-1.5 py-0.5 rounded bg-surface-container text-on-surface font-label-caps text-label-caps flex items-center gap-1">
+<span>🇵🇪</span>
+<span>PER</span>
+</span>
+<span class="font-code-sm text-code-sm text-on-surface-variant tracking-wider">RUC 20549182301</span>
+</div>
+<h2 class="font-title-sm text-title-sm font-bold text-on-surface truncate">Transportes del Pacífico Sur S.A.C.</h2>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Razón: Hub Tumbes - Callao</span>
+</div>
+<!-- Semaphore Activa -->
+<div class="px-2 py-1 rounded-full bg-tertiary-fixed text-on-tertiary-fixed font-label-caps text-label-caps flex items-center gap-1 shrink-0">
+<span class="material-symbols-outlined text-[14px]" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+<span>Activa</span>
+</div>
+</div>
+<div class="flex items-center justify-between pt-space-xs bg-surface-container-low rounded-lg p-space-sm">
+<div class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-secondary text-[18px]">local_shipping</span>
+<span class="font-label-caps text-label-caps text-on-surface font-semibold">7 tractos</span>
+</div>
+<div class="h-3 w-px bg-outline-variant"></div>
+<div class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-secondary text-[18px]">badge</span>
+<span class="font-label-caps text-label-caps text-on-surface font-semibold">6 choferes</span>
+</div>
+<div class="h-3 w-px bg-outline-variant"></div>
+<div class="flex items-center gap-1 text-on-surface-variant font-body-sm text-body-sm truncate max-w-[110px]">
+<span class="material-symbols-outlined text-[16px]">person</span>
+<span class="truncate">M. Valdivia</span>
+</div>
+</div>
+</div>
+<!-- Empresa Card 3: Inactiva -->
+<div class="p-space-md rounded-xl bg-surface-container-lowest shadow-sm flex flex-col gap-space-sm cursor-pointer opacity-85 active:scale-[0.99] transition-transform" onclick="openEmpresaDetail('Carga Rápida Binacional Ltda.', '830.019.243-1', 'CO', 'Rodrigo Salazar', '2 vehículos', '0 conductores', 'Inactiva')">
+<div class="flex items-start justify-between gap-space-sm">
+<div class="flex flex-col min-w-0">
+<div class="flex items-center gap-1.5 mb-1">
+<span class="px-1.5 py-0.5 rounded bg-surface-container text-on-surface font-label-caps text-label-caps flex items-center gap-1">
+<span>🇨🇴</span>
+<span>COL</span>
+</span>
+<span class="font-code-sm text-code-sm text-on-surface-variant tracking-wider">NIT 830.019.243-1</span>
+</div>
+<h2 class="font-title-sm text-title-sm font-bold text-on-surface truncate">Carga Rápida Binacional Ltda.</h2>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Razón: Contingencia Cali</span>
+</div>
+<!-- Semaphore Inactiva -->
+<div class="px-2 py-1 rounded-full bg-surface-container text-on-surface-variant font-label-caps text-label-caps flex items-center gap-1 shrink-0">
+<span class="material-symbols-outlined text-[14px]">cancel</span>
+<span>Inactiva</span>
+</div>
+</div>
+<div class="flex items-center justify-between pt-space-xs bg-surface-container-low rounded-lg p-space-sm">
+<div class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-outline text-[18px]">local_shipping</span>
+<span class="font-label-caps text-label-caps text-on-surface-variant font-semibold">2 tractos</span>
+</div>
+<div class="h-3 w-px bg-outline-variant"></div>
+<div class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-outline text-[18px]">badge</span>
+<span class="font-label-caps text-label-caps text-on-surface-variant font-semibold">0 choferes</span>
+</div>
+<div class="h-3 w-px bg-outline-variant"></div>
+<div class="flex items-center gap-1 text-on-surface-variant font-body-sm text-body-sm truncate max-w-[110px]">
+<span class="material-symbols-outlined text-[16px]">person_off</span>
+<span class="truncate">R. Salazar</span>
+</div>
+</div>
+</div>
+</div>
+<!-- SECTION: HORIZONTAL CAROUSEL OF ARRASTRES (HIGHLIGHT SLIDER) -->
+<div class="mt-space-lg flex flex-col gap-space-sm">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-secondary text-[22px]">swap_horiz</span>
+<h3 class="font-title-sm text-title-sm font-bold text-on-surface">Arrastres en Rotación</h3>
+</div>
+<button class="font-label-caps text-label-caps text-secondary font-semibold flex items-center gap-0.5" onclick="openArrastreSheet()" type="button">
+<span>+ Nuevo</span>
+<span class="material-symbols-outlined text-[16px]">add_circle</span>
+</button>
+</div>
+<!-- Horizontal Swipeable Track -->
+<div class="flex gap-space-sm overflow-x-auto no-scrollbar -mx-margin-mobile px-margin-mobile pb-space-xs">
+<!-- Arrastre 1: Disponible (Green) -->
+<div class="min-w-[260px] max-w-[270px] shrink-0 p-space-md rounded-xl bg-surface-container-lowest shadow-sm flex flex-col justify-between gap-space-sm cursor-pointer active:scale-95 transition-all" onclick="openArrastreEdit('TC-8492', 'Furgón 48ft', '32.5 Ton', 'TransAndina Logística', 'Disponible', 'Sin tractor asignado')">
+<div class="flex items-center justify-between">
+<span class="px-2 py-0.5 rounded bg-surface-container text-on-surface font-code-md text-code-md font-bold tracking-wider">
+            TC-8492
+          </span>
+<span class="px-2 py-0.5 rounded-full bg-tertiary-fixed text-on-tertiary-fixed font-label-caps text-label-caps flex items-center gap-1 font-semibold">
+<span class="w-1.5 h-1.5 rounded-full bg-on-tertiary-fixed"></span>
+            Disponible
+          </span>
+</div>
+<div class="flex flex-col gap-0.5">
+<span class="font-title-sm text-title-sm font-semibold text-on-surface">Furgón Dry-Van 48ft</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant font-code-sm">Capacidad: 32.5 Ton</span>
+</div>
+<div class="flex items-center justify-between pt-space-xs border-t-0 bg-surface-container-low rounded-lg p-2">
+<span class="font-label-caps text-label-caps text-on-surface-variant">Tracto vinculado</span>
+<span class="font-code-sm text-code-sm text-outline font-medium">Sin asignar</span>
+</div>
+</div>
+<!-- Arrastre 2: En Viaje (Amber) -->
+<div class="min-w-[260px] max-w-[270px] shrink-0 p-space-md rounded-xl bg-surface-container-lowest shadow-sm flex flex-col justify-between gap-space-sm cursor-pointer active:scale-95 transition-all" onclick="openArrastreEdit('PE-9104', 'Refrigerado 53ft', '30.0 Ton', 'Transportes Pacífico', 'En viaje', 'Tracto T-882 (Volvo FH)')">
+<div class="flex items-center justify-between">
+<span class="px-2 py-0.5 rounded bg-surface-container text-on-surface font-code-md text-code-md font-bold tracking-wider">
+            PE-9104
+          </span>
+<span class="px-2 py-0.5 rounded-full bg-secondary-fixed text-on-secondary-fixed font-label-caps text-label-caps flex items-center gap-1 font-semibold">
+<span class="material-symbols-outlined text-[13px] animate-pulse">sync</span>
+            En viaje
+          </span>
+</div>
+<div class="flex flex-col gap-0.5">
+<span class="font-title-sm text-title-sm font-semibold text-on-surface">Refrigerado Thermo 53ft</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant font-code-sm">Capacidad: 30.0 Ton</span>
+</div>
+<div class="flex items-center justify-between pt-space-xs border-t-0 bg-surface-container-low rounded-lg p-2">
+<span class="font-label-caps text-label-caps text-on-surface-variant">Tracto vinculado</span>
+<span class="font-code-sm text-code-sm text-secondary font-bold truncate">T-882 (Volvo)</span>
+</div>
+</div>
+<!-- Arrastre 3: No Disponible (Red) -->
+<div class="min-w-[260px] max-w-[270px] shrink-0 p-space-md rounded-xl bg-surface-container-lowest shadow-sm flex flex-col justify-between gap-space-sm cursor-pointer active:scale-95 transition-all" onclick="triggerAssignmentConflict('CO-1120')">
+<div class="flex items-center justify-between">
+<span class="px-2 py-0.5 rounded bg-surface-container text-on-surface font-code-md text-code-md font-bold tracking-wider">
+            CO-1120
+          </span>
+<span class="px-2 py-0.5 rounded-full bg-error-container text-on-error-container font-label-caps text-label-caps flex items-center gap-1 font-semibold">
+<span class="material-symbols-outlined text-[13px]" style="font-variation-settings: 'FILL' 1;">do_not_disturb_on</span>
+            No disponible
+          </span>
+</div>
+<div class="flex flex-col gap-0.5">
+<span class="font-title-sm text-title-sm font-semibold text-on-surface">Plataforma Granelera</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant font-code-sm">Capacidad: 34.0 Ton</span>
+</div>
+<div class="flex items-center justify-between pt-space-xs border-t-0 bg-surface-container-low rounded-lg p-2">
+<span class="font-label-caps text-label-caps text-on-surface-variant">Bloqueo Aduana</span>
+<span class="font-code-sm text-code-sm text-error font-bold">VJ-2026-0011</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Operational Metric Snapshot Bento -->
+<div class="mt-space-lg grid grid-cols-2 gap-space-sm">
+<div class="p-space-md rounded-xl bg-surface-container-lowest shadow-sm flex flex-col justify-between">
+<span class="font-label-caps text-label-caps text-on-surface-variant uppercase">Total Flota Remolques</span>
+<div class="flex items-baseline gap-2 mt-2">
+<span class="font-headline-lg font-code-lg font-bold text-on-surface">38</span>
+<span class="font-label-caps text-label-caps text-on-tertiary-container font-semibold">29 Operativos</span>
+</div>
+<div class="w-full bg-surface-container-high h-1.5 rounded-full mt-3 overflow-hidden">
+<div class="bg-secondary-container h-full rounded-full" style="width: 76%"></div>
+</div>
+</div>
+<div class="p-space-md rounded-xl bg-surface-container-lowest shadow-sm flex flex-col justify-between">
+<span class="font-label-caps text-label-caps text-on-surface-variant uppercase">Certificaciones DIAN/SUNAT</span>
+<div class="flex items-baseline gap-2 mt-2">
+<span class="font-headline-lg font-code-lg font-bold text-on-surface">100%</span>
+<span class="font-label-caps text-label-caps text-on-tertiary-container font-semibold">Vigentes</span>
+</div>
+<div class="flex items-center gap-1 mt-3">
+<span class="material-symbols-outlined text-secondary text-[16px]">verified</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Cruce simplificado</span>
+</div>
+</div>
+</div>
+<!-- ========================================================== -->
+<!-- BOTTOM SHEET 1: DETALLE DE EMPRESA (SLIDE-OVER / DRAWER)  -->
+<!-- ========================================================== -->
+<div class="fixed inset-0 z-50 bg-primary-container/60 backdrop-blur-sm opacity-0 pointer-events-none transition-opacity duration-300" id="backdrop-empresa" onclick="closeEmpresaDetail()"></div>
+<div class="fixed bottom-0 left-0 right-0 z-50 bg-surface-container-lowest rounded-t-2xl shadow-xl max-h-[751px] overflow-y-auto transform translate-y-full transition-transform duration-300 flex flex-col" id="sheet-empresa">
+<!-- Drag Handle Indicator -->
+<div class="w-full flex items-center justify-center pt-3 pb-1">
+<div class="w-12 h-1.5 rounded-full bg-surface-container-high"></div>
+</div>
+<div class="p-space-md flex flex-col gap-space-md">
+<!-- Title & Status Pill -->
+<div class="flex items-start justify-between">
+<div class="flex flex-col">
+<span class="font-label-caps text-label-caps text-secondary font-semibold uppercase" id="sheet-empresa-country">Colombia • Régimen Común</span>
+<h3 class="font-title-sm text-title-sm font-bold text-on-surface leading-snug" id="sheet-empresa-name">TransAndina Logística S.A.S.</h3>
+<span class="font-code-sm text-code-sm text-on-surface-variant mt-0.5 font-medium" id="sheet-empresa-doc">NIT 900.582.104-3</span>
+</div>
+<button class="w-8 h-8 rounded-full bg-surface-container flex items-center justify-center text-on-surface-variant" onclick="closeEmpresaDetail()" type="button">
+<span class="material-symbols-outlined text-[20px]">close</span>
+</button>
+</div>
+<!-- Quick Contact Block -->
+<div class="p-space-sm rounded-xl bg-surface-container-low flex items-center justify-between">
+<div class="flex items-center gap-space-sm">
+<div class="w-10 h-10 rounded-full bg-primary-container text-on-primary flex items-center justify-center font-bold text-sm">
+            CB
+          </div>
+<div class="flex flex-col">
+<span class="font-body-sm text-body-sm font-semibold text-on-surface" id="sheet-empresa-contact">Carlos Benavides</span>
+<span class="font-code-sm text-code-sm text-on-surface-variant">+57 312 904 8831</span>
+</div>
+</div>
+<a class="w-9 h-9 rounded-lg bg-secondary-container text-on-secondary-container flex items-center justify-center shadow-sm" href="tel:+573129048831">
+<span class="material-symbols-outlined text-[20px]">call</span>
+</a>
+</div>
+<!-- Ficha Técnica Section -->
+<div class="flex flex-col gap-space-xs">
+<span class="font-label-caps text-label-caps text-on-surface-variant uppercase tracking-wider">Ficha Técnica Operativa</span>
+<div class="grid grid-cols-2 gap-space-xs text-left">
+<div class="p-space-sm bg-surface-container-low rounded-lg">
+<span class="font-label-caps text-label-caps text-on-surface-variant block">Permiso Binacional</span>
+<span class="font-code-sm text-code-sm font-semibold text-on-surface">ATRC-2025-COPE-99</span>
+</div>
+<div class="p-space-sm bg-surface-container-low rounded-lg">
+<span class="font-label-caps text-label-caps text-on-surface-variant block">Aseguradora Carga</span>
+<span class="font-body-sm text-body-sm font-semibold text-on-surface truncate">Seguros del Estado</span>
+</div>
+</div>
+</div>
+<!-- Assigned Fleet List Mini -->
+<div class="flex flex-col gap-space-xs">
+<div class="flex items-center justify-between">
+<span class="font-label-caps text-label-caps text-on-surface-variant uppercase tracking-wider">Vehículos Asignados (4)</span>
+<span class="font-label-caps text-label-caps text-secondary font-semibold">Gestionar</span>
+</div>
+<div class="flex flex-col gap-1.5">
+<div class="p-2 rounded-lg bg-surface-container-lowest shadow-sm flex items-center justify-between">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-secondary text-[20px]">local_shipping</span>
+<div>
+<p class="font-code-sm text-code-sm font-bold text-on-surface">WNX-904</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Kenworth T800 • 2021</p>
+</div>
+</div>
+<span class="px-2 py-0.5 rounded bg-tertiary-fixed text-on-tertiary-fixed font-label-caps text-label-caps font-semibold">En Ruta</span>
+</div>
+<div class="p-2 rounded-lg bg-surface-container-lowest shadow-sm flex items-center justify-between">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-secondary text-[20px]">local_shipping</span>
+<div>
+<p class="font-code-sm text-code-sm font-bold text-on-surface">SZO-312</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant">International ProStar • 2022</p>
+</div>
+</div>
+<span class="px-2 py-0.5 rounded bg-surface-container text-on-surface-variant font-label-caps text-label-caps font-semibold">Disponible</span>
+</div>
+</div>
+</div>
+<!-- Conductores List Mini -->
+<div class="flex flex-col gap-space-xs">
+<span class="font-label-caps text-label-caps text-on-surface-variant uppercase tracking-wider">Conductores Habilitados (3)</span>
+<div class="flex flex-col gap-1.5">
+<div class="p-2 rounded-lg bg-surface-container-lowest shadow-sm flex items-center justify-between">
+<div class="flex items-center gap-2">
+<div class="w-7 h-7 rounded-full bg-secondary-container text-on-secondary-container flex items-center justify-center font-code-sm text-xs font-bold">ER</div>
+<div>
+<p class="font-body-sm text-body-sm font-semibold text-on-surface">Eduardo Riascos</p>
+<p class="font-code-sm text-code-sm text-on-surface-variant">Licencia C3 • Vence 2027</p>
+</div>
+</div>
+<span class="px-2 py-0.5 rounded bg-tertiary-fixed text-on-tertiary-fixed font-label-caps text-label-caps font-semibold">Activo</span>
+</div>
+</div>
+</div>
+<!-- Bottom Sheet Action Buttons -->
+<div class="flex items-center gap-space-sm pt-space-xs pb-space-md">
+<button class="flex-1 py-2.5 rounded-xl bg-surface-container text-on-surface font-label-caps text-label-caps font-bold" onclick="closeEmpresaDetail()" type="button">
+          Cerrar
+        </button>
+<button class="flex-1 py-2.5 rounded-xl bg-secondary-container text-on-secondary-container font-label-caps text-label-caps font-bold shadow-sm" type="button">
+          Editar Empresa
+        </button>
+</div>
+</div>
+</div>
+<!-- ========================================================== -->
+<!-- BOTTOM SHEET 2: FORMULARIO ARRASTRE (ALTA / EDICIÓN)       -->
+<!-- ========================================================== -->
+<div class="fixed inset-0 z-50 bg-primary-container/60 backdrop-blur-sm opacity-0 pointer-events-none transition-opacity duration-300" id="backdrop-arrastre" onclick="closeArrastreSheet()"></div>
+<div class="fixed bottom-0 left-0 right-0 z-50 bg-surface-container-lowest rounded-t-2xl shadow-xl max-h-[795px] overflow-y-auto transform translate-y-full transition-transform duration-300 flex flex-col" id="sheet-arrastre">
+<div class="w-full flex items-center justify-center pt-3 pb-1">
+<div class="w-12 h-1.5 rounded-full bg-surface-container-high"></div>
+</div>
+<form class="p-space-md flex flex-col gap-space-md" onsubmit="handleSaveArrastre(event)">
+<div class="flex items-center justify-between">
+<div class="flex flex-col">
+<span class="font-label-caps text-label-caps text-secondary font-semibold uppercase">Parque Remolcado</span>
+<h3 class="font-title-sm text-title-sm font-bold text-on-surface" id="arrastre-sheet-title">Gestión de Arrastre</h3>
+</div>
+<button class="w-8 h-8 rounded-full bg-surface-container flex items-center justify-center text-on-surface-variant" onclick="closeArrastreSheet()" type="button">
+<span class="material-symbols-outlined text-[20px]">close</span>
+</button>
+</div>
+<!-- Input: Placa -->
+<div class="flex flex-col gap-1">
+<label class="font-label-caps text-label-caps text-on-surface font-semibold" for="input-placa">Placa Identificadora</label>
+<div class="flex items-center bg-surface-container-low rounded-xl px-space-md py-2.5">
+<span class="material-symbols-outlined text-outline text-[20px] mr-2">pin</span>
+<input class="w-full bg-transparent border-0 outline-none font-code-md text-code-md uppercase text-on-surface font-bold placeholder:text-outline" id="input-placa" placeholder="Ej: TC-8492 o R-9821" required="" type="text"/>
+</div>
+</div>
+<!-- Input: Tipo de Arrastre -->
+<div class="flex flex-col gap-1">
+<label class="font-label-caps text-label-caps text-on-surface font-semibold" for="select-tipo">Tipo de Equipo</label>
+<div class="flex items-center bg-surface-container-low rounded-xl px-space-md py-2.5">
+<span class="material-symbols-outlined text-outline text-[20px] mr-2">view_in_ar</span>
+<select class="w-full bg-transparent border-0 outline-none font-body-md text-body-md text-on-surface appearance-none" id="select-tipo">
+<option value="Furgón Dry-Van 48ft">Furgón Dry-Van 48ft</option>
+<option value="Furgón Dry-Van 53ft">Furgón Dry-Van 53ft</option>
+<option value="Refrigerado Thermo 53ft">Refrigerado Thermo 53ft</option>
+<option value="Plataforma Granelera 3 Ejes">Plataforma Granelera 3 Ejes</option>
+<option value="Cama Baja (Lowboy)">Cama Baja (Lowboy)</option>
+<option value="Cisterna Acero Inox">Cisterna Acero Inox</option>
+</select>
+<span class="material-symbols-outlined text-outline text-[20px] pointer-events-none">expand_more</span>
+</div>
+</div>
+<!-- Input: Capacidad en Toneladas -->
+<div class="flex flex-col gap-1">
+<label class="font-label-caps text-label-caps text-on-surface font-semibold" for="input-capacidad">Capacidad de Carga Útil (Ton)</label>
+<div class="flex items-center bg-surface-container-low rounded-xl px-space-md py-2.5">
+<span class="material-symbols-outlined text-outline text-[20px] mr-2">weight</span>
+<input class="w-full bg-transparent border-0 outline-none font-code-md text-code-md text-on-surface font-semibold placeholder:text-outline" id="input-capacidad" placeholder="32.5" required="" step="0.1" type="number"/>
+<span class="font-code-sm text-code-sm text-on-surface-variant font-bold">TON</span>
+</div>
+</div>
+<!-- Input: Empresa Propietaria/Operadora -->
+<div class="flex flex-col gap-1">
+<label class="font-label-caps text-label-caps text-on-surface font-semibold" for="select-empresa">Empresa Operadora</label>
+<div class="flex items-center bg-surface-container-low rounded-xl px-space-md py-2.5">
+<span class="material-symbols-outlined text-outline text-[20px] mr-2">corporate_fare</span>
+<select class="w-full bg-transparent border-0 outline-none font-body-md text-body-md text-on-surface appearance-none" id="select-empresa">
+<option value="TransAndina Logística S.A.S.">TransAndina Logística S.A.S. (COL)</option>
+<option value="Transportes del Pacífico Sur S.A.C.">Transportes del Pacífico Sur S.A.C. (PER)</option>
+<option value="Carga Rápida Binacional Ltda.">Carga Rápida Binacional Ltda. (COL)</option>
+</select>
+<span class="material-symbols-outlined text-outline text-[20px] pointer-events-none">expand_more</span>
+</div>
+</div>
+<!-- Estado Operativo -->
+<div class="flex flex-col gap-1">
+<label class="font-label-caps text-label-caps text-on-surface font-semibold">Estado Operacional</label>
+<div class="grid grid-cols-3 gap-2">
+<label class="flex flex-col items-center justify-center p-2 rounded-xl bg-surface-container-low cursor-pointer active:scale-95 transition-all text-center has-[:checked]:bg-tertiary-fixed has-[:checked]:text-on-tertiary-fixed">
+<input checked="" class="hidden" name="arrastre-estado" type="radio" value="Disponible"/>
+<span class="material-symbols-outlined text-[18px]">check_circle</span>
+<span class="font-label-caps text-label-caps mt-1 font-bold">Disponible</span>
+</label>
+<label class="flex flex-col items-center justify-center p-2 rounded-xl bg-surface-container-low cursor-pointer active:scale-95 transition-all text-center has-[:checked]:bg-secondary-fixed has-[:checked]:text-on-secondary-fixed">
+<input class="hidden" name="arrastre-estado" type="radio" value="En viaje"/>
+<span class="material-symbols-outlined text-[18px]">alt_route</span>
+<span class="font-label-caps text-label-caps mt-1 font-bold">En viaje</span>
+</label>
+<label class="flex flex-col items-center justify-center p-2 rounded-xl bg-surface-container-low cursor-pointer active:scale-95 transition-all text-center has-[:checked]:bg-error-container has-[:checked]:text-on-error-container">
+<input class="hidden" name="arrastre-estado" type="radio" value="No disponible"/>
+<span class="material-symbols-outlined text-[18px]">block</span>
+<span class="font-label-caps text-label-caps mt-1 font-bold">No disp.</span>
+</label>
+</div>
+</div>
+<!-- Action Buttons -->
+<div class="flex items-center gap-space-sm pt-space-xs pb-space-md">
+<button class="flex-1 py-3 rounded-xl bg-surface-container text-on-surface font-label-caps text-label-caps font-bold" onclick="closeArrastreSheet()" type="button">
+          Cancelar
+        </button>
+<button class="flex-1 py-3 rounded-xl bg-secondary-container text-on-secondary-container font-label-caps text-label-caps font-bold shadow-sm flex items-center justify-center gap-1" type="submit">
+<span class="material-symbols-outlined text-[18px]">save</span>
+<span>Guardar Arrastre</span>
+</button>
+</div>
+</form>
+</div>
+</div>
+<script>
+  function switchView(view) {
+    const tabEmpresas = document.getElementById('tab-empresas');
+    const tabArrastres = document.getElementById('tab-arrastres');
+    const viewEmpresas = document.getElementById('view-empresas');
+
+    if (view === 'arrastres') {
+      tabArrastres.className = "px-space-md py-space-xs rounded-full bg-secondary-container text-on-secondary-container font-label-caps text-label-caps shadow-sm transition-all flex items-center gap-1.5";
+      tabEmpresas.className = "px-space-md py-space-xs rounded-full bg-surface-container-low text-on-surface-variant font-label-caps text-label-caps transition-all";
+      openArrastreSheet();
+    } else {
+      tabEmpresas.className = "px-space-md py-space-xs rounded-full bg-secondary-container text-on-secondary-container font-label-caps text-label-caps shadow-sm transition-all flex items-center gap-1.5";
+      tabArrastres.className = "px-space-md py-space-xs rounded-full bg-surface-container-low text-on-surface-variant font-label-caps text-label-caps transition-all flex items-center gap-1.5";
+    }
+  }
+
+  function dismissAlert() {
+    const alert = document.getElementById('conflict-alert');
+    alert.classList.add('opacity-0', 'scale-95');
+    setTimeout(() => {
+      alert.style.display = 'none';
+    }, 300);
+  }
+
+  function triggerAssignmentConflict(placa) {
+    const alert = document.getElementById('conflict-alert');
+    alert.style.display = 'flex';
+    alert.classList.remove('opacity-0', 'scale-95');
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  }
+
+  function openEmpresaDetail(name, doc, country, contact, veh, cond, status) {
+    document.getElementById('sheet-empresa-name').innerText = name;
+    document.getElementById('sheet-empresa-doc').innerText = (country === 'PE' ? 'RUC ' : 'NIT ') + doc;
+    document.getElementById('sheet-empresa-country').innerText = country === 'PE' ? 'Perú • Operador Binacional' : 'Colombia • Régimen Fronterizo';
+    document.getElementById('sheet-empresa-contact').innerText = contact;
+
+    const backdrop = document.getElementById('backdrop-empresa');
+    const sheet = document.getElementById('sheet-empresa');
+
+    backdrop.classList.remove('pointer-events-none', 'opacity-0');
+    backdrop.classList.add('opacity-100');
+    sheet.classList.remove('translate-y-full');
+  }
+
+  function closeEmpresaDetail() {
+    const backdrop = document.getElementById('backdrop-empresa');
+    const sheet = document.getElementById('sheet-empresa');
+
+    backdrop.classList.add('opacity-0', 'pointer-events-none');
+    backdrop.classList.remove('opacity-100');
+    sheet.classList.add('translate-y-full');
+  }
+
+  function openArrastreSheet() {
+    document.getElementById('arrastre-sheet-title').innerText = "Nuevo Arrastre";
+    document.getElementById('input-placa').value = "";
+    document.getElementById('input-capacidad').value = "";
+    
+    const backdrop = document.getElementById('backdrop-arrastre');
+    const sheet = document.getElementById('sheet-arrastre');
+
+    backdrop.classList.remove('pointer-events-none', 'opacity-0');
+    backdrop.classList.add('opacity-100');
+    sheet.classList.remove('translate-y-full');
+  }
+
+  function openArrastreEdit(placa, tipo, capacidad, empresa, estado, tracto) {
+    document.getElementById('arrastre-sheet-title').innerText = "Editar Arrastre " + placa;
+    document.getElementById('input-placa').value = placa;
+    document.getElementById('input-capacidad').value = parseFloat(capacidad) || 32.5;
+
+    const backdrop = document.getElementById('backdrop-arrastre');
+    const sheet = document.getElementById('sheet-arrastre');
+
+    backdrop.classList.remove('pointer-events-none', 'opacity-0');
+    backdrop.classList.add('opacity-100');
+    sheet.classList.remove('translate-y-full');
+  }
+
+  function closeArrastreSheet() {
+    const backdrop = document.getElementById('backdrop-arrastre');
+    const sheet = document.getElementById('sheet-arrastre');
+
+    backdrop.classList.add('opacity-0', 'pointer-events-none');
+    backdrop.classList.remove('opacity-100');
+    sheet.classList.add('translate-y-full');
+  }
+
+  function openNewEmpresaModal() {
+    openEmpresaDetail('Nueva Razón Social', 'NIT Pendiente', 'CO', 'Representante Legal', '0 vehículos', '0 conductores', 'Activa');
+  }
+
+  function handleSaveArrastre(e) {
+    e.preventDefault();
+    closeArrastreSheet();
+  }
+</script></main><nav class="fixed bottom-0 w-full z-50 pb-safe bg-surface-container-lowest/90 backdrop-blur-xl shadow-[0_-2px_12px_rgba(11,28,48,0.04)]" data-active-classes="text-secondary"><div class="flex justify-around items-center h-16 px-space-xs"><a class="flex flex-col items-center justify-center w-16 h-12 text-on-surface-variant hover:text-secondary transition-colors" data-path="inicio" href="#"><span class="material-symbols-outlined text-[24px]">dashboard</span><span class="font-label-caps text-label-caps mt-0.5">Inicio</span></a><a class="flex flex-col items-center justify-center w-16 h-12 text-on-surface-variant hover:text-secondary transition-colors" data-path="flota" href="#"><span class="material-symbols-outlined text-[24px]">local_shipping</span><span class="font-label-caps text-label-caps mt-0.5">Flota</span></a><a class="flex flex-col items-center justify-center w-16 h-12 text-on-surface-variant hover:text-secondary transition-colors" data-path="viajes" href="#"><span class="material-symbols-outlined text-[24px]">alt_route</span><span class="font-label-caps text-label-caps mt-0.5">Viajes</span></a><a aria-current="page" class="flex flex-col items-center justify-center w-16 h-12 transition-colors text-secondary" data-path="maestros" href="#"><span class="material-symbols-outlined text-[24px]">fact_check</span><span class="font-label-caps text-label-caps mt-0.5">Maestros</span></a><a class="flex flex-col items-center justify-center w-16 h-12 text-on-surface-variant hover:text-secondary transition-colors" data-path="mas" href="#"><span class="material-symbols-outlined text-[24px]">more_horiz</span><span class="font-label-caps text-label-caps mt-0.5">Más</span></a></div></nav></body></html>

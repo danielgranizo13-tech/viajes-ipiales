@@ -1,0 +1,8 @@
+# BearCargo — Viajes Ipiales
+Servicio aislado `viajes-ipiales` en el proyecto Railway `amiable-expression`. No subir la raíz del monorepo, sus archivos de entorno, datos ni el servicio principal. No compartir volumen con `bearcargo`.
+
+- `/nuevo-viaje`: disponibilidad, cámara, consulta de turno y factura. La cola FIFO se separa por fecha concreta en `America/Guayaquil`; si el vehículo está fuera de planta exige hora de llegada válida, y la solicitud siempre requiere evidencia fotográfica. El botón de entrega abre el portal original, sin transferir la factura.
+- `/viajes`: administración independiente con reportes por fecha, presencia y hora estimada; una reserva futura no puede asignarse ni despacharse antes de su fecha. Usa el correo `ADMIN_EMAIL` y el secreto `ADMIN_PASSWORD` ya gestionados en Railway; no enviar secretos en mensajes. El alta de disponibilidad no crea un viaje ficticio.
+- El servicio utiliza una sola réplica con `/data/viajes.sqlite` (incluye las fotos). Mantener espacio libre, respaldar con copia consistente de SQLite y verificar antes de cualquier cambio de volumen. Las sesiones en memoria expiran al reiniciar.
+
+Desde esta carpeta, con dependencias del proyecto instaladas: `node --test`, `node build.cjs`. El build crea una carpeta temporal nueva con solo los archivos de producción. Dentro de la carpeta temporal ejecutar `npm ci --ignore-scripts --omit=dev` y desde esta carpeta `node check.cjs <ruta-temporal>` para probar sobre datos sintéticos locales. Antes de subir, retirar solo las dependencias temporales o generar otra carpeta limpia. Confirmar IDs de proyecto, entorno, servicio y volumen antes de cada publicación. Nunca subir datos de prueba.

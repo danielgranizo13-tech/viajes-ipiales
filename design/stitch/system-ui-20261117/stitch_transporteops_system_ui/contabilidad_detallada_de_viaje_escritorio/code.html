@@ -1,0 +1,973 @@
+<!DOCTYPE html>
+
+<html lang="es"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_dashboard" name="shell-type"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config={darkMode:"class",theme:{extend:{"colors":{"on-surface-variant":"#44474c","surface-container":"#e5eeff","on-background":"#0b1c30","outline-variant":"#c5c6cd","on-secondary":"#ffffff","surface":"#f8f9ff","on-secondary-fixed":"#00174b","tertiary-container":"#00210a","error-container":"#ffdad6","on-error":"#ffffff","outline":"#75777d","on-primary":"#ffffff","on-primary-fixed-variant":"#3a475c","inverse-primary":"#bac7e1","primary-fixed-dim":"#bac7e1","inverse-on-surface":"#eaf1ff","on-error-container":"#93000a","tertiary-fixed":"#95f8a7","tertiary-fixed-dim":"#79db8d","on-tertiary-container":"#339650","secondary-container":"#316bf3","on-surface":"#0b1c30","surface-container-highest":"#d3e4fe","on-tertiary-fixed":"#00210a","surface-dim":"#cbdbf5","primary-fixed":"#d6e3fe","error":"#ba1a1a","on-secondary-container":"#fefcff","surface-container-low":"#eff4ff","primary":"#000000","secondary-fixed-dim":"#b4c5ff","tertiary":"#000000","on-primary-fixed":"#0e1c2f","on-primary-container":"#77849c","surface-variant":"#d3e4fe","background":"#f8f9ff","secondary":"#0051d5","primary-container":"#0e1c2f","on-tertiary-fixed-variant":"#005323","surface-bright":"#f8f9ff","inverse-surface":"#213145","on-tertiary":"#ffffff","surface-container-lowest":"#ffffff","secondary-fixed":"#dbe1ff","surface-tint":"#525f75","on-secondary-fixed-variant":"#003ea8","surface-container-high":"#dce9ff"},"borderRadius":{"DEFAULT":"0.25rem","lg":"0.5rem","xl":"0.75rem","full":"9999px"},"spacing":{"space-xl":"2rem","space-xs":"0.25rem","gutter":"1rem","space-md":"1rem","space-lg":"1.5rem","space-sm":"0.5rem","gutter-mobile":"0.75rem","margin":"1.5rem","margin-mobile":"1rem"},"fontFamily":{"code-md":["JetBrains Mono"],"code-lg":["JetBrains Mono"],"headline-md":["Inter"],"headline-xl":["Inter"],"code-sm":["JetBrains Mono"],"body-sm":["Inter"],"headline-xl-mobile":["Inter"],"title-sm":["Inter"],"label-caps":["Inter"],"headline-lg":["Inter"],"body-md":["Inter"]},"fontSize":{"code-md":["13px",{"lineHeight":"18px","fontWeight":"500"}],"code-lg":["16px",{"lineHeight":"24px","fontWeight":"600"}],"headline-md":["20px",{"lineHeight":"28px","fontWeight":"600"}],"headline-xl":["32px",{"lineHeight":"40px","letterSpacing":"-0.02em","fontWeight":"700"}],"code-sm":["11px",{"lineHeight":"16px","fontWeight":"500"}],"body-sm":["12px",{"lineHeight":"16px","fontWeight":"400"}],"headline-xl-mobile":["24px",{"lineHeight":"32px","letterSpacing":"-0.01em","fontWeight":"700"}],"title-sm":["16px",{"lineHeight":"24px","fontWeight":"600"}],"label-caps":["11px",{"lineHeight":"16px","letterSpacing":"0.05em","fontWeight":"600"}],"headline-lg":["24px",{"lineHeight":"32px","letterSpacing":"-0.01em","fontWeight":"600"}],"body-md":["14px",{"lineHeight":"20px","fontWeight":"400"}]}}}}</script></head><body class="bg-background font-body-md text-body-md text-on-surface antialiased"><aside class="fixed left-0 top-0 h-screen w-64 bg-primary-container text-inverse-on-surface z-50 flex flex-col justify-between select-none shadow-[0_1px_8px_rgba(0,0,0,0.08)]"><div class="flex flex-col flex-1 min-h-0"><div class="px-space-lg pt-space-lg pb-space-md"><div class="flex items-center gap-space-sm"><div class="w-9 h-9 rounded-lg bg-secondary flex items-center justify-center text-on-secondary shadow-md"><span class="material-symbols-outlined text-[22px]">local_shipping</span></div><div><span class="font-headline-md text-headline-md tracking-tight text-surface-container-lowest block leading-tight">TransporteOps</span><span class="font-label-caps text-label-caps text-on-primary-container tracking-wider block">GESTIÓN DE TRANSPORTE</span></div></div></div><nav class="flex-1 px-space-sm py-space-xs space-y-1 overflow-y-auto" data-active-classes="bg-secondary-container text-on-secondary-container rounded-lg font-headline-md shadow-sm"><a class="flex items-center gap-space-sm px-space-md py-space-sm rounded-lg text-inverse-primary hover:bg-surface-variant/20 hover:text-surface-container-lowest transition-all group" data-path="inicio" href="#"><span class="material-symbols-outlined text-[20px]">dashboard</span><span class="font-body-md text-body-md">Inicio</span></a><a class="flex items-center gap-space-sm px-space-md py-space-sm rounded-lg text-inverse-primary hover:bg-surface-variant/20 hover:text-surface-container-lowest transition-all group" data-path="disponibilidad-de-flota" href="#"><span class="material-symbols-outlined text-[20px]">rv_hookup</span><span class="font-body-md text-body-md">Disponibilidad de flota</span></a><a class="flex items-center gap-space-sm px-space-md py-space-sm rounded-lg text-inverse-primary hover:bg-surface-variant/20 hover:text-surface-container-lowest transition-all group" data-path="planificacion-de-viajes" href="#"><span class="material-symbols-outlined text-[20px]">alt_route</span><span class="font-body-md text-body-md">Planificación de viajes</span></a><a class="flex items-center gap-space-sm px-space-md py-space-sm rounded-lg text-inverse-primary hover:bg-surface-variant/20 hover:text-surface-container-lowest transition-all group" data-path="seguimiento" href="#"><span class="material-symbols-outlined text-[20px]">share_location</span><span class="font-body-md text-body-md">Seguimiento</span></a><a aria-current="page" class="flex items-center gap-space-sm px-space-md py-space-sm transition-all group bg-secondary-container text-on-secondary-container rounded-lg font-headline-md shadow-sm" data-path="contabilidad" href="#"><span class="material-symbols-outlined text-[20px]">receipt_long</span><span class="font-body-md text-body-md">Contabilidad</span></a><a class="flex items-center gap-space-sm px-space-md py-space-sm rounded-lg text-inverse-primary hover:bg-surface-variant/20 hover:text-surface-container-lowest transition-all group" data-path="maestros-del-sistema" href="#"><span class="material-symbols-outlined text-[20px]">database</span><span class="font-body-md text-body-md">Maestros del sistema</span></a><a class="flex items-center gap-space-sm px-space-md py-space-sm rounded-lg text-inverse-primary hover:bg-surface-variant/20 hover:text-surface-container-lowest transition-all group" data-path="reportes-e-indicadores" href="#"><span class="material-symbols-outlined text-[20px]">insights</span><span class="font-body-md text-body-md">Reportes e indicadores</span></a><a class="flex items-center gap-space-sm px-space-md py-space-sm rounded-lg text-inverse-primary hover:bg-surface-variant/20 hover:text-surface-container-lowest transition-all group" data-path="usuarios-y-auditoria" href="#"><span class="material-symbols-outlined text-[20px]">admin_panel_settings</span><span class="font-body-md text-body-md">Usuarios y auditoría</span></a></nav></div><div class="p-space-md m-space-sm rounded-lg bg-surface-container-lowest/5 backdrop-blur-sm space-y-space-xs"><div class="flex items-center justify-between"><span class="font-label-caps text-label-caps text-on-primary-container uppercase">Enlace Fronterizo</span><span class="flex h-2 w-2 relative"><span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-tertiary-fixed opacity-75"></span><span class="relative inline-flex rounded-full h-2 w-2 bg-on-tertiary-container"></span></span></div><div class="flex items-center justify-between text-surface-container-lowest font-body-sm text-body-sm"><span>DIAN (COL) ⇄ SUNAT (PER)</span><span class="font-code-sm text-code-sm text-tertiary-fixed font-semibold">ACTIVO</span></div><div class="flex items-center justify-between pt-space-xs text-on-primary-container font-code-sm text-code-sm"><span class="flex items-center gap-1"><span class="material-symbols-outlined text-[14px]">sync_alt</span>Ipiales - Tumbes</span><span class="font-code-sm text-code-sm">v2.8.4</span></div></div></aside><div class="pl-64"><header class="fixed top-0 left-64 right-0 h-16 bg-surface/90 backdrop-blur-xl z-40 shadow-[0_1px_8px_rgba(0,0,0,0.04)] px-space-lg flex items-center justify-between"><nav class="flex items-center gap-space-xs text-on-surface-variant font-body-sm text-body-sm"><span class="font-body-sm text-body-sm text-on-surface-variant hover:text-on-surface">Contabilidad</span><span class="material-symbols-outlined text-[16px] text-outline-variant">chevron_right</span><span class="font-body-sm text-body-sm text-on-surface-variant hover:text-on-surface">Detalle contable de viaje</span><span class="material-symbols-outlined text-[16px] text-outline-variant">chevron_right</span><span class="font-code-md text-code-md font-bold text-on-surface bg-surface-container-low px-space-sm py-0.5 rounded">VJ-2026-0011</span></nav><div class="flex items-center gap-space-md"><div class="flex items-center gap-space-xs bg-surface-container-low px-space-sm py-1 rounded-md text-on-surface"><span class="font-label-caps text-label-caps text-on-surface-variant">MONEDA BASE</span><span class="font-code-md text-code-md font-bold text-secondary-container">USD</span></div><button class="relative p-space-xs rounded-lg text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface transition-colors"><span class="material-symbols-outlined text-[20px]">notifications</span><span class="absolute top-1.5 right-1.5 w-2 h-2 rounded-full bg-error"></span></button><div class="h-6 w-px bg-surface-container-highest"></div><div class="flex items-center gap-space-sm"><div class="text-right"><span class="font-headline-md text-body-md font-semibold text-on-surface block leading-tight">Carlos Mendoza</span><span class="font-body-sm text-body-sm text-on-surface-variant block">Administrador / Contador</span></div><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></div></header><main class="w-full pt-16 bg-surface min-h-screen px-space-lg py-space-lg"><div class="flex flex-col w-full">
+<!-- Top Binational Customs Alert Bar -->
+<div class="mb-space-md p-space-sm rounded-lg bg-surface-container-high/80 text-on-surface flex items-center justify-between shadow-sm">
+<div class="flex items-center gap-space-sm">
+<span class="flex h-2.5 w-2.5 relative">
+<span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-secondary opacity-75"></span>
+<span class="relative inline-flex rounded-full h-2.5 w-2.5 bg-secondary"></span>
+</span>
+<span class="font-label-caps text-label-caps uppercase tracking-wider text-secondary font-bold">Protocolo DIAN ⇄ SUNAT</span>
+<span class="text-on-surface-variant font-body-sm text-body-sm">| Despacho Internacional Frontera Rumichaca (Ipiales) / Tumbes validado. Tipo de cambio fijado: USD/COP 3,920.00 · USD/PEN 3.74.</span>
+</div>
+<div class="flex items-center gap-space-xs font-code-sm text-code-sm text-on-surface-variant">
+<span class="material-symbols-outlined text-[16px] text-tertiary-fixed-dim">verified</span>
+<span>Precinto Aduanero: COL-PE-99410</span>
+</div>
+</div>
+<!-- Header Section with Title, Badges, and Top Actions -->
+<div class="bg-surface-container-lowest p-space-lg rounded-xl shadow-sm mb-space-lg flex flex-col lg:flex-row lg:items-center justify-between gap-space-md">
+<div class="space-y-space-xs">
+<div class="flex flex-wrap items-center gap-space-sm">
+<h1 class="font-headline-xl text-headline-xl text-on-surface tracking-tight">Detalle Contable de Viaje</h1>
+<span class="font-code-md text-code-md font-bold px-space-sm py-0.5 rounded bg-surface-container-high text-on-surface">VJ-2026-0011</span>
+<span class="inline-flex items-center gap-1.5 px-space-sm py-0.5 rounded-full bg-amber-100 text-[#B45309] font-body-sm text-body-sm font-semibold">
+<span class="w-2 h-2 rounded-full bg-[#B45309]"></span>
+          EN PROCESO DE CONCILIACIÓN
+        </span>
+<span class="inline-flex items-center gap-1 px-space-sm py-0.5 rounded bg-surface-container-low text-on-surface font-code-sm text-code-sm font-medium">
+<span class="material-symbols-outlined text-[14px] text-secondary">payments</span>
+          Moneda Base: USD
+        </span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-[18px] text-secondary">alt_route</span>
+<span>Ruta Binacional: <strong class="text-on-surface font-semibold">Ipiales (COL) → Lima (PER)</strong></span>
+<span class="text-outline-variant">·</span>
+<span>Tracto: <span class="font-code-sm text-code-sm bg-surface-container-low px-1.5 py-0.5 rounded text-on-surface font-medium">WXQ-892 / TKB-441</span></span>
+<span class="text-outline-variant">·</span>
+<span>Cliente: <strong class="text-on-surface font-semibold">Alimentos del Sur S.A.C.</strong></span>
+<span class="text-outline-variant">·</span>
+<span class="font-code-sm text-code-sm text-on-surface-variant">RUC: 20491823901</span>
+</p>
+</div>
+<!-- Actions -->
+<div class="flex items-center gap-space-sm flex-wrap">
+<button class="inline-flex items-center gap-space-xs px-space-md py-2 rounded-lg bg-surface-container-low hover:bg-surface-container text-on-surface font-body-md text-body-md font-semibold transition-all shadow-sm">
+<span class="material-symbols-outlined text-[18px]">download</span>
+<span>Exportar Liquidación Contable (PDF/XLS)</span>
+</button>
+<button class="inline-flex items-center gap-space-xs px-space-md py-2 rounded-lg bg-surface-container-low hover:bg-surface-container text-on-surface font-body-md text-body-md font-semibold transition-all shadow-sm">
+<span class="material-symbols-outlined text-[18px]">print</span>
+<span>Imprimir Voucher</span>
+</button>
+<div class="h-8 w-px bg-surface-container-high hidden md:block"></div>
+<button class="inline-flex items-center gap-space-xs px-space-md py-2 rounded-lg bg-secondary text-on-secondary hover:bg-secondary-container transition-all font-body-md text-body-md font-semibold shadow-sm">
+<span class="material-symbols-outlined text-[18px]">add_circle</span>
+<span>Nueva Transacción</span>
+</button>
+</div>
+</div>
+<!-- Navigation Tabs -->
+<div class="flex items-center gap-space-xs border-b border-surface-container-highest mb-space-lg overflow-x-auto pb-1">
+<button class="px-space-md py-space-sm rounded-t-lg bg-surface-container-lowest text-secondary font-headline-md text-body-md font-semibold flex items-center gap-space-xs border-b-2 border-secondary shadow-sm">
+<span class="material-symbols-outlined text-[18px]">query_stats</span>
+<span>1. Resumen</span>
+<span class="w-2 h-2 rounded-full bg-secondary"></span>
+</button>
+<a class="px-space-md py-space-sm rounded-t-lg text-on-surface-variant hover:text-on-surface hover:bg-surface-container-low font-body-md text-body-md font-medium flex items-center gap-space-xs transition-colors" href="#seccion-facturas">
+<span class="material-symbols-outlined text-[18px]">receipt</span>
+<span>2. Facturas</span>
+<span class="px-1.5 py-0.5 text-[11px] font-code-sm rounded-full bg-surface-container-high text-on-surface font-semibold">2</span>
+</a>
+<a class="px-space-md py-space-sm rounded-t-lg text-on-surface-variant hover:text-on-surface hover:bg-surface-container-low font-body-md text-body-md font-medium flex items-center gap-space-xs transition-colors" href="#seccion-pagos">
+<span class="material-symbols-outlined text-[18px]">paid</span>
+<span>3. Pagos</span>
+<span class="px-1.5 py-0.5 text-[11px] font-code-sm rounded-full bg-surface-container-high text-on-surface font-semibold">3</span>
+</a>
+<a class="px-space-md py-space-sm rounded-t-lg text-on-surface-variant hover:text-on-surface hover:bg-surface-container-low font-body-md text-body-md font-medium flex items-center gap-space-xs transition-colors" href="#seccion-gastos">
+<span class="material-symbols-outlined text-[18px]">local_gas_station</span>
+<span>4. Gastos</span>
+<span class="px-1.5 py-0.5 text-[11px] font-code-sm rounded-full bg-surface-container-high text-on-surface font-semibold">6</span>
+</a>
+<a class="px-space-md py-space-sm rounded-t-lg text-on-surface-variant hover:text-on-surface hover:bg-surface-container-low font-body-md text-body-md font-medium flex items-center gap-space-xs transition-colors" href="#seccion-conciliacion">
+<span class="material-symbols-outlined text-[18px]">rule</span>
+<span>5. Conciliación</span>
+<span class="px-2 py-0.5 text-[11px] font-code-sm rounded-full bg-amber-100 text-[#B45309] font-bold">1 pendiente</span>
+</a>
+</div>
+<!-- SECCIÓN 1: RESUMEN / MÉTRICAS FINANCIERAS -->
+<section class="space-y-space-md mb-space-xl">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-[20px] text-secondary">analytics</span>
+<h2 class="font-headline-md text-headline-md text-on-surface">Métricas Financieras del Viaje</h2>
+</div>
+<div class="inline-flex items-center gap-1.5 px-space-sm py-1 rounded bg-amber-50 text-[#B45309] font-body-sm text-body-sm font-medium">
+<span class="material-symbols-outlined text-[16px]">pending_actions</span>
+<span>Estado Contable: <strong>Pendiente de Conciliación Final</strong> (Requiere liquidar diferencia de peajes)</span>
+</div>
+</div>
+<!-- 5 Top Financial Metric Cards -->
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-space-md">
+<!-- Tarjeta 1: Flete Pactado -->
+<div class="p-space-md bg-surface-container-lowest rounded-xl shadow-sm flex flex-col justify-between relative overflow-hidden group hover:shadow-md transition-shadow">
+<div class="flex items-center justify-between text-on-surface-variant">
+<span class="font-label-caps text-label-caps uppercase tracking-wider">Flete Pactado</span>
+<span class="w-8 h-8 rounded-lg bg-surface-container-low flex items-center justify-center text-secondary">
+<span class="material-symbols-outlined text-[20px]">request_quote</span>
+</span>
+</div>
+<div class="mt-space-sm">
+<div class="font-code-lg text-headline-lg font-bold text-on-surface">USD 5,200.00</div>
+<div class="flex items-center gap-1 text-on-surface-variant font-body-sm text-body-sm mt-1">
+<span class="text-tertiary-fixed-dim font-bold">100%</span>
+<span>Tarifa cliente formal</span>
+</div>
+</div>
+<div class="h-1 w-full bg-secondary-container mt-space-sm rounded-full"></div>
+</div>
+<!-- Tarjeta 2: Costo de Transporte -->
+<div class="p-space-md bg-surface-container-lowest rounded-xl shadow-sm flex flex-col justify-between relative overflow-hidden group hover:shadow-md transition-shadow">
+<div class="flex items-center justify-between text-on-surface-variant">
+<span class="font-label-caps text-label-caps uppercase tracking-wider">Costo Transporte</span>
+<span class="w-8 h-8 rounded-lg bg-surface-container-low flex items-center justify-center text-on-surface-variant">
+<span class="material-symbols-outlined text-[20px]">local_shipping</span>
+</span>
+</div>
+<div class="mt-space-sm">
+<div class="font-code-lg text-headline-lg font-bold text-on-surface">USD 2,450.00</div>
+<div class="text-on-surface-variant font-body-sm text-body-sm mt-1">
+            Flete base y tracción asignada
+          </div>
+</div>
+<div class="h-1 w-full bg-surface-container-highest mt-space-sm rounded-full"></div>
+</div>
+<!-- Tarjeta 3: Combustible -->
+<div class="p-space-md bg-surface-container-lowest rounded-xl shadow-sm flex flex-col justify-between relative overflow-hidden group hover:shadow-md transition-shadow">
+<div class="flex items-center justify-between text-on-surface-variant">
+<span class="font-label-caps text-label-caps uppercase tracking-wider">Combustible (Diésel)</span>
+<span class="w-8 h-8 rounded-lg bg-surface-container-low flex items-center justify-center text-[#B45309]">
+<span class="material-symbols-outlined text-[20px]">ev_station</span>
+</span>
+</div>
+<div class="mt-space-sm">
+<div class="font-code-lg text-headline-lg font-bold text-on-surface">USD 1,120.50</div>
+<div class="text-on-surface-variant font-body-sm text-body-sm mt-1">
+            4 recargas (COL/ECU/PER)
+          </div>
+</div>
+<div class="h-1 w-full bg-amber-400 mt-space-sm rounded-full"></div>
+</div>
+<!-- Tarjeta 4: Anticipo Entregado -->
+<div class="p-space-md bg-surface-container-lowest rounded-xl shadow-sm flex flex-col justify-between relative overflow-hidden group hover:shadow-md transition-shadow">
+<div class="flex items-center justify-between text-on-surface-variant">
+<span class="font-label-caps text-label-caps uppercase tracking-wider">Anticipo Entregado</span>
+<span class="w-8 h-8 rounded-lg bg-surface-container-low flex items-center justify-center text-on-surface">
+<span class="material-symbols-outlined text-[20px]">account_balance_wallet</span>
+</span>
+</div>
+<div class="mt-space-sm">
+<div class="font-code-lg text-headline-lg font-bold text-on-surface">USD 800.00</div>
+<div class="flex items-center justify-between text-on-surface-variant font-body-sm text-body-sm mt-1">
+<span>Saldo pend. conductor:</span>
+<span class="font-code-sm font-bold text-[#DC2626]">USD 120.00</span>
+</div>
+</div>
+<div class="h-1 w-full bg-surface-container mt-space-sm rounded-full"></div>
+</div>
+<!-- Tarjeta 5: Margen Operativo -->
+<div class="p-space-md bg-surface-container-lowest rounded-xl shadow-sm flex flex-col justify-between relative overflow-hidden group hover:shadow-md transition-shadow bg-gradient-to-br from-white via-surface-container-low/20 to-surface-container-lowest">
+<div class="flex items-center justify-between text-on-surface-variant">
+<span class="font-label-caps text-label-caps uppercase tracking-wider text-[#15803D] font-bold">Margen Operativo</span>
+<span class="w-8 h-8 rounded-lg bg-green-50 flex items-center justify-center text-[#15803D]">
+<span class="material-symbols-outlined text-[20px]">trending_up</span>
+</span>
+</div>
+<div class="mt-space-sm">
+<div class="font-code-lg text-headline-lg font-bold text-[#15803D]">USD 1,629.50</div>
+<div class="flex items-center gap-1 font-body-sm text-body-sm mt-1">
+<span class="inline-flex items-center text-[#15803D] font-bold bg-green-100 px-1 rounded text-[11px]">
+              +31.34%
+            </span>
+<span class="text-on-surface-variant text-[11px] truncate">Margen neto proyectado</span>
+</div>
+<div class="text-[10px] text-on-surface-variant/80 font-code-sm mt-1">
+            Fórmula: Flete - Costo Transp. - Comb.
+          </div>
+</div>
+<div class="h-1 w-full bg-[#15803D] mt-space-sm rounded-full"></div>
+</div>
+</div>
+<!-- Sub-grid: Breakdown Visualizer & Route Cost Breakdown -->
+<div class="grid grid-cols-1 lg:grid-cols-3 gap-space-md">
+<!-- Visual breakdown bar chart -->
+<div class="lg:col-span-2 p-space-lg bg-surface-container-lowest rounded-xl shadow-sm space-y-space-md">
+<div class="flex items-center justify-between">
+<div>
+<h3 class="font-title-sm text-title-sm text-on-surface font-semibold">Composición Estructural de Ingresos vs. Costos Directos</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Distribución porcentual sobre el flete bruto pactado (USD 5,200.00)</p>
+</div>
+<span class="font-code-sm text-code-sm text-secondary bg-surface-container-low px-2 py-1 rounded">Auditoría en Línea</span>
+</div>
+<!-- Multi-segment visual bar -->
+<div class="space-y-space-xs">
+<div class="h-5 w-full bg-surface-container-low rounded-lg overflow-hidden flex shadow-inner">
+<div class="bg-secondary-container h-full transition-all flex items-center justify-center text-[10px] text-on-secondary font-code-sm font-semibold" style="width: 47.11%;" title="Costo Transporte: 47.11%">47.1%</div>
+<div class="bg-amber-500 h-full transition-all flex items-center justify-center text-[10px] text-on-secondary font-code-sm font-semibold" style="width: 21.55%;" title="Combustible: 21.55%">21.5%</div>
+<div class="bg-[#15803D] h-full transition-all flex items-center justify-center text-[10px] text-on-secondary font-code-sm font-semibold" style="width: 31.34%;" title="Margen Operativo: 31.34%">31.3%</div>
+</div>
+<div class="grid grid-cols-3 gap-space-sm pt-space-xs text-center font-body-sm text-body-sm">
+<div class="p-space-xs rounded bg-surface-container-low/60">
+<span class="inline-block w-2.5 h-2.5 rounded bg-secondary-container mr-1"></span>
+<span class="text-on-surface-variant">Costo Transp:</span> <span class="font-code-sm font-semibold text-on-surface">USD 2,450.00</span>
+</div>
+<div class="p-space-xs rounded bg-surface-container-low/60">
+<span class="inline-block w-2.5 h-2.5 rounded bg-amber-500 mr-1"></span>
+<span class="text-on-surface-variant">Combustible:</span> <span class="font-code-sm font-semibold text-on-surface">USD 1,120.50</span>
+</div>
+<div class="p-space-xs rounded bg-surface-container-low/60">
+<span class="inline-block w-2.5 h-2.5 rounded bg-[#15803D] mr-1"></span>
+<span class="text-on-surface-variant">Margen Neto:</span> <span class="font-code-sm font-semibold text-[#15803D]">USD 1,629.50</span>
+</div>
+</div>
+</div>
+<!-- Route Milestone Timeline Status -->
+<div class="pt-space-xs border-t border-surface-container-highest">
+<div class="flex items-center justify-between text-body-sm font-body-sm mb-2 text-on-surface-variant">
+<span>Ruta y Peajes: 4 tramos binacionales</span>
+<span class="font-code-sm text-code-sm text-on-surface font-semibold">1,840 km recorridos</span>
+</div>
+<div class="flex items-center gap-2">
+<div class="flex-1 flex items-center gap-1.5 p-2 rounded bg-surface-container-low">
+<span class="material-symbols-outlined text-[16px] text-[#15803D]">check_circle</span>
+<span class="font-body-sm text-[12px] text-on-surface font-medium truncate">Ipiales (COL)</span>
+</div>
+<span class="material-symbols-outlined text-[14px] text-outline-variant">arrow_forward</span>
+<div class="flex-1 flex items-center gap-1.5 p-2 rounded bg-surface-container-low">
+<span class="material-symbols-outlined text-[16px] text-[#15803D]">check_circle</span>
+<span class="font-body-sm text-[12px] text-on-surface font-medium truncate">Frontera Rumichaca</span>
+</div>
+<span class="material-symbols-outlined text-[14px] text-outline-variant">arrow_forward</span>
+<div class="flex-1 flex items-center gap-1.5 p-2 rounded bg-surface-container-low">
+<span class="material-symbols-outlined text-[16px] text-secondary">local_shipping</span>
+<span class="font-body-sm text-[12px] text-on-surface font-semibold truncate">Tránsito Tumbes (PER)</span>
+</div>
+<span class="material-symbols-outlined text-[14px] text-outline-variant">arrow_forward</span>
+<div class="flex-1 flex items-center gap-1.5 p-2 rounded bg-surface-container-high/50">
+<span class="material-symbols-outlined text-[16px] text-outline">schedule</span>
+<span class="font-body-sm text-[12px] text-on-surface-variant truncate">Destino: Callao / Lima</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Quick Route Operations & Crew Info Card -->
+<div class="p-space-lg bg-surface-container-lowest rounded-xl shadow-sm flex flex-col justify-between space-y-space-md">
+<div>
+<div class="flex items-center justify-between mb-space-sm">
+<h3 class="font-title-sm text-title-sm text-on-surface font-semibold">Tripulación y Control</h3>
+<span class="px-2 py-0.5 rounded bg-surface-container-low font-code-sm text-[11px] text-secondary font-bold">ACTIVO</span>
+</div>
+<div class="space-y-space-sm text-body-sm font-body-sm">
+<div class="flex items-center justify-between pb-1 border-b border-surface-container-highest">
+<span class="text-on-surface-variant">Conductor Principal:</span>
+<span class="font-medium text-on-surface">Julián Restrepo P.</span>
+</div>
+<div class="flex items-center justify-between pb-1 border-b border-surface-container-highest">
+<span class="text-on-surface-variant">Licencia Binacional:</span>
+<span class="font-code-sm text-code-sm font-semibold text-on-surface">COL-9842100-A2</span>
+</div>
+<div class="flex items-center justify-between pb-1 border-b border-surface-container-highest">
+<span class="text-on-surface-variant">Manifiesto Carga (MCI):</span>
+<span class="font-code-sm text-code-sm font-semibold text-secondary">MCI-CO-PE-2026-904</span>
+</div>
+<div class="flex items-center justify-between">
+<span class="text-on-surface-variant">Declaración Aduanera (DTAI):</span>
+<span class="font-code-sm text-code-sm text-on-surface font-semibold">DTAI-88402-A</span>
+</div>
+</div>
+</div>
+<div class="p-space-sm rounded-lg bg-surface-container-low flex items-center justify-between">
+<div class="flex items-center gap-space-xs text-on-surface-variant font-body-sm text-body-sm">
+<span class="material-symbols-outlined text-[18px] text-secondary">support_agent</span>
+<span>Despachador Responsable:</span>
+</div>
+<span class="font-semibold text-on-surface font-body-sm text-body-sm">Mariana Valencia</span>
+</div>
+</div>
+</div>
+</section>
+<!-- SECCIÓN 2: FACTURAS -->
+<section class="bg-surface-container-lowest p-space-lg rounded-xl shadow-sm mb-space-xl space-y-space-md" id="seccion-facturas">
+<div class="flex flex-col sm:flex-row sm:items-center justify-between gap-space-sm">
+<div class="flex items-center gap-space-sm">
+<span class="w-8 h-8 rounded-lg bg-surface-container-low flex items-center justify-center text-secondary">
+<span class="material-symbols-outlined text-[20px]">receipt_long</span>
+</span>
+<div>
+<h2 class="font-headline-md text-headline-md text-on-surface">Facturas Emitidas y Asociadas</h2>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Comprobantes tributarios electrónicos emitidos bajo regulaciones DIAN / SUNAT</p>
+</div>
+</div>
+<button class="inline-flex items-center gap-space-xs px-space-md py-2 rounded-lg bg-secondary text-on-secondary hover:bg-secondary-container transition-all font-body-md text-body-md font-semibold self-start sm:self-auto shadow-sm">
+<span class="material-symbols-outlined text-[18px]">add</span>
+<span>+ Agregar Factura</span>
+</button>
+</div>
+<!-- Invoices Table -->
+<div class="overflow-x-auto rounded-lg shadow-sm">
+<table class="w-full text-left border-collapse">
+<thead>
+<tr class="bg-primary-container text-surface-container-lowest text-label-caps font-label-caps uppercase">
+<th class="py-3 px-4">N° Factura</th>
+<th class="py-3 px-4">Fecha Emisión</th>
+<th class="py-3 px-4">Concepto / Cliente</th>
+<th class="py-3 px-4 text-right">Monto</th>
+<th class="py-3 px-4 text-center">Moneda</th>
+<th class="py-3 px-4 text-center">Estado</th>
+<th class="py-3 px-4 text-right">Acciones</th>
+</tr>
+</thead>
+<tbody class="divide-y divide-surface-container-highest font-body-md text-body-md">
+<!-- Row 1: FAC-CO-8831 -->
+<tr class="hover:bg-surface-container-low transition-colors">
+<td class="py-3.5 px-4 font-code-md text-code-md font-bold text-secondary">
+              FAC-CO-8831
+            </td>
+<td class="py-3.5 px-4 text-on-surface font-body-sm">
+              08 Mar 2026 · 10:24 AM
+            </td>
+<td class="py-3.5 px-4 text-on-surface">
+<div class="font-semibold text-on-surface">Flete tramo Ipiales - Tumbes (60% anticipo facturado)</div>
+<div class="font-body-sm text-body-sm text-on-surface-variant">Alimentos del Sur S.A.C. · Factura Electrónica DIAN</div>
+</td>
+<td class="py-3.5 px-4 text-right font-code-md text-code-md font-bold text-on-surface">
+              USD 3,500.00
+            </td>
+<td class="py-3.5 px-4 text-center">
+<span class="font-code-sm text-code-sm bg-surface-container-high px-2 py-0.5 rounded font-semibold text-on-surface">USD</span>
+</td>
+<td class="py-3.5 px-4 text-center">
+<span class="inline-flex items-center gap-1.5 px-space-sm py-1 rounded-full bg-green-100 text-[#15803D] font-body-sm text-body-sm font-semibold">
+<span class="w-2 h-2 rounded-full bg-[#15803D]"></span>
+                Emitida
+              </span>
+</td>
+<td class="py-3.5 px-4 text-right">
+<div class="inline-flex items-center gap-space-xs">
+<button class="p-1 rounded text-on-surface-variant hover:text-secondary hover:bg-surface-container" title="Ver comprobante">
+<span class="material-symbols-outlined text-[20px]">visibility</span>
+</button>
+<button class="p-1 rounded text-on-surface-variant hover:text-secondary hover:bg-surface-container" title="Descargar XML tributario">
+<span class="material-symbols-outlined text-[20px]">code</span>
+</button>
+<button class="p-1 rounded text-on-surface-variant hover:text-secondary hover:bg-surface-container" title="Descargar PDF">
+<span class="material-symbols-outlined text-[20px]">picture_as_pdf</span>
+</button>
+</div>
+</td>
+</tr>
+<!-- Row 2: FAC-PE-0429 -->
+<tr class="hover:bg-surface-container-low transition-colors">
+<td class="py-3.5 px-4 font-code-md text-code-md font-bold text-secondary">
+              FAC-PE-0429
+            </td>
+<td class="py-3.5 px-4 text-on-surface font-body-sm">
+              11 Mar 2026 · 16:45 PM
+            </td>
+<td class="py-3.5 px-4 text-on-surface">
+<div class="font-semibold text-on-surface">Liquidación final flete entrega destino Lima (40% saldo)</div>
+<div class="font-body-sm text-body-sm text-on-surface-variant">Alimentos del Sur S.A.C. · Factura Electrónica SUNAT</div>
+</td>
+<td class="py-3.5 px-4 text-right font-code-md text-code-md font-bold text-on-surface">
+              USD 1,700.00
+            </td>
+<td class="py-3.5 px-4 text-center">
+<span class="font-code-sm text-code-sm bg-surface-container-high px-2 py-0.5 rounded font-semibold text-on-surface">USD</span>
+</td>
+<td class="py-3.5 px-4 text-center">
+<span class="inline-flex items-center gap-1.5 px-space-sm py-1 rounded-full bg-amber-100 text-[#B45309] font-body-sm text-body-sm font-semibold">
+<span class="w-2 h-2 rounded-full bg-[#B45309]"></span>
+                Pendiente
+              </span>
+</td>
+<td class="py-3.5 px-4 text-right">
+<div class="inline-flex items-center gap-space-xs">
+<button class="p-1 rounded text-on-surface-variant hover:text-secondary hover:bg-surface-container" title="Ver comprobante">
+<span class="material-symbols-outlined text-[20px]">visibility</span>
+</button>
+<button class="p-1 rounded text-on-surface-variant hover:text-secondary hover:bg-surface-container" title="Descargar XML tributario">
+<span class="material-symbols-outlined text-[20px]">code</span>
+</button>
+<button class="p-1 rounded text-on-surface-variant hover:text-secondary hover:bg-surface-container" title="Descargar PDF">
+<span class="material-symbols-outlined text-[20px]">picture_as_pdf</span>
+</button>
+</div>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+<!-- Table Footer Summary -->
+<div class="p-space-md rounded-lg bg-surface-container-low flex flex-col sm:flex-row items-center justify-between gap-space-sm">
+<div class="flex items-center gap-space-xs font-body-sm text-body-sm text-on-surface-variant">
+<span class="material-symbols-outlined text-[18px] text-tertiary-fixed-dim">verified_user</span>
+<span>2 facturas registradas en libros contables principales. Cumplimiento aduanero verificado.</span>
+</div>
+<div class="flex items-center gap-space-md">
+<span class="font-label-caps text-label-caps text-on-surface-variant uppercase">TOTAL FACTURADO:</span>
+<span class="font-code-lg text-headline-md font-bold text-secondary">USD 5,200.00</span>
+</div>
+</div>
+</section>
+<!-- SECCIÓN 3: PAGOS -->
+<section class="bg-surface-container-lowest p-space-lg rounded-xl shadow-sm mb-space-xl space-y-space-md" id="seccion-pagos">
+<div class="flex flex-col sm:flex-row sm:items-center justify-between gap-space-sm">
+<div class="flex items-center gap-space-sm">
+<span class="w-8 h-8 rounded-lg bg-surface-container-low flex items-center justify-center text-secondary">
+<span class="material-symbols-outlined text-[20px]">price_check</span>
+</span>
+<div>
+<h2 class="font-headline-md text-headline-md text-on-surface">Gestión de Cobros y Pagos</h2>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Control de abonos bancarios, transferencias transfronterizas y saldos pendientes</p>
+</div>
+</div>
+<button class="inline-flex items-center gap-space-xs px-space-md py-2 rounded-lg bg-secondary text-on-secondary hover:bg-secondary-container transition-all font-body-md text-body-md font-semibold self-start sm:self-auto shadow-sm">
+<span class="material-symbols-outlined text-[18px]">add_card</span>
+<span>+ Registrar Pago</span>
+</button>
+</div>
+<!-- Interactive Progress Bar for Collection Status -->
+<div class="p-space-md rounded-xl bg-surface-container-low space-y-space-xs">
+<div class="flex flex-col sm:flex-row sm:items-center justify-between text-body-sm font-body-sm gap-1">
+<div class="flex items-center gap-space-xs">
+<span class="font-semibold text-on-surface">Cobrado:</span>
+<span class="font-code-md text-code-md font-bold text-secondary">USD 3,500.00</span>
+<span class="text-on-surface-variant">de</span>
+<span class="font-code-md text-code-md text-on-surface">USD 5,200.00</span>
+<span class="inline-flex items-center px-2 py-0.5 rounded-full bg-blue-100 text-secondary font-code-sm text-[12px] font-bold">
+            67.31%
+          </span>
+</div>
+<div class="flex items-center gap-space-xs">
+<span class="text-on-surface-variant font-medium">Saldo por cobrar:</span>
+<span class="font-code-md text-code-md font-bold text-[#DC2626]">USD 1,700.00</span>
+<span class="text-on-surface-variant font-body-sm text-body-sm">(32.69%)</span>
+</div>
+</div>
+<div class="h-3 w-full bg-surface-container-highest rounded-full overflow-hidden">
+<div class="h-full bg-secondary transition-all rounded-full relative" style="width: 67.31%;">
+<div class="absolute inset-0 bg-white/20 animate-pulse"></div>
+</div>
+</div>
+<div class="flex items-center justify-between text-[11px] font-body-sm text-on-surface-variant pt-1">
+<span>Abono inicial confirmado (Bancolombia)</span>
+<span>Vencimiento saldo pactado: 18 Mar 2026 (Contra entrega conforme en almacén Lima)</span>
+</div>
+</div>
+<!-- Payments Table -->
+<div class="overflow-x-auto rounded-lg shadow-sm">
+<table class="w-full text-left border-collapse">
+<thead>
+<tr class="bg-primary-container text-surface-container-lowest text-label-caps font-label-caps uppercase">
+<th class="py-3 px-4">Fecha &amp; Hora</th>
+<th class="py-3 px-4 text-right">Monto</th>
+<th class="py-3 px-4 text-center">Moneda</th>
+<th class="py-3 px-4">Medio de Pago / Entidad</th>
+<th class="py-3 px-4">Referencia Bancaria</th>
+<th class="py-3 px-4 text-center">Comprobante</th>
+<th class="py-3 px-4 text-center">Estado Auditoría</th>
+</tr>
+</thead>
+<tbody class="divide-y divide-surface-container-highest font-body-md text-body-md">
+<!-- Pago 1 -->
+<tr class="hover:bg-surface-container-low transition-colors">
+<td class="py-3 px-4 text-on-surface font-body-sm">
+              08 Mar 2026 · 11:15 AM
+            </td>
+<td class="py-3 px-4 text-right font-code-md text-code-md font-bold text-on-surface">
+              USD 2,000.00
+            </td>
+<td class="py-3 px-4 text-center">
+<span class="font-code-sm text-code-sm bg-surface-container-high px-2 py-0.5 rounded font-semibold text-on-surface">USD</span>
+</td>
+<td class="py-3 px-4 text-on-surface">
+<div class="font-semibold text-on-surface">Transferencia Internacional</div>
+<div class="font-body-sm text-body-sm text-on-surface-variant">Bancolombia Panamá → Cta Ahorros Cte</div>
+</td>
+<td class="py-3 px-4 font-code-md text-code-md font-bold text-secondary">
+              TRF-90241
+            </td>
+<td class="py-3 px-4 text-center">
+<button class="inline-flex items-center gap-1 px-2.5 py-1 rounded bg-surface-container-low hover:bg-surface-container text-secondary font-body-sm text-body-sm font-semibold transition-colors">
+<span class="material-symbols-outlined text-[16px]">verified</span>
+<span>Verificado</span>
+</button>
+</td>
+<td class="py-3 px-4 text-center">
+<span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-green-100 text-[#15803D] font-body-sm text-body-sm font-semibold">
+<span class="w-1.5 h-1.5 rounded-full bg-[#15803D]"></span>
+                Conciliado
+              </span>
+</td>
+</tr>
+<!-- Pago 2 -->
+<tr class="hover:bg-surface-container-low transition-colors">
+<td class="py-3 px-4 text-on-surface font-body-sm">
+              09 Mar 2026 · 14:30 PM
+            </td>
+<td class="py-3 px-4 text-right font-code-md text-code-md font-bold text-on-surface">
+              USD 1,500.00
+            </td>
+<td class="py-3 px-4 text-center">
+<span class="font-code-sm text-code-sm bg-surface-container-high px-2 py-0.5 rounded font-semibold text-on-surface">USD</span>
+</td>
+<td class="py-3 px-4 text-on-surface">
+<div class="font-semibold text-on-surface">Transferencia Interbancaria</div>
+<div class="font-body-sm text-body-sm text-on-surface-variant">BCP Perú (Banco de Crédito del Perú)</div>
+</td>
+<td class="py-3 px-4 font-code-md text-code-md font-bold text-secondary">
+              OP-8812
+            </td>
+<td class="py-3 px-4 text-center">
+<button class="inline-flex items-center gap-1 px-2.5 py-1 rounded bg-surface-container-low hover:bg-surface-container text-secondary font-body-sm text-body-sm font-semibold transition-colors">
+<span class="material-symbols-outlined text-[16px]">verified</span>
+<span>Verificado</span>
+</button>
+</td>
+<td class="py-3 px-4 text-center">
+<span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-green-100 text-[#15803D] font-body-sm text-body-sm font-semibold">
+<span class="w-1.5 h-1.5 rounded-full bg-[#15803D]"></span>
+                Conciliado
+              </span>
+</td>
+</tr>
+<!-- Pago 3: Pendiente / Proyectado -->
+<tr class="hover:bg-surface-container-low transition-colors bg-surface-container-low/30">
+<td class="py-3 px-4 text-on-surface-variant font-body-sm italic">
+              18 Mar 2026 · Estimado
+            </td>
+<td class="py-3 px-4 text-right font-code-md text-code-md font-bold text-on-surface-variant">
+              USD 1,700.00
+            </td>
+<td class="py-3 px-4 text-center">
+<span class="font-code-sm text-code-sm bg-surface-container-high px-2 py-0.5 rounded font-semibold text-on-surface-variant">USD</span>
+</td>
+<td class="py-3 px-4 text-on-surface-variant">
+<div class="font-semibold text-on-surface-variant">Abono contra entrega mercadería</div>
+<div class="font-body-sm text-body-sm text-on-surface-variant">BCP Perú · Cta Dólares</div>
+</td>
+<td class="py-3 px-4 font-code-md text-code-md text-on-surface-variant">
+              PEND-EMISION
+            </td>
+<td class="py-3 px-4 text-center">
+<span class="font-body-sm text-body-sm text-on-surface-variant italic">En espera de entrega</span>
+</td>
+<td class="py-3 px-4 text-center">
+<span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-amber-100 text-[#B45309] font-body-sm text-body-sm font-semibold">
+<span class="w-1.5 h-1.5 rounded-full bg-[#B45309]"></span>
+                Pendiente de Cobro
+              </span>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+</section>
+<!-- SECCIÓN 4: GASTOS OPERATIVOS DEL VIAJE -->
+<section class="bg-surface-container-lowest p-space-lg rounded-xl shadow-sm mb-space-xl space-y-space-md" id="seccion-gastos">
+<div class="flex flex-col sm:flex-row sm:items-center justify-between gap-space-sm">
+<div class="flex items-center gap-space-sm">
+<span class="w-8 h-8 rounded-lg bg-surface-container-low flex items-center justify-center text-secondary">
+<span class="material-symbols-outlined text-[20px]">receipt</span>
+</span>
+<div>
+<div class="flex items-center gap-2">
+<h2 class="font-headline-md text-headline-md text-on-surface">Gastos Operativos del Viaje</h2>
+<span class="px-2 py-0.5 rounded bg-surface-container-low font-code-sm text-code-sm text-on-surface font-semibold">6 ítems auditados</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Combustible, peajes de la red vial binacional, viáticos de tripulación y pernocta</p>
+</div>
+</div>
+<div class="flex items-center gap-space-sm">
+<button class="inline-flex items-center gap-space-xs px-space-md py-2 rounded-lg bg-surface-container-low hover:bg-surface-container text-on-surface font-body-md text-body-md font-semibold transition-all">
+<span class="material-symbols-outlined text-[18px]">filter_list</span>
+<span>Filtrar Categoría</span>
+</button>
+<button class="inline-flex items-center gap-space-xs px-space-md py-2 rounded-lg bg-secondary text-on-secondary hover:bg-secondary-container transition-all font-body-md text-body-md font-semibold shadow-sm">
+<span class="material-symbols-outlined text-[18px]">add_task</span>
+<span>+ Registrar Gasto</span>
+</button>
+</div>
+</div>
+<!-- Expense Table -->
+<div class="overflow-x-auto rounded-lg shadow-sm">
+<table class="w-full text-left border-collapse">
+<thead>
+<tr class="bg-primary-container text-surface-container-lowest text-label-caps font-label-caps uppercase">
+<th class="py-3 px-4">Categoría</th>
+<th class="py-3 px-4">Detalle / Proveedor</th>
+<th class="py-3 px-4">Localización / Tramo</th>
+<th class="py-3 px-4 text-right">Monto</th>
+<th class="py-3 px-4 text-center">Comprobante Adjunto</th>
+<th class="py-3 px-4 text-center">Estado Auditor</th>
+</tr>
+</thead>
+<tbody class="divide-y divide-surface-container-highest font-body-md text-body-md">
+<!-- Gasto 1: Combustible Terpel -->
+<tr class="hover:bg-surface-container-low transition-colors">
+<td class="py-3 px-4">
+<span class="inline-flex items-center gap-1.5 px-space-sm py-1 rounded bg-blue-100 text-secondary font-code-sm text-code-sm font-semibold">
+<span class="material-symbols-outlined text-[14px]">local_gas_station</span>
+                Combustible
+              </span>
+</td>
+<td class="py-3 px-4">
+<div class="font-semibold text-on-surface">Estación Terpel Rumichaca</div>
+<div class="font-body-sm text-body-sm text-on-surface-variant">Factura N° TRP-88129 · 110 Galones Diésel Max</div>
+</td>
+<td class="py-3 px-4 font-body-sm text-on-surface-variant">
+              Ipiales (COL) - Km 4 Frontera
+            </td>
+<td class="py-3 px-4 text-right font-code-md text-code-md font-bold text-on-surface">
+              USD 420.00
+            </td>
+<td class="py-3 px-4 text-center">
+<a class="inline-flex items-center gap-1 text-secondary hover:underline font-body-sm text-body-sm font-medium" href="#">
+<span class="material-symbols-outlined text-[16px]">attach_file</span>
+<span class="font-code-sm text-code-sm">voucher_diesel_01.pdf</span>
+</a>
+</td>
+<td class="py-3 px-4 text-center">
+<span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-green-100 text-[#15803D] font-body-sm text-[12px] font-semibold">
+<span class="w-1.5 h-1.5 rounded-full bg-[#15803D]"></span>
+                Aprobado
+              </span>
+</td>
+</tr>
+<!-- Gasto 2: Combustible Primax Tumbes -->
+<tr class="hover:bg-surface-container-low transition-colors">
+<td class="py-3 px-4">
+<span class="inline-flex items-center gap-1.5 px-space-sm py-1 rounded bg-blue-100 text-secondary font-code-sm text-code-sm font-semibold">
+<span class="material-symbols-outlined text-[14px]">local_gas_station</span>
+                Combustible
+              </span>
+</td>
+<td class="py-3 px-4">
+<div class="font-semibold text-on-surface">Estación Primax Tumbes Centro</div>
+<div class="font-body-sm text-body-sm text-on-surface-variant">Boleta Electrónica B001-9923 · 95 Galones Diésel B5</div>
+</td>
+<td class="py-3 px-4 font-body-sm text-on-surface-variant">
+              Tumbes (PER) - Panamericana Norte
+            </td>
+<td class="py-3 px-4 text-right font-code-md text-code-md font-bold text-on-surface">
+              USD 380.00
+            </td>
+<td class="py-3 px-4 text-center">
+<a class="inline-flex items-center gap-1 text-secondary hover:underline font-body-sm text-body-sm font-medium" href="#">
+<span class="material-symbols-outlined text-[16px]">attach_file</span>
+<span class="font-code-sm text-code-sm">voucher_primax_02.pdf</span>
+</a>
+</td>
+<td class="py-3 px-4 text-center">
+<span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-green-100 text-[#15803D] font-body-sm text-[12px] font-semibold">
+<span class="w-1.5 h-1.5 rounded-full bg-[#15803D]"></span>
+                Aprobado
+              </span>
+</td>
+</tr>
+<!-- Gasto 3: Peajes Norvial PE -->
+<tr class="hover:bg-surface-container-low transition-colors">
+<td class="py-3 px-4">
+<span class="inline-flex items-center gap-1.5 px-space-sm py-1 rounded bg-purple-100 text-purple-800 font-code-sm text-code-sm font-semibold">
+<span class="material-symbols-outlined text-[14px]">toll</span>
+                Peajes Binacionales
+              </span>
+</td>
+<td class="py-3 px-4">
+<div class="font-semibold text-on-surface">Peajes Concesión Norvial S.A.</div>
+<div class="font-body-sm text-body-sm text-on-surface-variant">Ticket Lote PE-092 · 6 ejes tándem</div>
+</td>
+<td class="py-3 px-4 font-body-sm text-on-surface-variant">
+              Tramo Huacho - Ancón (PER)
+            </td>
+<td class="py-3 px-4 text-right font-code-md text-code-md font-bold text-on-surface">
+              USD 185.50
+            </td>
+<td class="py-3 px-4 text-center">
+<a class="inline-flex items-center gap-1 text-secondary hover:underline font-body-sm text-body-sm font-medium" href="#">
+<span class="material-symbols-outlined text-[16px]">attach_file</span>
+<span class="font-code-sm text-code-sm">tiquetes_norvial.pdf</span>
+</a>
+</td>
+<td class="py-3 px-4 text-center">
+<span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-green-100 text-[#15803D] font-body-sm text-[12px] font-semibold">
+<span class="w-1.5 h-1.5 rounded-full bg-[#15803D]"></span>
+                Aprobado
+              </span>
+</td>
+</tr>
+<!-- Gasto 4: Peaje San Roque (CON DISCREPANCIA) -->
+<tr class="hover:bg-amber-50/50 bg-amber-50/20 transition-colors">
+<td class="py-3 px-4">
+<span class="inline-flex items-center gap-1.5 px-space-sm py-1 rounded bg-amber-100 text-[#B45309] font-code-sm text-code-sm font-semibold">
+<span class="material-symbols-outlined text-[14px]">toll</span>
+                Peajes Binacionales
+              </span>
+</td>
+<td class="py-3 px-4">
+<div class="font-semibold text-on-surface flex items-center gap-1">
+<span>Peaje San Roque (Frontera Sur)</span>
+<span class="material-symbols-outlined text-[16px] text-[#B45309]" title="Discrepancia detectada">warning</span>
+</div>
+<div class="font-body-sm text-body-sm text-amber-800">Comprobante reporta USD 35.00 vs estimado autorizado USD 30.00</div>
+</td>
+<td class="py-3 px-4 font-body-sm text-on-surface-variant">
+              San Roque - Piura (PER)
+            </td>
+<td class="py-3 px-4 text-right font-code-md text-code-md font-bold text-[#B45309]">
+              USD 35.00
+            </td>
+<td class="py-3 px-4 text-center">
+<a class="inline-flex items-center gap-1 text-secondary hover:underline font-body-sm text-body-sm font-medium" href="#">
+<span class="material-symbols-outlined text-[16px]">attach_file</span>
+<span class="font-code-sm text-code-sm">peaje_san_roque.pdf</span>
+</a>
+</td>
+<td class="py-3 px-4 text-center">
+<span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-amber-100 text-[#B45309] font-body-sm text-[12px] font-semibold">
+<span class="w-1.5 h-1.5 rounded-full bg-[#B45309]"></span>
+                Observado
+              </span>
+</td>
+</tr>
+<!-- Gasto 5: Viáticos de Conductor -->
+<tr class="hover:bg-surface-container-low transition-colors">
+<td class="py-3 px-4">
+<span class="inline-flex items-center gap-1.5 px-space-sm py-1 rounded bg-surface-container-high text-on-surface font-code-sm text-code-sm font-semibold">
+<span class="material-symbols-outlined text-[14px]">restaurant</span>
+                Viáticos Conductor
+              </span>
+</td>
+<td class="py-3 px-4">
+<div class="font-semibold text-on-surface">Alimentación y Viáticos de Ruta</div>
+<div class="font-body-sm text-body-sm text-on-surface-variant">Conductor Julián Restrepo (4 jornadas binacionales)</div>
+</td>
+<td class="py-3 px-4 font-body-sm text-on-surface-variant">
+              Ruta Integral CO-PE
+            </td>
+<td class="py-3 px-4 text-right font-code-md text-code-md font-bold text-on-surface">
+              USD 480.00
+            </td>
+<td class="py-3 px-4 text-center">
+<a class="inline-flex items-center gap-1 text-secondary hover:underline font-body-sm text-body-sm font-medium" href="#">
+<span class="material-symbols-outlined text-[16px]">attach_file</span>
+<span class="font-code-sm text-code-sm">planilla_viaticos.pdf</span>
+</a>
+</td>
+<td class="py-3 px-4 text-center">
+<span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-green-100 text-[#15803D] font-body-sm text-[12px] font-semibold">
+<span class="w-1.5 h-1.5 rounded-full bg-[#15803D]"></span>
+                Aprobado
+              </span>
+</td>
+</tr>
+<!-- Gasto 6: Pernocta y Garaje Seguro -->
+<tr class="hover:bg-surface-container-low transition-colors">
+<td class="py-3 px-4">
+<span class="inline-flex items-center gap-1.5 px-space-sm py-1 rounded bg-slate-100 text-[#64748B] font-code-sm text-code-sm font-semibold">
+<span class="material-symbols-outlined text-[14px]">hotel</span>
+                Pernocta / Otros
+              </span>
+</td>
+<td class="py-3 px-4">
+<div class="font-semibold text-on-surface">Parqueadero Custodiado y Hospedaje</div>
+<div class="font-body-sm text-body-sm text-on-surface-variant">Estación Logística Fronteriza El Oro · 2 pernoctas seguras</div>
+</td>
+<td class="py-3 px-4 font-body-sm text-on-surface-variant">
+              Huaquillas / Arenillas
+            </td>
+<td class="py-3 px-4 text-right font-code-md text-code-md font-bold text-on-surface">
+              USD 345.00
+            </td>
+<td class="py-3 px-4 text-center">
+<a class="inline-flex items-center gap-1 text-secondary hover:underline font-body-sm text-body-sm font-medium" href="#">
+<span class="material-symbols-outlined text-[16px]">attach_file</span>
+<span class="font-code-sm text-code-sm">voucher_garaje_04.pdf</span>
+</a>
+</td>
+<td class="py-3 px-4 text-center">
+<span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-green-100 text-[#15803D] font-body-sm text-[12px] font-semibold">
+<span class="w-1.5 h-1.5 rounded-full bg-[#15803D]"></span>
+                Aprobado
+              </span>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+<!-- Table Footer Summary for Expenses -->
+<div class="p-space-md rounded-lg bg-surface-container-low flex flex-col sm:flex-row items-center justify-between gap-space-sm">
+<div class="flex items-center gap-space-xs font-body-sm text-body-sm text-on-surface-variant">
+<span class="material-symbols-outlined text-[18px] text-secondary">verified</span>
+<span>Gastos liquidados con soportes tributarios digitalizados y cotejo de GPS en ruta.</span>
+</div>
+<div class="flex items-center gap-space-md">
+<span class="font-label-caps text-label-caps text-on-surface-variant uppercase">TOTAL GASTOS AUDITADOS:</span>
+<span class="font-code-lg text-headline-md font-bold text-on-surface">USD 1,845.50</span>
+</div>
+</div>
+</section>
+<!-- SECCIÓN 5: CONCILIACIÓN Y CIERRE DE VIAJE -->
+<section class="bg-surface-container-lowest p-space-lg rounded-xl shadow-sm space-y-space-lg" id="seccion-conciliacion">
+<div class="flex flex-col sm:flex-row sm:items-center justify-between gap-space-sm pb-space-sm border-b border-surface-container-highest">
+<div class="flex items-center gap-space-sm">
+<span class="w-8 h-8 rounded-lg bg-amber-50 flex items-center justify-center text-[#B45309]">
+<span class="material-symbols-outlined text-[20px]">balance</span>
+</span>
+<div>
+<h2 class="font-headline-md text-headline-md text-on-surface">Conciliación Contable y Balance de Cierre</h2>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Cotejo integral de ingresos, egresos, anticipos de tesorería y auditoría de variaciones</p>
+</div>
+</div>
+<div class="inline-flex items-center gap-2 px-space-md py-1.5 rounded-full bg-amber-50 text-[#B45309] font-code-sm text-code-sm font-bold">
+<span class="material-symbols-outlined text-[16px]">sync_problem</span>
+<span>1 Discrepancia por resolver</span>
+</div>
+</div>
+<!-- 4 Balance Cards -->
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-space-md">
+<!-- Card 1: Total Facturado -->
+<div class="p-space-md rounded-xl bg-surface-container-low space-y-space-xs">
+<span class="font-label-caps text-label-caps uppercase text-on-surface-variant">Total Facturado</span>
+<div class="font-code-lg text-headline-md font-bold text-on-surface">USD 5,200.00</div>
+<div class="font-body-sm text-body-sm text-on-surface-variant">2 comprobantes DIAN/SUNAT</div>
+</div>
+<!-- Card 2: Total Cobrado -->
+<div class="p-space-md rounded-xl bg-surface-container-low space-y-space-xs">
+<span class="font-label-caps text-label-caps uppercase text-on-surface-variant">Total Cobrado</span>
+<div class="font-code-lg text-headline-md font-bold text-secondary">USD 3,500.00</div>
+<div class="font-body-sm text-body-sm text-on-surface-variant">Abonos en Bancolombia &amp; BCP</div>
+</div>
+<!-- Card 3: Total de Gastos -->
+<div class="p-space-md rounded-xl bg-surface-container-low space-y-space-xs">
+<span class="font-label-caps text-label-caps uppercase text-on-surface-variant">Total de Gastos</span>
+<div class="font-code-lg text-headline-md font-bold text-on-surface">USD 1,845.50</div>
+<div class="font-body-sm text-body-sm text-on-surface-variant">6 ítems operativos auditados</div>
+</div>
+<!-- Card 4: Saldo / Diferencia Neta -->
+<div class="p-space-md rounded-xl bg-surface-container-low space-y-space-xs">
+<span class="font-label-caps text-label-caps uppercase text-[#DC2626] font-bold">Saldo / Diferencia Neta</span>
+<div class="font-code-lg text-headline-md font-bold text-[#DC2626]">USD 1,700.00</div>
+<div class="font-body-sm text-[12px] text-amber-800 font-code-sm">
+          Cobro pendiente + USD 35.00 peaje obs.
+        </div>
+</div>
+</div>
+<!-- Bloque de Diferencias Pendientes de Conciliación -->
+<div class="p-space-md rounded-xl bg-amber-50/70 border-l-4 border-amber-500 space-y-space-xs">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-space-xs text-[#B45309] font-bold font-title-sm text-title-sm">
+<span class="material-symbols-outlined text-[20px]">warning_amber</span>
+<span>Discrepancia detectada en Peaje San Roque (Tramo Piura - Sur)</span>
+</div>
+<span class="font-code-sm text-code-sm bg-amber-200/60 text-[#B45309] font-bold px-2 py-0.5 rounded">
+          AUDITORÍA PEAJE #PE-04
+        </span>
+</div>
+<p class="font-body-md text-body-md text-amber-900 leading-relaxed">
+        El comprobante físico y electrónico reporta <strong class="font-code-md">USD 35.00</strong> frente al estimado de liquidación preautorizado de <strong class="font-code-md">USD 30.00</strong>.
+      </p>
+<div class="p-space-sm rounded-lg bg-amber-100/60 font-code-sm text-code-sm text-amber-950 flex flex-wrap items-center justify-between gap-2">
+<span><strong>Fórmula aplicada:</strong> Gasto Real ($1,845.50) - Gasto Autorizado ($1,840.50) = <strong class="text-[#DC2626]">Diferencia +USD 5.00</strong></span>
+<div class="flex items-center gap-2">
+<button class="px-2.5 py-1 rounded bg-[#B45309] text-white hover:bg-amber-800 font-body-sm text-body-sm font-semibold transition-colors">
+            Aprobar Diferencia (+USD 5.00)
+          </button>
+<button class="px-2.5 py-1 rounded bg-white text-[#B45309] hover:bg-amber-50 font-body-sm text-body-sm font-semibold transition-colors">
+            Solicitar Nota de Crédito
+          </button>
+</div>
+</div>
+</div>
+<!-- Bloque de Cierre de Viaje y Candado de Seguridad -->
+<div class="p-space-lg rounded-xl bg-surface-container-low space-y-space-md">
+<div class="flex flex-col md:flex-row md:items-center justify-between gap-space-md">
+<div class="space-y-space-xs max-w-2xl">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-[22px] text-on-surface">lock_clock</span>
+<h3 class="font-title-sm text-title-sm text-on-surface font-bold">Bloqueo de Seguridad y Cierre Contable</h3>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+            Viaje en proceso de auditoría contable. Cuando el viaje esté cerrado se activará el candado de protección. Solo usuarios con rol <strong class="text-on-surface">Administrador</strong> podrán reabrir con motivo obligatorio registrado en bitácora inmutable.
+          </p>
+</div>
+<!-- Action buttons for Closure and Admin Unlock -->
+<div class="flex items-center gap-space-sm flex-wrap">
+<!-- Disabled Close Button with Tooltip Indicator -->
+<div class="relative group">
+<button class="inline-flex items-center gap-space-xs px-space-md py-2.5 rounded-lg bg-slate-200 text-[#64748B] font-body-md text-body-md font-semibold cursor-not-allowed opacity-80" disabled="">
+<span class="material-symbols-outlined text-[18px]">lock</span>
+<span>Cerrar Viaje</span>
+</button>
+<!-- Tooltip -->
+<div class="absolute bottom-full left-1/2 -translate-x-1/2 mb-2 hidden group-hover:block w-72 p-2 bg-on-background text-surface text-[11px] font-body-sm rounded shadow-lg text-center z-50 pointer-events-none">
+              El cierre de viaje solo se activa sin diferencias pendientes de conciliación ni facturas pendientes.
+              <div class="w-2 h-2 bg-on-background rotate-45 absolute top-full left-1/2 -translate-x-1/2 -mt-1"></div>
+</div>
+</div>
+<!-- Admin Re-open button with modal trigger logic -->
+<button class="inline-flex items-center gap-space-xs px-space-md py-2.5 rounded-lg bg-surface-container-lowest hover:bg-surface-container text-on-surface font-body-md text-body-md font-semibold transition-all shadow-sm" onclick="document.getElementById('modal-reabrir').classList.remove('hidden')">
+<span class="material-symbols-outlined text-[18px] text-[#B45309]">lock_open</span>
+<span>Reabrir con Motivo (Admin)</span>
+</button>
+</div>
+</div>
+<!-- Audit Meta Footer -->
+<div class="pt-space-sm border-t border-surface-container-highest flex flex-col sm:flex-row items-center justify-between text-[11px] font-code-sm text-on-surface-variant gap-2">
+<div class="flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-[14px]">shield</span>
+<span>Hash de Verificación Contable: 8f9b2a1e0c4d8123ae49bf</span>
+</div>
+<div>
+<span>Última modificación: 11 Mar 2026 17:02:18 COT · Usuario: <strong class="text-on-surface">Carlos Mendoza</strong></span>
+</div>
+</div>
+</div>
+</section>
+<!-- MODAL: Reabrir Viaje con Motivo Obligatorio (Solo Administrador) -->
+<div class="fixed inset-0 z-50 flex items-center justify-center bg-primary-container/60 backdrop-blur-sm hidden p-4" id="modal-reabrir">
+<div class="bg-surface-container-lowest rounded-xl max-w-lg w-full p-space-lg shadow-2xl space-y-space-md">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-space-sm">
+<div class="w-10 h-10 rounded-lg bg-amber-100 text-[#B45309] flex items-center justify-center">
+<span class="material-symbols-outlined text-[24px]">lock_reset</span>
+</div>
+<div>
+<h3 class="font-headline-md text-title-sm text-on-surface font-bold">Reapertura Excepcional de Viaje</h3>
+<span class="font-code-sm text-code-sm text-on-surface-variant">Viaje: VJ-2026-0011</span>
+</div>
+</div>
+<button class="text-on-surface-variant hover:text-on-surface p-1 rounded" onclick="document.getElementById('modal-reabrir').classList.add('hidden')">
+<span class="material-symbols-outlined text-[20px]">close</span>
+</button>
+</div>
+<div class="p-space-sm rounded-lg bg-amber-50 text-[#B45309] font-body-sm text-body-sm flex items-start gap-2">
+<span class="material-symbols-outlined text-[18px] shrink-0">info</span>
+<span>Esta acción quedará registrada permanentemente en la bitácora de auditoría tributaria bajo la firma digital del usuario actual.</span>
+</div>
+<div class="space-y-space-xs">
+<label class="block font-label-caps text-label-caps text-on-surface uppercase" for="motivo-reapertura">
+          Motivo Obligatorio de Reapertura *
+        </label>
+<textarea class="w-full p-space-sm rounded-lg bg-surface-container-low text-on-surface font-body-md text-body-md focus:outline-none focus:ring-2 focus:ring-secondary placeholder:text-on-surface-variant/60" id="motivo-reapertura" placeholder="Ej: Ajuste de liquidación de peaje San Roque tras confirmación de concesionaria..." rows="3"></textarea>
+</div>
+<div class="space-y-space-xs">
+<label class="block font-label-caps text-label-caps text-on-surface uppercase" for="autorizador-pin">
+          PIN de Seguridad de Administrador
+        </label>
+<input class="w-full p-space-sm rounded-lg bg-surface-container-low font-code-md text-code-md text-on-surface focus:outline-none focus:ring-2 focus:ring-secondary" id="autorizador-pin" maxlength="6" placeholder="••••••" type="password"/>
+</div>
+<div class="flex items-center justify-end gap-space-sm pt-space-xs">
+<button class="px-space-md py-2 rounded-lg bg-surface-container-low hover:bg-surface-container text-on-surface font-body-md text-body-md font-semibold transition-colors" onclick="document.getElementById('modal-reabrir').classList.add('hidden')">
+          Cancelar
+        </button>
+<button class="px-space-md py-2 rounded-lg bg-secondary hover:bg-secondary-container text-on-secondary font-body-md text-body-md font-semibold transition-colors" onclick="alert('Registro guardado en auditoría.'); document.getElementById('modal-reabrir').classList.add('hidden');">
+          Confirmar Reapertura
+        </button>
+</div>
+</div>
+</div>
+</div></main></div></body></html>

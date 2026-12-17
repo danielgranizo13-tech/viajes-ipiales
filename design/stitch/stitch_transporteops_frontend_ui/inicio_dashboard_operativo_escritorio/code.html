@@ -1,0 +1,667 @@
+<!DOCTYPE html>
+
+<html lang="es"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_dashboard" name="shell-type"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config={"darkMode":"class","theme":{"extend":{"colors":{"on-primary-container":"#77849c","background":"#f8f9ff","surface-dim":"#cbdbf5","surface":"#f8f9ff","on-surface-variant":"#44474c","outline-variant":"#c5c6cd","primary":"#000000","inverse-on-surface":"#eaf1ff","primary-fixed-dim":"#bac7e1","tertiary-container":"#00164e","surface-bright":"#f8f9ff","surface-variant":"#d3e4fe","surface-tint":"#525f75","on-background":"#0b1c30","on-secondary-fixed":"#00174b","primary-fixed":"#d6e3fe","error-container":"#ffdad6","surface-container-low":"#eff4ff","on-secondary":"#ffffff","on-secondary-fixed-variant":"#003ea8","on-tertiary-container":"#6780d3","error":"#ba1a1a","on-tertiary-fixed-variant":"#264191","on-primary-fixed-variant":"#3a475c","secondary-fixed":"#dbe1ff","on-tertiary-fixed":"#00164e","on-error":"#ffffff","on-primary":"#ffffff","tertiary-fixed":"#dce1ff","inverse-primary":"#bac7e1","secondary-fixed-dim":"#b4c5ff","on-primary-fixed":"#0e1c2f","on-tertiary":"#ffffff","outline":"#75777d","surface-container":"#e5eeff","surface-container-high":"#dce9ff","tertiary":"#000000","on-error-container":"#93000a","secondary":"#0051d5","on-surface":"#0b1c30","surface-container-highest":"#d3e4fe","secondary-container":"#316bf3","tertiary-fixed-dim":"#b6c4ff","primary-container":"#0e1c2f","on-secondary-container":"#fefcff","inverse-surface":"#213145","surface-container-lowest":"#ffffff"},"borderRadius":{"DEFAULT":"0.25rem","lg":"0.5rem","xl":"0.75rem","full":"9999px"},"spacing":{"space-xl":"2rem","space-md":"1rem","margin":"1rem","gutter":"1rem","space-sm":"0.5rem","space-lg":"1.5rem","space-2xl":"3rem","gutter-desktop":"1.5rem","margin-desktop":"2rem","space-xs":"0.25rem"},"fontFamily":{"headline-lg":["Inter"],"data-mono":["JetBrains Mono"],"label-sm":["Inter"],"headline-xl":["Inter"],"body-md":["Inter"],"label-lg":["Inter"],"title-md":["Inter"],"title-sm":["Inter"],"headline-xl-mobile":["Inter"],"body-sm":["Inter"],"headline-lg-mobile":["Inter"],"body-lg":["Inter"],"label-md":["Inter"]},"fontSize":{"headline-lg":["24px",{"lineHeight":"32px","letterSpacing":"-0.01em","fontWeight":"600"}],"data-mono":["13px",{"lineHeight":"18px","fontWeight":"500"}],"label-sm":["11px",{"lineHeight":"14px","letterSpacing":"0.04em","fontWeight":"700"}],"headline-xl":["36px",{"lineHeight":"44px","letterSpacing":"-0.02em","fontWeight":"700"}],"body-md":["14px",{"lineHeight":"20px","fontWeight":"400"}],"label-lg":["14px",{"lineHeight":"20px","fontWeight":"500"}],"title-md":["18px",{"lineHeight":"24px","fontWeight":"600"}],"title-sm":["16px",{"lineHeight":"22px","fontWeight":"600"}],"headline-xl-mobile":["28px",{"lineHeight":"36px","letterSpacing":"-0.01em","fontWeight":"700"}],"body-sm":["12px",{"lineHeight":"16px","fontWeight":"400"}],"headline-lg-mobile":["20px",{"lineHeight":"28px","fontWeight":"600"}],"body-lg":["16px",{"lineHeight":"24px","fontWeight":"400"}],"label-md":["12px",{"lineHeight":"16px","letterSpacing":"0.02em","fontWeight":"600"}]}}}}</script></head><body class="bg-surface font-body-md text-body-md text-on-surface antialiased"><aside class="fixed left-0 top-0 h-full w-72 bg-surface-container-low z-50 flex flex-col justify-between shadow-[0_1px_8px_rgba(0,0,0,0.04)]"><div class="flex flex-col"><div class="h-16 px-space-md flex items-center gap-space-sm bg-surface-container-low"><div class="w-9 h-9 rounded-lg bg-primary-container flex items-center justify-center text-on-secondary shadow-sm"><span class="material-symbols-outlined text-[20px]">local_shipping</span></div><div class="flex flex-col"><span class="font-title-sm text-title-sm tracking-tight text-on-surface font-bold">TransporteOps</span><span class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider">CAN Ecuador - Perú</span></div></div><div class="px-space-md py-space-sm"><div class="p-space-sm rounded-lg bg-surface-container-lowest shadow-[0_1px_3px_0_rgba(15,23,42,0.05)]"><div class="flex items-center justify-between text-on-surface-variant mb-space-xs"><span class="font-label-sm text-label-sm uppercase tracking-wide">Eje Logístico Activo</span><span class="material-symbols-outlined text-[14px]">swap_horiz</span></div><div class="flex items-center gap-space-xs"><span class="material-symbols-outlined text-secondary text-[16px]">alt_route</span><span class="font-data-mono text-data-mono font-semibold text-on-surface truncate">UIO-IPI-HUA-LIM</span></div><p class="font-body-sm text-body-sm text-on-surface-variant mt-space-xs truncate">Quito · Ipiales · Huaquillas · Lima</p></div></div><nav class="flex flex-col px-space-md mt-space-xs space-y-1" data-active-classes="bg-primary-container text-on-secondary font-semibold shadow-sm"><div class="pt-space-xs pb-space-xs"><span class="px-space-sm font-label-sm text-label-sm uppercase tracking-wider text-on-surface-variant font-bold">Operaciones y Gestión</span></div><a aria-current="page" class="flex items-center gap-space-sm px-space-sm py-2 rounded-lg transition-colors bg-primary-container text-on-secondary font-semibold shadow-sm" data-path="inicio" href="#"><span class="material-symbols-outlined text-[18px]">dashboard</span><span class="font-label-lg text-label-lg">Inicio</span></a><a class="flex items-center gap-space-sm px-space-sm py-2 rounded-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" data-path="tablero-de-disponibilidad" href="#"><span class="material-symbols-outlined text-[18px]">grid_view</span><span class="font-label-lg text-label-lg">Tablero de disponibilidad</span></a><a class="flex items-center gap-space-sm px-space-sm py-2 rounded-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" data-path="planificacion-de-viajes" href="#"><span class="material-symbols-outlined text-[18px]">calendar_month</span><span class="font-label-lg text-label-lg">Planificación de viajes</span></a><a class="flex items-center gap-space-sm px-space-sm py-2 rounded-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" data-path="seguimiento-de-viajes" href="#"><span class="material-symbols-outlined text-[18px]">share_location</span><span class="font-label-lg text-label-lg">Seguimiento de viajes</span></a><a class="flex items-center gap-space-sm px-space-sm py-2 rounded-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" data-path="contabilidad" href="#"><span class="material-symbols-outlined text-[18px]">receipt_long</span><span class="font-label-lg text-label-lg">Contabilidad</span></a><div class="pt-space-sm pb-space-xs"><span class="px-space-sm font-label-sm text-label-sm uppercase tracking-wider text-on-surface-variant font-bold">Configuración Base</span></div><a class="flex items-center gap-space-sm px-space-sm py-2 rounded-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" data-path="maestros" href="#"><span class="material-symbols-outlined text-[18px]">database</span><span class="font-label-lg text-label-lg">Maestros</span></a><a class="flex items-center gap-space-sm px-space-sm py-2 rounded-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" data-path="reportes" href="#"><span class="material-symbols-outlined text-[18px]">monitoring</span><span class="font-label-lg text-label-lg">Reportes</span></a><a class="flex items-center gap-space-sm px-space-sm py-2 rounded-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" data-path="usuarios-y-auditoria" href="#"><span class="material-symbols-outlined text-[18px]">verified_user</span><span class="font-label-lg text-label-lg">Usuarios y auditoría</span></a></nav></div><div class="p-space-md"><div class="p-space-sm rounded-lg bg-surface-container flex items-center justify-between"><div class="flex items-center gap-space-xs"><span class="material-symbols-outlined text-secondary text-[18px]">hub</span><div class="flex flex-col"><span class="font-label-sm text-label-sm text-on-surface font-semibold">Nodo Control CAN</span><span class="font-body-sm text-body-sm text-on-surface-variant">Huaquillas - Tumbes</span></div></div><div class="w-2.5 h-2.5 rounded-full bg-secondary"></div></div></div></aside><div class="pl-72"><header class="fixed top-0 left-72 right-0 h-16 bg-surface/80 backdrop-blur-xl shadow-[0_1px_8px_rgba(0,0,0,0.04)] z-40 flex items-center justify-between px-space-lg"><div class="flex items-center gap-space-lg"><div class="flex items-center gap-space-xs bg-surface-container-lowest px-space-sm py-1.5 rounded-lg shadow-[0_1px_3px_0_rgba(15,23,42,0.05)] w-80"><span class="material-symbols-outlined text-on-surface-variant text-[18px]">search</span><input class="w-full bg-transparent text-on-surface placeholder:text-on-surface-variant outline-none font-body-sm text-body-sm" placeholder="Buscar viaje, placa, conductor, MIC/DTA..." type="text"/></div><div class="hidden xl:flex items-center gap-space-xs px-space-sm py-1 bg-surface-container-lowest rounded-full shadow-[0_1px_3px_0_rgba(15,23,42,0.05)]"><span class="font-label-sm text-label-sm uppercase text-on-surface-variant font-bold pr-1">Flota Binacional:</span><span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-surface-container text-on-surface font-data-mono text-data-mono font-semibold"><span class="w-2 h-2 rounded-full bg-secondary"></span>42 Disp.</span><span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-surface-container text-on-surface font-data-mono text-data-mono font-semibold"><span class="w-2 h-2 rounded-full bg-outline"></span>18 24-48h</span><span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-surface-container text-on-surface font-data-mono text-data-mono font-semibold"><span class="w-2 h-2 rounded-full bg-error"></span>5 En aduana</span></div></div><div class="flex items-center gap-space-md"><div class="flex items-center gap-space-xs"><button class="w-9 h-9 rounded-lg flex items-center justify-center text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" type="button"><span class="material-symbols-outlined text-[20px]">notifications</span></button><button class="w-9 h-9 rounded-lg flex items-center justify-center text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" type="button"><span class="material-symbols-outlined text-[20px]">help</span></button></div><div class="h-6 w-px bg-surface-container-high"></div><div class="flex items-center gap-space-sm"><div class="flex flex-col text-right"><span class="font-label-md text-label-md text-on-surface font-semibold leading-tight">Carlos Mendoza</span><span class="font-body-sm text-body-sm text-on-surface-variant leading-tight">Sup. Operaciones</span></div><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></div></header><main class="relative w-full pt-16 bg-surface px-gutter-desktop py-space-lg"><div class="flex flex-col w-full space-y-space-lg">
+<!-- 1. ENCABEZADO DE DASHBOARD & STATUS BAR -->
+<section class="flex flex-col gap-space-md">
+<!-- Main Title & Operational Actions -->
+<div class="flex flex-col xl:flex-row xl:items-center justify-between gap-space-md">
+<div class="flex flex-col">
+<div class="flex items-center gap-space-xs">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-secondary font-bold">Consola Binacional CAN</span>
+<span class="w-1.5 h-1.5 rounded-full bg-secondary"></span>
+<span class="font-data-mono text-data-mono text-on-surface-variant font-medium">ACT-2025-10-28 09:42:15 GMT-5</span>
+</div>
+<h1 class="font-headline-lg text-headline-lg text-on-surface font-bold tracking-tight">Panel de Control Operativo y Alertas</h1>
+<p class="font-body-md text-body-md text-on-surface-variant">Monitoreo consolidado de flota binacional, cruces aduaneros (Rumichaca / CEBAF Tumbes) y despacho en curso.</p>
+</div>
+<!-- Filters & Primary Dispatch Trigger -->
+<div class="flex flex-wrap items-center gap-space-xs">
+<div class="flex items-center gap-1.5 px-3 py-2 rounded-lg bg-surface-container-lowest shadow-sm text-on-surface">
+<span class="material-symbols-outlined text-[16px] text-on-surface-variant">calendar_today</span>
+<span class="font-label-md text-label-md font-semibold">Hoy, 28 Oct 2025</span>
+</div>
+<div class="relative">
+<button class="flex items-center gap-2 px-3 py-2 rounded-lg bg-surface-container-lowest shadow-sm text-on-surface hover:bg-surface-container-low transition-colors" type="button">
+<span class="material-symbols-outlined text-[16px] text-secondary">alt_route</span>
+<span class="font-label-md text-label-md font-semibold">Todos los corredores (EC-CO-PE)</span>
+<span class="material-symbols-outlined text-[16px] text-on-surface-variant">expand_more</span>
+</button>
+</div>
+<button class="flex items-center gap-1.5 px-3 py-2 rounded-lg bg-surface-container-lowest text-on-surface hover:bg-surface-container-low shadow-sm transition-colors" type="button">
+<span class="material-symbols-outlined text-[18px] text-on-surface-variant">picture_as_pdf</span>
+<span class="font-label-md text-label-md font-semibold">Exportar KPI</span>
+</button>
+<button class="flex items-center gap-1.5 px-4 py-2 rounded-lg bg-secondary text-on-secondary shadow-sm hover:opacity-90 transition-all" type="button">
+<span class="material-symbols-outlined text-[18px]">add_circle</span>
+<span class="font-label-md text-label-md font-bold tracking-tight">+ Nuevo Despacho Rápido</span>
+</button>
+</div>
+</div>
+<!-- Telemetry & Customs Gateways Pulse Bar -->
+<div class="grid grid-cols-1 md:grid-cols-3 gap-space-sm p-space-sm rounded-xl bg-surface-container-lowest shadow-sm">
+<div class="flex items-center justify-between px-space-sm py-1.5 rounded-lg bg-error-container/20">
+<div class="flex items-center gap-2">
+<span class="w-2.5 h-2.5 rounded-full bg-error animate-pulse"></span>
+<span class="font-label-sm text-label-sm font-bold uppercase text-on-surface">SENAE Rumichaca</span>
+</div>
+<span class="font-data-mono text-data-mono font-semibold text-error">Demora Crítica +6h</span>
+</div>
+<div class="flex items-center justify-between px-space-sm py-1.5 rounded-lg bg-surface-container-low">
+<div class="flex items-center gap-2">
+<span class="w-2.5 h-2.5 rounded-full bg-secondary"></span>
+<span class="font-label-sm text-label-sm font-bold uppercase text-on-surface">SUNAT CEBAF Tumbes</span>
+</div>
+<span class="font-data-mono text-data-mono font-semibold text-secondary">Normal (~45 min)</span>
+</div>
+<div class="flex items-center justify-between px-space-sm py-1.5 rounded-lg bg-surface-container-low">
+<div class="flex items-center gap-2">
+<span class="w-2.5 h-2.5 rounded-full bg-secondary"></span>
+<span class="font-label-sm text-label-sm font-bold uppercase text-on-surface">Telemetría SITRAN</span>
+</div>
+<div class="flex items-center gap-1.5">
+<span class="font-data-mono text-data-mono font-semibold text-on-surface">98.4% Activo</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">(21/22)</span>
+</div>
+</div>
+</div>
+</section>
+<!-- 2. FILA DE KPIS EJECUTIVOS -->
+<section class="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-5 gap-space-md">
+<!-- KPI 1: Flota en Tránsito -->
+<div class="p-space-md rounded-xl bg-surface-container-lowest shadow-sm flex flex-col justify-between">
+<div class="flex items-start justify-between">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-on-surface-variant font-bold">Flota en Tránsito</span>
+<span class="material-symbols-outlined text-secondary text-[20px]">local_shipping</span>
+</div>
+<div class="my-space-xs">
+<div class="flex items-baseline gap-space-xs">
+<span class="font-headline-xl text-headline-xl font-bold text-on-surface">22</span>
+<span class="font-title-sm text-title-sm text-on-surface-variant font-semibold">Tractos</span>
+</div>
+<div class="flex items-center gap-1 mt-1 text-on-surface-variant font-data-mono text-data-mono">
+<span class="text-secondary font-bold">14</span> Nte (UIO-IPI) · <span class="text-secondary font-bold">8</span> Sur (HUA-LIM)
+        </div>
+</div>
+<div class="pt-2 flex items-center justify-between">
+<span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-surface-container text-secondary font-data-mono text-[11px] font-bold">
+          ▲ +8% vs ayer
+        </span>
+<svg class="w-14 h-5" fill="none" viewbox="0 0 60 20">
+<path class="text-secondary" d="M1 15 L15 12 L30 14 L45 6 L59 4" stroke="currentColor" stroke-linecap="round" stroke-width="2"></path>
+</svg>
+</div>
+</div>
+<!-- KPI 2: Disponibilidad Inmediata -->
+<div class="p-space-md rounded-xl bg-surface-container-lowest shadow-sm flex flex-col justify-between">
+<div class="flex items-start justify-between">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-on-surface-variant font-bold">Disponibilidad Inmediata</span>
+<span class="material-symbols-outlined text-on-surface-variant text-[20px]">check_circle</span>
+</div>
+<div class="my-space-xs">
+<div class="flex items-baseline gap-space-xs">
+<span class="font-headline-xl text-headline-xl font-bold text-on-surface">12</span>
+<span class="font-title-sm text-title-sm text-on-surface-variant font-semibold">Unidades</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1 truncate">Patio Carcelén (7) / Huaquillas (5)</p>
+</div>
+<div class="pt-2 flex items-center gap-1.5 text-on-surface-variant font-body-sm text-body-sm">
+<span class="material-symbols-outlined text-[15px] text-secondary">schedule</span>
+<span>+5 en ventana 24-48h</span>
+</div>
+</div>
+<!-- KPI 3: Retenciones Aduaneras -->
+<div class="p-space-md rounded-xl bg-error-container/30 shadow-sm flex flex-col justify-between">
+<div class="flex items-start justify-between">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-error font-bold">Retenciones Críticas</span>
+<span class="material-symbols-outlined text-error text-[20px]">warning</span>
+</div>
+<div class="my-space-xs">
+<div class="flex items-baseline gap-space-xs">
+<span class="font-headline-xl text-headline-xl font-bold text-error">3</span>
+<span class="font-title-sm text-title-sm text-error font-semibold">En Alerta Roja</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">Aforo físico &amp; precinto observado</p>
+</div>
+<div class="pt-2 flex items-center justify-between">
+<span class="font-label-sm text-label-sm text-error font-bold uppercase tracking-wider">SENAE Rumichaca</span>
+<span class="font-data-mono text-[11px] font-bold text-error">Acción Inmediata</span>
+</div>
+</div>
+<!-- KPI 4: Efectividad CAN On-Time -->
+<div class="p-space-md rounded-xl bg-surface-container-lowest shadow-sm flex flex-col justify-between">
+<div class="flex items-start justify-between">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-on-surface-variant font-bold">Entrega a Tiempo (CAN)</span>
+<span class="material-symbols-outlined text-secondary text-[20px]">speed</span>
+</div>
+<div class="my-space-xs">
+<div class="flex items-baseline gap-space-xs">
+<span class="font-headline-xl text-headline-xl font-bold text-on-surface">92.4%</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant font-medium">Meta 90%</span>
+</div>
+<div class="w-full bg-surface-container h-2 rounded-full mt-2 overflow-hidden">
+<div class="bg-secondary h-full rounded-full" style="width: 92.4%"></div>
+</div>
+</div>
+<div class="pt-2 flex items-center justify-between text-on-surface-variant font-body-sm text-body-sm">
+<span>+2.4% sobre SLA</span>
+<span class="font-data-mono text-[11px] text-secondary font-semibold">CAN Compliant</span>
+</div>
+</div>
+<!-- KPI 5: Fletes en Tránsito -->
+<div class="p-space-md rounded-xl bg-surface-container-lowest shadow-sm flex flex-col justify-between">
+<div class="flex items-start justify-between">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-on-surface-variant font-bold">Fletes en Curso</span>
+<span class="material-symbols-outlined text-on-surface-variant text-[20px]">receipt_long</span>
+</div>
+<div class="my-space-xs">
+<div class="flex items-baseline gap-space-xs">
+<span class="font-title-md text-title-md text-on-surface-variant font-bold">$</span>
+<span class="font-headline-xl text-headline-xl font-bold text-on-surface">68,450</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">34 fletes activos / por liquidar</p>
+</div>
+<div class="pt-2 flex items-center justify-between text-on-surface-variant font-body-sm text-body-sm">
+<span>Promedio: $2,013/viaje</span>
+<span class="font-data-mono text-[11px] font-semibold text-on-surface">USD</span>
+</div>
+</div>
+</section>
+<!-- 3. CENTRO DE ALERTAS PRIORITARIAS Y RESOLUCIÓN OPERATIVA -->
+<section class="rounded-xl bg-surface-container-lowest shadow-sm overflow-hidden flex flex-col">
+<!-- Header with Severity Tabs -->
+<div class="px-space-md py-space-sm bg-surface-container-low flex flex-col sm:flex-row sm:items-center justify-between gap-space-xs">
+<div class="flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-error text-[20px]">crisis_alert</span>
+<span class="font-title-sm text-title-sm font-bold text-on-surface">Centro de Alertas Críticas &amp; Resolución Inmediata</span>
+<span class="px-2 py-0.5 rounded-full bg-error text-on-error font-data-mono text-[11px] font-bold">3 pendientes</span>
+</div>
+<div class="flex items-center gap-1 text-on-surface-variant font-label-sm text-label-sm">
+<span class="px-2.5 py-1 rounded-md bg-surface-container-lowest font-bold text-error">Críticas (1)</span>
+<span class="px-2.5 py-1 rounded-md hover:bg-surface-container text-on-surface-variant">Preventivas (1)</span>
+<span class="px-2.5 py-1 rounded-md hover:bg-surface-container text-on-surface-variant">Técnicas (1)</span>
+</div>
+</div>
+<!-- Active Alerts Stack -->
+<div class="p-space-md space-y-space-sm">
+<!-- Alerta 1: Crítica (Rojo) -->
+<div class="p-space-md rounded-xl bg-error-container/25 flex flex-col lg:flex-row lg:items-center justify-between gap-space-md">
+<div class="flex items-start gap-space-sm max-w-3xl">
+<div class="w-10 h-10 rounded-lg bg-error text-on-error flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-[22px]">gavel</span>
+</div>
+<div class="flex flex-col">
+<div class="flex flex-wrap items-center gap-2">
+<span class="font-data-mono text-data-mono font-bold text-error bg-surface-container-lowest px-2 py-0.5 rounded">#VIA-2025-0892</span>
+<span class="font-data-mono text-data-mono font-bold text-on-surface">PBX-1234 (Kenworth T800)</span>
+<span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-error text-on-error font-label-sm text-[11px] font-bold uppercase">Aforo Físico Intrusivo</span>
+<span class="font-data-mono text-data-mono text-error font-bold">+6h 15m retraso</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface mt-1">
+              Unidad retenida en recinto aduanero <span class="font-semibold">SENAE Rumichaca</span> por inconsistencia de precinto binacional. Conductor: <span class="font-semibold">Manuel Soria</span> (+593 99 283 1102). Se solicita presencia inmediata del tramitador autorizado.
+            </p>
+</div>
+</div>
+<div class="flex items-center gap-space-xs shrink-0 flex-wrap">
+<button class="px-3 py-2 rounded-lg bg-surface-container-lowest text-on-surface hover:bg-surface-container font-label-md text-label-md font-semibold transition-colors flex items-center gap-1.5 shadow-sm" type="button">
+<span class="material-symbols-outlined text-[16px] text-secondary">share_location</span>
+            Ver Seguimiento
+          </button>
+<button class="px-3 py-2 rounded-lg bg-surface-container-lowest text-on-surface hover:bg-surface-container font-label-md text-label-md font-semibold transition-colors flex items-center gap-1.5 shadow-sm" type="button">
+<span class="material-symbols-outlined text-[16px] text-on-surface-variant">phone</span>
+            Contactar Tramitador
+          </button>
+<button class="px-3 py-2 rounded-lg bg-error text-on-error hover:opacity-90 font-label-md text-label-md font-bold transition-all flex items-center gap-1.5 shadow-sm" type="button">
+<span class="material-symbols-outlined text-[16px]">swap_calls</span>
+            Reasignar Despacho #0915
+          </button>
+</div>
+</div>
+<!-- Alerta 2: Preventiva (Ámbar) & Alerta 3: Técnica (Gris) en Grid -->
+<div class="grid grid-cols-1 lg:grid-cols-2 gap-space-sm">
+<!-- Alerta 2 -->
+<div class="p-space-sm rounded-lg bg-surface-container-low flex items-center justify-between gap-space-sm">
+<div class="flex items-center gap-space-sm min-w-0">
+<span class="material-symbols-outlined text-outline text-[20px] shrink-0">contract</span>
+<div class="flex flex-col min-w-0">
+<div class="flex items-center gap-2">
+<span class="font-label-sm text-label-sm font-bold uppercase text-on-surface-variant">Póliza Andina CAN</span>
+<span class="font-data-mono text-[11px] font-bold text-on-surface">14 días restantes</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant truncate">Flota Pichincha S.A. (8 tractos asociados vencerán el 11-Nov-2025)</p>
+</div>
+</div>
+<button class="px-3 py-1.5 rounded-lg bg-surface-container-lowest text-on-surface font-label-sm text-label-sm font-bold hover:bg-surface-container transition-colors shrink-0 shadow-sm" type="button">
+            Gestionar
+          </button>
+</div>
+<!-- Alerta 3 -->
+<div class="p-space-sm rounded-lg bg-surface-container-low flex items-center justify-between gap-space-sm">
+<div class="flex items-center gap-space-sm min-w-0">
+<span class="material-symbols-outlined text-on-surface-variant text-[20px] shrink-0">signal_disconnected</span>
+<div class="flex flex-col min-w-0">
+<div class="flex items-center gap-2">
+<span class="font-data-mono text-data-mono font-bold text-on-surface">TBD-4421</span>
+<span class="font-label-sm text-label-sm font-semibold text-error">Sin GPS (&gt;12h)</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant truncate">Último ping: E35 Tramo San Gabriel - Tulcán (Cisterna 8,500 gal)</p>
+</div>
+</div>
+<button class="px-3 py-1.5 rounded-lg bg-surface-container-lowest text-on-surface font-label-sm text-label-sm font-bold hover:bg-surface-container transition-colors shrink-0 shadow-sm" type="button">
+            Ping SITRAN
+          </button>
+</div>
+</div>
+</div>
+</section>
+<!-- 4. SECCIÓN PRINCIPAL EN 2 COLUMNAS (65% / 35%) -->
+<div class="grid grid-cols-1 xl:grid-cols-12 gap-space-lg">
+<!-- COLUMNA IZQUIERDA (65% - xl:col-span-8) -->
+<div class="xl:col-span-8 flex flex-col space-y-space-lg">
+<!-- 4a. Resumen de Flota en Tránsito y Manifiestos -->
+<div class="rounded-xl bg-surface-container-lowest shadow-sm flex flex-col">
+<div class="p-space-md flex flex-col sm:flex-row sm:items-center justify-between gap-space-xs">
+<div>
+<h2 class="font-title-md text-title-md text-on-surface font-bold">Viajes en Tránsito Relevantes (Corredor Norte / Sur)</h2>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Despachos binacionales bajo régimen aduanero de Tránsito Comunitario CAN</p>
+</div>
+<div class="flex items-center gap-2">
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase font-semibold">Filtrar:</span>
+<span class="px-2 py-1 rounded bg-surface-container font-label-sm text-label-sm font-bold text-on-surface cursor-pointer">Todos (22)</span>
+<span class="px-2 py-1 rounded bg-transparent font-label-sm text-label-sm text-on-surface-variant hover:bg-surface-container cursor-pointer">Refrigerados (6)</span>
+</div>
+</div>
+<!-- Table View -->
+<div class="w-full overflow-x-auto">
+<table class="w-full text-left">
+<thead>
+<tr class="bg-surface-container-low text-on-surface-variant font-label-sm text-label-sm uppercase tracking-wider">
+<th class="py-2.5 px-space-md">Viaje / Ruta</th>
+<th class="py-2.5 px-space-md">Tracto &amp; Carga</th>
+<th class="py-2.5 px-space-md">Estado Binacional</th>
+<th class="py-2.5 px-space-md text-right">Flete CAN</th>
+<th class="py-2.5 px-space-md text-center">Acciones</th>
+</tr>
+</thead>
+<tbody class="divide-y divide-surface-container">
+<!-- Row 1 -->
+<tr class="hover:bg-surface-container-low/60 transition-colors">
+<td class="py-3 px-space-md">
+<div class="flex flex-col">
+<span class="font-data-mono text-data-mono font-bold text-on-surface">#VIA-2025-0892</span>
+<div class="flex items-center gap-1 text-on-surface-variant font-body-sm text-body-sm mt-0.5">
+<span class="font-semibold text-on-surface">Quito [EC]</span>
+<span class="material-symbols-outlined text-[14px]">trending_flat</span>
+<span class="font-semibold text-on-surface">Ipiales [CO]</span>
+</div>
+</div>
+</td>
+<td class="py-3 px-space-md">
+<div class="flex flex-col">
+<span class="font-data-mono text-data-mono font-bold text-on-surface">Kenworth PBX-1234</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px] text-secondary">ac_unit</span>
+                      Alimentos Congelados (-18°C) · 28 Tn
+                    </span>
+</div>
+</td>
+<td class="py-3 px-space-md">
+<span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-error-container text-error font-data-mono text-body-sm font-semibold">
+<span class="w-2 h-2 rounded-full bg-error animate-ping"></span>
+                    Retención SENAE (+6h)
+                  </span>
+</td>
+<td class="py-3 px-space-md text-right">
+<div class="flex flex-col items-end">
+<span class="font-data-mono text-title-sm font-bold text-on-surface">$2,850</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Liquidación UIO</span>
+</div>
+</td>
+<td class="py-3 px-space-md text-center">
+<button class="w-8 h-8 rounded-lg bg-surface-container-low hover:bg-surface-container flex items-center justify-center text-on-surface transition-colors mx-auto" type="button">
+<span class="material-symbols-outlined text-[18px]">more_vert</span>
+</button>
+</td>
+</tr>
+<!-- Row 2 -->
+<tr class="hover:bg-surface-container-low/60 transition-colors">
+<td class="py-3 px-space-md">
+<div class="flex flex-col">
+<span class="font-data-mono text-data-mono font-bold text-on-surface">#VIA-2025-0912</span>
+<div class="flex items-center gap-1 text-on-surface-variant font-body-sm text-body-sm mt-0.5">
+<span class="font-semibold text-on-surface">Huaquillas [EC]</span>
+<span class="material-symbols-outlined text-[14px]">trending_flat</span>
+<span class="font-semibold text-on-surface">Lima [PE]</span>
+</div>
+</div>
+</td>
+<td class="py-3 px-space-md">
+<div class="flex flex-col">
+<span class="font-data-mono text-data-mono font-bold text-on-surface">Volvo FH PCA-5678</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px] text-on-surface-variant">inventory_2</span>
+                      Carga Seca Industrial · 30 Tn
+                    </span>
+</div>
+</td>
+<td class="py-3 px-space-md">
+<span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-surface-container text-secondary font-data-mono text-body-sm font-semibold">
+<span class="w-2 h-2 rounded-full bg-secondary"></span>
+                    En Ruta Panamericana (ETA 18:00)
+                  </span>
+</td>
+<td class="py-3 px-space-md text-right">
+<div class="flex flex-col items-end">
+<span class="font-data-mono text-title-sm font-bold text-on-surface">$3,400</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Liquidación LIM</span>
+</div>
+</td>
+<td class="py-3 px-space-md text-center">
+<button class="w-8 h-8 rounded-lg bg-surface-container-low hover:bg-surface-container flex items-center justify-center text-on-surface transition-colors mx-auto" type="button">
+<span class="material-symbols-outlined text-[18px]">more_vert</span>
+</button>
+</td>
+</tr>
+<!-- Row 3 -->
+<tr class="hover:bg-surface-container-low/60 transition-colors">
+<td class="py-3 px-space-md">
+<div class="flex flex-col">
+<span class="font-data-mono text-data-mono font-bold text-on-surface">#VIA-2025-0908</span>
+<div class="flex items-center gap-1 text-on-surface-variant font-body-sm text-body-sm mt-0.5">
+<span class="font-semibold text-on-surface">Guayaquil [EC]</span>
+<span class="material-symbols-outlined text-[14px]">trending_flat</span>
+<span class="font-semibold text-on-surface">Chiclayo [PE]</span>
+</div>
+</div>
+</td>
+<td class="py-3 px-space-md">
+<div class="flex flex-col">
+<span class="font-data-mono text-data-mono font-bold text-on-surface">Scania R450 PDG-9012</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px] text-secondary">agriculture</span>
+                      Frutas Frescas (Banano) · 24 Tn
+                    </span>
+</div>
+</td>
+<td class="py-3 px-space-md">
+<span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-surface-container text-on-surface font-data-mono text-body-sm font-semibold">
+<span class="w-2 h-2 rounded-full bg-secondary"></span>
+                    Cruzando CEBAF Tumbes (En tiempo)
+                  </span>
+</td>
+<td class="py-3 px-space-md text-right">
+<div class="flex flex-col items-end">
+<span class="font-data-mono text-title-sm font-bold text-on-surface">$2,350</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Liquidación GYE</span>
+</div>
+</td>
+<td class="py-3 px-space-md text-center">
+<button class="w-8 h-8 rounded-lg bg-surface-container-low hover:bg-surface-container flex items-center justify-center text-on-surface transition-colors mx-auto" type="button">
+<span class="material-symbols-outlined text-[18px]">more_vert</span>
+</button>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+<div class="p-space-sm bg-surface-container-low flex items-center justify-between">
+<span class="font-body-sm text-body-sm text-on-surface-variant">Mostrando 3 de 22 despachos activos en carretera</span>
+<a class="font-label-md text-label-md font-bold text-secondary flex items-center gap-1 hover:underline" href="#">
+            Ir al Tablero Completo de Despachos
+            <span class="material-symbols-outlined text-[16px]">arrow_forward</span>
+</a>
+</div>
+</div>
+<!-- 4b. Estado de Puntos Fronterizos y Aduanas (Visual Card Grid) -->
+<div class="grid grid-cols-1 md:grid-cols-2 gap-space-md">
+<!-- Frontera Norte: Rumichaca -->
+<div class="p-space-md rounded-xl bg-surface-container-lowest shadow-sm flex flex-col justify-between">
+<div class="flex items-center justify-between pb-space-sm">
+<div class="flex items-center gap-2">
+<span class="w-3 h-3 rounded-full bg-error"></span>
+<h3 class="font-title-sm text-title-sm font-bold text-on-surface">Paso Rumichaca (EC - CO)</h3>
+</div>
+<span class="font-label-sm text-label-sm text-error font-bold uppercase tracking-wider">Demora Severa</span>
+</div>
+<!-- Border image representation -->
+<div class="w-full h-32 rounded-lg relative overflow-hidden my-space-xs">
+<img class="w-full h-full object-cover" data-alt="Logistics border control post with heavy commercial freight trucks queued at mountain customs crossing in Rumichaca Andes between Ecuador and Colombia, cool overcast high altitude lighting with cinematic documentary feel" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDvBkM8pegcAaQAnTuN4hEa6GH2BvTwnQ4FNhK3rdoHHy84XEgfzohyLOq4uF7b9YQ5tGKCuPFNSp3_RkqxTPMdY0-X5ZaCJCVA34fuAw3LvbVuedQI86UBeVQXioAUhRLWLck6IfvURdoq53xO7kn-1BBF91o1suCWW8aeHgyKKxi3cNHnv285T_VeCemiUGmpXBq_sL9eiZ4YSmydOntaYw0zuyNccjO2heNTIUc"/>
+<div class="absolute inset-0 bg-gradient-to-t from-primary/80 to-transparent flex items-end p-space-sm">
+<span class="font-label-sm text-label-sm text-on-primary font-bold">Puente Internacional Rumichaca · Tulcán</span>
+</div>
+</div>
+<div class="grid grid-cols-3 gap-2 py-space-xs text-center font-data-mono">
+<div class="p-2 rounded bg-surface-container-low">
+<span class="font-body-sm text-body-sm text-on-surface-variant block">Tiempo Cruce</span>
+<span class="font-title-sm text-title-sm font-bold text-error">8h 30m</span>
+</div>
+<div class="p-2 rounded bg-surface-container-low">
+<span class="font-body-sm text-body-sm text-on-surface-variant block">Fila Transporte</span>
+<span class="font-title-sm text-title-sm font-bold text-on-surface">3.8 km</span>
+</div>
+<div class="p-2 rounded bg-surface-container-low">
+<span class="font-body-sm text-body-sm text-on-surface-variant block">Clima Andino</span>
+<span class="font-title-sm text-title-sm font-bold text-on-surface">12°C Nublado</span>
+</div>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-2">
+            SENAE opera con 2 ventanillas por actualización en el sistema informático aduanero Ecuapass.
+          </p>
+</div>
+<!-- Frontera Sur: CEBAF Huaquillas - Aguas Verdes -->
+<div class="p-space-md rounded-xl bg-surface-container-lowest shadow-sm flex flex-col justify-between">
+<div class="flex items-center justify-between pb-space-sm">
+<div class="flex items-center gap-2">
+<span class="w-3 h-3 rounded-full bg-secondary"></span>
+<h3 class="font-title-sm text-title-sm font-bold text-on-surface">CEBAF Huaquillas (EC - PE)</h3>
+</div>
+<span class="font-label-sm text-label-sm text-secondary font-bold uppercase tracking-wider">Flujo Normal</span>
+</div>
+<!-- Border image representation -->
+<div class="w-full h-32 rounded-lg relative overflow-hidden my-space-xs">
+<img class="w-full h-full object-cover" data-alt="Modern binational border inspection center CEBAF at Huaquillas Tumbes flat coastal landscape, high clear sky, commercial semi trucks passing customs inspection scanners under tropical sunlight" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAyMrmi0SKuN-3lPCICSFJLJxWiPvvwOEpaE82XjflOqjcVWqu0vZW0K53cBiwJKerONoUBXRfrLp_ZAoZ_UWRhSIiSPDOw2Muh9Ox6LeA6hoggjLI-PQshr1E6k3DHg5DClJJY17xCd9HTZ71UcXMNvGiVEeL9gLi4oCbEpEo3KzOvs-uj95zyYQR43aHksfRL1-Skg84tQX95_7AGAjhE54eU9UILIj-t_gsxi48"/>
+<div class="absolute inset-0 bg-gradient-to-t from-primary/80 to-transparent flex items-end p-space-sm">
+<span class="font-label-sm text-label-sm text-on-primary font-bold">Centro Binacional de Atención en Frontera (CEBAF)</span>
+</div>
+</div>
+<div class="grid grid-cols-3 gap-2 py-space-xs text-center font-data-mono">
+<div class="p-2 rounded bg-surface-container-low">
+<span class="font-body-sm text-body-sm text-on-surface-variant block">Tiempo Cruce</span>
+<span class="font-title-sm text-title-sm font-bold text-secondary">1h 45m</span>
+</div>
+<div class="p-2 rounded bg-surface-container-low">
+<span class="font-body-sm text-body-sm text-on-surface-variant block">Fila Transporte</span>
+<span class="font-title-sm text-title-sm font-bold text-on-surface">0.4 km</span>
+</div>
+<div class="p-2 rounded bg-surface-container-low">
+<span class="font-body-sm text-body-sm text-on-surface-variant block">Clima Costero</span>
+<span class="font-title-sm text-title-sm font-bold text-on-surface">27°C Soleado</span>
+</div>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-2">
+            SUNAT y SENAE operan en sincronía. Ventanilla única de trámite migratorio y DTA sin demoras.
+          </p>
+</div>
+</div>
+</div>
+<!-- COLUMNA DERECHA (35% - xl:col-span-4) -->
+<div class="xl:col-span-4 flex flex-col space-y-space-lg">
+<!-- 4c. Distribución de Flota en Tiempo Real (Semáforo Operativo) -->
+<div class="p-space-md rounded-xl bg-surface-container-lowest shadow-sm flex flex-col">
+<div class="flex items-center justify-between mb-space-sm">
+<div>
+<h3 class="font-title-sm text-title-sm font-bold text-on-surface">Estado General de Flota</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">21 tractos censados en red binacional</p>
+</div>
+<span class="material-symbols-outlined text-secondary text-[20px]">donut_large</span>
+</div>
+<!-- Donut / Segmented Gauge Breakdown -->
+<div class="flex items-center gap-space-md py-space-sm">
+<!-- Mini SVG Donut Chart -->
+<div class="relative w-24 h-24 shrink-0">
+<svg class="w-full h-full transform -rotate-90" viewbox="0 0 36 36">
+<!-- Total Circumference = 100 -->
+<circle class="text-surface-container" cx="18" cy="18" fill="none" r="15.9155" stroke="currentColor" stroke-width="4.5"></circle>
+<!-- 57% Disponibles -->
+<circle class="text-secondary" cx="18" cy="18" fill="none" r="15.9155" stroke="currentColor" stroke-dasharray="57 43" stroke-dashoffset="0" stroke-width="4.5"></circle>
+<!-- 24% 24-48h -->
+<circle class="text-outline" cx="18" cy="18" fill="none" r="15.9155" stroke="currentColor" stroke-dasharray="24 76" stroke-dashoffset="-57" stroke-width="4.5"></circle>
+<!-- 14% Atraso/Retención -->
+<circle class="text-error" cx="18" cy="18" fill="none" r="15.9155" stroke="currentColor" stroke-dasharray="14 86" stroke-dashoffset="-81" stroke-width="4.5"></circle>
+<!-- 5% Sin GPS -->
+<circle class="text-on-surface-variant" cx="18" cy="18" fill="none" r="15.9155" stroke="currentColor" stroke-dasharray="5 95" stroke-dashoffset="-95" stroke-width="4.5"></circle>
+</svg>
+<div class="absolute inset-0 flex flex-col items-center justify-center text-center">
+<span class="font-headline-lg text-headline-lg font-bold text-on-surface leading-none">21</span>
+<span class="font-label-sm text-[9px] uppercase tracking-wider text-on-surface-variant">Tractos</span>
+</div>
+</div>
+<!-- Legend & Counts -->
+<div class="flex flex-col space-y-2 w-full">
+<div class="flex items-center justify-between font-label-md text-label-md">
+<div class="flex items-center gap-2">
+<span class="w-2.5 h-2.5 rounded-full bg-secondary"></span>
+<span class="text-on-surface font-semibold">Disponibles Inmediatos</span>
+</div>
+<span class="font-data-mono font-bold text-on-surface">12 (57%)</span>
+</div>
+<div class="flex items-center justify-between font-label-md text-label-md">
+<div class="flex items-center gap-2">
+<span class="w-2.5 h-2.5 rounded-full bg-outline"></span>
+<span class="text-on-surface-variant">En Ventana 24-48h</span>
+</div>
+<span class="font-data-mono font-bold text-on-surface-variant">5 (24%)</span>
+</div>
+<div class="flex items-center justify-between font-label-md text-label-md">
+<div class="flex items-center gap-2">
+<span class="w-2.5 h-2.5 rounded-full bg-error"></span>
+<span class="text-error font-semibold">Retención / Demora</span>
+</div>
+<span class="font-data-mono font-bold text-error">3 (14%)</span>
+</div>
+<div class="flex items-center justify-between font-label-md text-label-md">
+<div class="flex items-center gap-2">
+<span class="w-2.5 h-2.5 rounded-full bg-on-surface-variant"></span>
+<span class="text-on-surface-variant">Telemetría Desconectada</span>
+</div>
+<span class="font-data-mono font-bold text-on-surface-variant">1 (5%)</span>
+</div>
+</div>
+</div>
+<a class="mt-space-sm pt-space-xs border-t border-surface-container flex items-center justify-between text-secondary font-label-md text-label-md font-semibold hover:underline" href="#">
+<span>Ver Matriz de Disponibilidad Detallada</span>
+<span class="material-symbols-outlined text-[16px]">open_in_new</span>
+</a>
+</div>
+<!-- 4d. Próximos Despachos Programados para Hoy -->
+<div class="p-space-md rounded-xl bg-surface-container-lowest shadow-sm flex flex-col">
+<div class="flex items-center justify-between mb-space-sm">
+<div>
+<h3 class="font-title-sm text-title-sm font-bold text-on-surface">Próximos Despachos Programados</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Turnos de salida para la jornada de hoy</p>
+</div>
+<span class="material-symbols-outlined text-on-surface-variant text-[20px]">event_upcoming</span>
+</div>
+<div class="space-y-space-sm">
+<!-- Despacho 1 -->
+<div class="p-space-sm rounded-lg bg-surface-container-low flex items-center justify-between">
+<div class="flex items-start gap-space-sm">
+<div class="px-2 py-1 rounded bg-surface-container font-data-mono text-data-mono font-bold text-secondary">
+                14:00
+              </div>
+<div class="flex flex-col">
+<div class="flex items-center gap-1 font-label-md text-label-md font-bold text-on-surface">
+                  Quito ➔ Pasto [CO]
+                </div>
+<span class="font-body-sm text-body-sm text-on-surface-variant">TransAndina Express (Carga Fresca)</span>
+</div>
+</div>
+<span class="px-2 py-0.5 rounded-full bg-surface-container text-on-surface font-label-sm text-[11px] font-bold">
+              Asignado
+            </span>
+</div>
+<!-- Despacho 2 -->
+<div class="p-space-sm rounded-lg bg-surface-container-low flex items-center justify-between">
+<div class="flex items-start gap-space-sm">
+<div class="px-2 py-1 rounded bg-surface-container font-data-mono text-data-mono font-bold text-on-surface-variant">
+                16:30
+              </div>
+<div class="flex flex-col">
+<div class="flex items-center gap-1 font-label-md text-label-md font-bold text-on-surface">
+                  Guayaquil ➔ Piura [PE]
+                </div>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Logística Binacional del Sur (Repuestos)</span>
+</div>
+</div>
+<span class="px-2 py-0.5 rounded-full bg-surface-container text-on-surface-variant font-label-sm text-[11px] font-semibold">
+              En Prep.
+            </span>
+</div>
+<!-- Despacho 3 -->
+<div class="p-space-sm rounded-lg bg-surface-container-low flex items-center justify-between">
+<div class="flex items-start gap-space-sm">
+<div class="px-2 py-1 rounded bg-surface-container font-data-mono text-data-mono font-bold text-on-surface-variant">
+                19:00
+              </div>
+<div class="flex flex-col">
+<div class="flex items-center gap-1 font-label-md text-label-md font-bold text-on-surface">
+                  Tulcán ➔ Quito [EC]
+                </div>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Retorno Lastre Vacío (Reubicación)</span>
+</div>
+</div>
+<span class="px-2 py-0.5 rounded-full bg-surface-container text-secondary font-label-sm text-[11px] font-bold">
+              Confirmado
+            </span>
+</div>
+</div>
+<button class="w-full mt-space-sm py-2 rounded-lg bg-surface-container hover:bg-surface-container-high text-on-surface font-label-md text-label-md font-bold transition-colors flex items-center justify-center gap-1" type="button">
+<span class="material-symbols-outlined text-[16px]">calendar_add_on</span>
+          Programar Nueva Salida
+        </button>
+</div>
+<!-- 4e. Accesos Rápidos de Operación -->
+<div class="p-space-md rounded-xl bg-surface-container-lowest shadow-sm flex flex-col">
+<h3 class="font-title-sm text-title-sm font-bold text-on-surface mb-space-sm">Accesos Directos de Mesa de Control</h3>
+<div class="grid grid-cols-1 gap-2">
+<a class="p-space-sm rounded-lg bg-surface-container-low hover:bg-surface-container transition-colors flex items-center justify-between" href="#">
+<div class="flex items-center gap-space-sm">
+<div class="w-8 h-8 rounded-md bg-surface-container-lowest flex items-center justify-center text-secondary shadow-xs">
+<span class="material-symbols-outlined text-[18px]">grid_view</span>
+</div>
+<div class="flex flex-col">
+<span class="font-label-md text-label-md font-bold text-on-surface">Tablero de Disponibilidad</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Gestionar patio y liberación de tractos</span>
+</div>
+</div>
+<span class="material-symbols-outlined text-on-surface-variant text-[16px]">chevron_right</span>
+</a>
+<a class="p-space-sm rounded-lg bg-surface-container-low hover:bg-surface-container transition-colors flex items-center justify-between" href="#">
+<div class="flex items-center gap-space-sm">
+<div class="w-8 h-8 rounded-md bg-surface-container-lowest flex items-center justify-center text-secondary shadow-xs">
+<span class="material-symbols-outlined text-[18px]">description</span>
+</div>
+<div class="flex flex-col">
+<span class="font-label-md text-label-md font-bold text-on-surface">Emisión de Manifiestos MIC/DTA</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Generación automática CAN formato oficial</span>
+</div>
+</div>
+<span class="material-symbols-outlined text-on-surface-variant text-[16px]">chevron_right</span>
+</a>
+<a class="p-space-sm rounded-lg bg-surface-container-low hover:bg-surface-container transition-colors flex items-center justify-between" href="#">
+<div class="flex items-center gap-space-sm">
+<div class="w-8 h-8 rounded-md bg-surface-container-lowest flex items-center justify-center text-secondary shadow-xs">
+<span class="material-symbols-outlined text-[18px]">receipt_long</span>
+</div>
+<div class="flex flex-col">
+<span class="font-label-md text-label-md font-bold text-on-surface">Cierre Contable de Despachos</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Anticipos de viáticos y cruce de fletes</span>
+</div>
+</div>
+<span class="material-symbols-outlined text-on-surface-variant text-[16px]">chevron_right</span>
+</a>
+</div>
+</div>
+</div>
+</div>
+</div></main></div></body></html>

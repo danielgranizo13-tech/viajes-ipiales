@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+
+<html class="h-full" lang="es"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" name="viewport"/><meta content="mobile_tab" name="shell-type"/><title>TransporteOps</title><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@500;600&amp;display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { colors: { "on-primary-container": "#77849c", "background": "#f8f9ff", "surface-dim": "#cbdbf5", "surface": "#f8f9ff", "on-surface-variant": "#44474c", "outline-variant": "#c5c6cd", "primary": "#000000", "inverse-on-surface": "#eaf1ff", "primary-fixed-dim": "#bac7e1", "tertiary-container": "#00164e", "surface-bright": "#f8f9ff", "surface-variant": "#d3e4fe", "surface-tint": "#525f75", "on-background": "#0b1c30", "on-secondary-fixed": "#00174b", "primary-fixed": "#d6e3fe", "error-container": "#ffdad6", "surface-container-low": "#eff4ff", "on-secondary": "#ffffff", "on-secondary-fixed-variant": "#003ea8", "on-tertiary-container": "#6780d3", "error": "#ba1a1a", "on-tertiary-fixed-variant": "#264191", "on-primary-fixed-variant": "#3a475c", "secondary-fixed": "#dbe1ff", "on-tertiary-fixed": "#00164e", "on-error": "#ffffff", "on-primary": "#ffffff", "tertiary-fixed": "#dce1ff", "inverse-primary": "#bac7e1", "secondary-fixed-dim": "#b4c5ff", "on-primary-fixed": "#0e1c2f", "on-tertiary": "#ffffff", "outline": "#75777d", "surface-container": "#e5eeff", "surface-container-high": "#dce9ff", "tertiary": "#000000", "on-error-container": "#93000a", "secondary": "#0051d5", "on-surface": "#0b1c30", "surface-container-highest": "#d3e4fe", "secondary-container": "#316bf3", "tertiary-fixed-dim": "#b6c4ff", "primary-container": "#0e1c2f", "on-secondary-container": "#fefcff", "inverse-surface": "#213145", "surface-container-lowest": "#ffffff" }, borderRadius: { "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px" }, spacing: { "space-xl": "2rem", "space-md": "1rem", "margin": "1rem", "gutter": "1rem", "space-sm": "0.5rem", "space-lg": "1.5rem", "space-2xl": "3rem", "gutter-desktop": "1.5rem", "margin-desktop": "2rem", "space-xs": "0.25rem" }, fontFamily: { "headline-lg": ["Inter"], "data-mono": ["JetBrains Mono"], "label-sm": ["Inter"], "headline-xl": ["Inter"], "body-md": ["Inter"], "label-lg": ["Inter"], "title-md": ["Inter"], "title-sm": ["Inter"], "headline-xl-mobile": ["Inter"], "body-sm": ["Inter"], "headline-lg-mobile": ["Inter"], "body-lg": ["Inter"], "label-md": ["Inter"] }, fontSize: { "headline-lg": ["24px", { lineHeight: "32px", letterSpacing: "-0.01em", fontWeight: "600" }], "data-mono": ["13px", { lineHeight: "18px", fontWeight: "500" }], "label-sm": ["11px", { lineHeight: "14px", letterSpacing: "0.04em", fontWeight: "700" }], "headline-xl": ["36px", { lineHeight: "44px", letterSpacing: "-0.02em", fontWeight: "700" }], "body-md": ["14px", { lineHeight: "20px", fontWeight: "400" }], "label-lg": ["14px", { lineHeight: "20px", fontWeight: "500" }], "title-md": ["18px", { lineHeight: "24px", fontWeight: "600" }], "title-sm": ["16px", { lineHeight: "22px", fontWeight: "600" }], "headline-xl-mobile": ["28px", { lineHeight: "36px", letterSpacing: "-0.01em", fontWeight: "700" }], "body-sm": ["12px", { lineHeight: "16px", fontWeight: "400" }], "headline-lg-mobile": ["20px", { lineHeight: "28px", fontWeight: "600" }], "body-lg": ["16px", { lineHeight: "24px", fontWeight: "400" }], "label-md": ["12px", { lineHeight: "16px", letterSpacing: "0.02em", fontWeight: "600" }] } } } };</script><style>@layer base{html,body{width:100%;min-height:100%;margin:0;padding:0;}body{-webkit-tap-highlight-color:transparent;overscroll-behavior-y:none;}.pb-safe{padding-bottom:env(safe-area-inset-bottom,0px);}.pt-safe{padding-top:env(safe-area-inset-top,0px);}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><style>body{min-height:max(884px,100dvh);}</style><style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head><body class="bg-surface font-body-md text-on-surface min-h-screen flex flex-col antialiased selection:bg-secondary-fixed"><header class="fixed top-0 w-full z-50 bg-surface/90 backdrop-blur-xl shadow-[0_1px_8px_rgba(0,0,0,0.04)] pt-safe"><div class="h-14 px-margin flex items-center justify-between gap-space-sm"><div class="flex items-center gap-space-sm min-w-0"><div class="flex items-center justify-center w-8 h-8 rounded-lg bg-secondary text-on-secondary shrink-0 shadow-[0_1px_4px_rgba(0,81,213,0.3)]"><span class="material-symbols-outlined text-[20px]">local_shipping</span></div><div class="flex flex-col min-w-0"><div class="flex items-center gap-space-xs"><span class="font-title-sm text-title-sm text-on-surface tracking-tight truncate">TransporteOps</span></div><div class="flex items-center gap-1"><span class="w-1.5 h-1.5 rounded-full bg-[#15803D] animate-pulse"></span><span class="font-label-sm text-label-sm uppercase tracking-wider text-on-surface-variant">EC-PE EN LÍNEA</span></div></div></div><div class="flex items-center gap-space-xs shrink-0"><button aria-label="Notificaciones y alertas de despacho" class="relative w-11 h-11 flex items-center justify-center rounded-lg text-on-surface hover:bg-surface-container active:bg-surface-container-high transition-colors" type="button"><span class="material-symbols-outlined text-[22px]">notifications</span><span class="absolute top-2 right-2 w-2.5 h-2.5 bg-error rounded-full ring-2 ring-surface"></span></button><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center shrink-0"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></div></header><main class="flex-1 flex flex-col relative w-full px-margin pt-14 pb-24 bg-surface"><div class="flex flex-col w-full gap-space-md">
+<!-- Cabecera de Página & Tag de Seguridad -->
+<section class="flex flex-col gap-space-xs">
+<div class="flex items-center justify-between gap-space-sm">
+<h1 class="font-headline-lg-mobile text-headline-lg-mobile text-on-surface tracking-tight">Usuarios y Auditoría</h1>
+<span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-surface-container-high text-secondary text-[11px] font-semibold">
+<span class="w-1.5 h-1.5 rounded-full bg-secondary"></span>
+        ID: 884-OPS
+      </span>
+</div>
+<div class="inline-flex items-center gap-1.5 self-start px-3 py-1 rounded-full bg-surface-container-low text-on-surface-variant font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-[16px] text-secondary">verified_user</span>
+<span>Seguridad Binacional Activa · 38 Usuarios</span>
+</div>
+</section>
+<!-- Pestañas Horizontales Deslizables -->
+<nav class="flex items-center gap-space-xs overflow-x-auto pb-1 -mx-margin px-margin select-none no-scrollbar">
+<button class="tab-btn flex items-center justify-center h-10 px-4 rounded-full bg-primary text-on-primary font-label-md text-label-md shrink-0 transition-transform active:scale-95" data-tab="usuarios" type="button">
+<span class="material-symbols-outlined text-[16px] mr-1.5">group</span>
+      Usuarios (38)
+    </button>
+<button class="tab-btn flex items-center justify-center h-10 px-4 rounded-full bg-surface-container text-on-surface-variant hover:text-on-surface font-label-md text-label-md shrink-0 transition-transform active:scale-95" data-tab="auditoria" type="button">
+<span class="material-symbols-outlined text-[16px] mr-1.5">history_toggle_off</span>
+      Auditoría en Vivo
+    </button>
+<button class="tab-btn flex items-center justify-center h-10 px-4 rounded-full bg-surface-container text-on-surface-variant hover:text-on-surface font-label-md text-label-md shrink-0 transition-transform active:scale-95" data-tab="permisos" type="button">
+<span class="material-symbols-outlined text-[16px] mr-1.5">vpn_key</span>
+      Permisos
+    </button>
+<button class="tab-btn flex items-center justify-center h-10 px-4 rounded-full bg-surface-container text-on-surface-variant hover:text-on-surface font-label-md text-label-md shrink-0 transition-transform active:scale-95" data-tab="seguridad" type="button">
+<span class="material-symbols-outlined text-[16px] mr-1.5">security</span>
+      Seguridad
+    </button>
+</nav>
+<!-- Métricas Rápidas en Tarjetas Compactas -->
+<section class="grid grid-cols-3 gap-2">
+<div class="flex flex-col p-3 rounded-xl bg-surface-container-lowest shadow-sm">
+<div class="flex items-center justify-between text-secondary mb-1">
+<span class="material-symbols-outlined text-[18px]">badge</span>
+<span class="w-1.5 h-1.5 rounded-full bg-[#15803D]"></span>
+</div>
+<span class="font-headline-lg-mobile text-headline-lg-mobile text-on-surface font-semibold tracking-tight">38</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant truncate">Activos</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant/80 text-[10px] mt-0.5 truncate">34 int. / 4 ext.</span>
+</div>
+<div class="flex flex-col p-3 rounded-xl bg-surface-container-lowest shadow-sm">
+<div class="flex items-center justify-between text-secondary mb-1">
+<span class="material-symbols-outlined text-[18px]">wifi_tethering</span>
+<span class="w-1.5 h-1.5 rounded-full bg-secondary animate-pulse"></span>
+</div>
+<span class="font-headline-lg-mobile text-headline-lg-mobile text-secondary font-semibold tracking-tight">14</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant truncate">Conectados</span>
+<span class="font-body-sm text-body-sm text-secondary text-[10px] mt-0.5 font-medium truncate">En línea</span>
+</div>
+<div class="flex flex-col p-3 rounded-xl bg-surface-container-lowest shadow-sm">
+<div class="flex items-center justify-between text-[#B45309] mb-1">
+<span class="material-symbols-outlined text-[18px]">shield_lock</span>
+<span class="w-1.5 h-1.5 rounded-full bg-[#B45309]"></span>
+</div>
+<span class="font-headline-lg-mobile text-headline-lg-mobile text-[#B45309] font-semibold tracking-tight">1</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant truncate">Alerta 2FA</span>
+<span class="font-body-sm text-body-sm text-error text-[10px] mt-0.5 font-medium truncate">Pendiente</span>
+</div>
+</section>
+<!-- Barra de Búsqueda y Acción Rápida -->
+<section class="flex flex-col gap-space-xs">
+<div class="flex items-center gap-space-xs">
+<div class="relative flex-1">
+<span class="material-symbols-outlined absolute left-3.5 top-1/2 -translate-y-1/2 text-[20px] text-on-surface-variant pointer-events-none">search</span>
+<input class="w-full h-12 pl-10 pr-3 rounded-xl bg-surface-container-lowest text-on-surface font-body-md text-body-md placeholder:text-on-surface-variant/60 shadow-sm focus:outline-none focus:bg-surface-container-low transition-colors" id="user-search-input" placeholder="Buscar por nombre, email o DNI..." type="search"/>
+</div>
+<button aria-label="Filtrar operadores" class="w-12 h-12 flex items-center justify-center rounded-xl bg-surface-container-lowest text-on-surface hover:bg-surface-container active:scale-95 shadow-sm transition-all shrink-0" type="button">
+<span class="material-symbols-outlined text-[22px]">tune</span>
+</button>
+</div>
+<button class="w-full h-12 flex items-center justify-center gap-2 rounded-xl bg-primary text-on-primary font-title-sm text-title-sm shadow-md active:bg-neutral-800 active:scale-[0.99] transition-all" type="button">
+<span class="material-symbols-outlined text-[20px]">person_add</span>
+<span>+ Nuevo Usuario</span>
+</button>
+</section>
+<!-- Tarjetas de Usuarios Táctiles -->
+<section class="flex flex-col gap-space-sm" id="user-cards-container">
+<div class="flex items-center justify-between px-0.5">
+<span class="font-label-md text-label-md text-on-surface-variant uppercase tracking-wider">Directorio de Cuentas</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Mostrando 4 de 38</span>
+</div>
+<!-- Tarjeta 1: Carlos Mendoza -->
+<article class="p-4 rounded-xl bg-surface-container-lowest shadow-sm flex flex-col gap-3 transition-all">
+<div class="flex items-start justify-between gap-2">
+<div class="flex items-center gap-3 min-w-0">
+<div class="relative w-11 h-11 rounded-full bg-secondary-fixed flex items-center justify-center shrink-0">
+<span class="font-title-sm text-title-sm text-on-secondary-fixed">CM</span>
+<span class="absolute bottom-0 right-0 w-3 h-3 rounded-full bg-[#15803D] ring-2 ring-surface-container-lowest"></span>
+</div>
+<div class="flex flex-col min-w-0">
+<div class="flex items-center gap-1.5">
+<h2 class="font-title-sm text-title-sm text-on-surface truncate">Carlos Mendoza</h2>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant truncate">Supervisor Operaciones Norte</p>
+</div>
+</div>
+<span class="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full bg-[#DCFCE7] text-[#15803D] font-label-sm text-label-sm font-semibold shrink-0">
+<span class="material-symbols-outlined text-[13px]" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+          ACTIVO
+        </span>
+</div>
+<div class="flex flex-col gap-1.5 p-2.5 rounded-lg bg-surface-container-low font-body-sm text-body-sm text-on-surface-variant">
+<div class="flex items-center justify-between gap-2">
+<span class="flex items-center gap-1.5 truncate">
+<span class="material-symbols-outlined text-[15px] text-secondary">mail</span>
+<span class="truncate">carlos.mendoza@transporteops.ec</span>
+</span>
+<span class="font-data-mono text-data-mono text-on-surface-variant shrink-0 text-[11px]">2FA: OK</span>
+</div>
+<div class="flex items-center justify-between text-[11px] pt-1">
+<span class="truncate">Sede: Quito (Hub Carcelén) · Nivel 2</span>
+<span class="text-secondary shrink-0 font-medium">Hace 12m</span>
+</div>
+</div>
+<div class="grid grid-cols-2 gap-2 pt-0.5">
+<button class="h-11 flex items-center justify-center gap-1.5 rounded-lg bg-surface-container text-on-surface hover:bg-surface-container-high active:scale-95 font-label-md text-label-md transition-all" type="button">
+<span class="material-symbols-outlined text-[17px]">lock_reset</span>
+          Editar Permisos
+        </button>
+<button class="h-11 flex items-center justify-center gap-1.5 rounded-lg bg-surface-container-high text-on-surface hover:bg-surface-dim active:scale-95 font-label-md text-label-md transition-all" type="button">
+<span class="material-symbols-outlined text-[17px]">insights</span>
+          Ver Actividad
+        </button>
+</div>
+</article>
+<!-- Tarjeta 2: Carmen Lucía Viteri -->
+<article class="p-4 rounded-xl bg-surface-container-lowest shadow-sm flex flex-col gap-3 transition-all">
+<div class="flex items-start justify-between gap-2">
+<div class="flex items-center gap-3 min-w-0">
+<div class="relative w-11 h-11 rounded-full bg-surface-container-high flex items-center justify-center shrink-0">
+<span class="font-title-sm text-title-sm text-on-surface">CV</span>
+<span class="absolute bottom-0 right-0 w-3 h-3 rounded-full bg-[#15803D] ring-2 ring-surface-container-lowest"></span>
+</div>
+<div class="flex flex-col min-w-0">
+<h2 class="font-title-sm text-title-sm text-on-surface truncate">Carmen Lucía Viteri</h2>
+<p class="font-body-sm text-body-sm text-on-surface-variant truncate">Contadora General Binacional</p>
+</div>
+</div>
+<span class="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full bg-[#DCFCE7] text-[#15803D] font-label-sm text-label-sm font-semibold shrink-0">
+<span class="material-symbols-outlined text-[13px]" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+          ACTIVO
+        </span>
+</div>
+<div class="flex flex-col gap-1.5 p-2.5 rounded-lg bg-surface-container-low font-body-sm text-body-sm text-on-surface-variant">
+<div class="flex items-center justify-between gap-2">
+<span class="truncate">Sede: Quito Central · Liquidaciones</span>
+<span class="font-data-mono text-data-mono text-on-surface-variant text-[11px] shrink-0">2FA: ACTIVO</span>
+</div>
+<div class="flex items-center gap-1 text-[11px] text-secondary font-medium">
+<span class="material-symbols-outlined text-[14px]">account_balance_wallet</span>
+<span>Permisos contables completos (EC &amp; PE)</span>
+</div>
+</div>
+<div class="grid grid-cols-2 gap-2 pt-0.5">
+<button class="h-11 flex items-center justify-center gap-1.5 rounded-lg bg-surface-container text-on-surface hover:bg-surface-container-high active:scale-95 font-label-md text-label-md transition-all" type="button">
+<span class="material-symbols-outlined text-[17px]">shield_person</span>
+          Permisos
+        </button>
+<button class="h-11 flex items-center justify-center gap-1.5 rounded-lg bg-surface-container-high text-on-surface hover:bg-surface-dim active:scale-95 font-label-md text-label-md transition-all" type="button">
+<span class="material-symbols-outlined text-[17px]">visibility</span>
+          Detalle
+        </button>
+</div>
+</article>
+<!-- Tarjeta 3: Manuel Soria -->
+<article class="p-4 rounded-xl bg-surface-container-lowest shadow-sm flex flex-col gap-3 transition-all">
+<div class="flex items-start justify-between gap-2">
+<div class="flex items-center gap-3 min-w-0">
+<div class="relative w-11 h-11 rounded-full bg-secondary-fixed flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-secondary text-[22px]">local_shipping</span>
+<span class="absolute bottom-0 right-0 w-3 h-3 rounded-full bg-secondary ring-2 ring-surface-container-lowest"></span>
+</div>
+<div class="flex flex-col min-w-0">
+<h2 class="font-title-sm text-title-sm text-on-surface truncate">Manuel Soria</h2>
+<p class="font-body-sm text-body-sm text-on-surface-variant truncate">Conductor Internacional</p>
+</div>
+</div>
+<span class="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full bg-secondary-fixed text-on-secondary-fixed font-label-sm text-label-sm font-semibold shrink-0">
+<span class="material-symbols-outlined text-[13px]">near_me</span>
+          EN RUTA
+        </span>
+</div>
+<div class="flex flex-col gap-1.5 p-2.5 rounded-lg bg-surface-container-low font-body-sm text-body-sm text-on-surface-variant">
+<div class="flex items-center justify-between text-on-surface">
+<span class="font-data-mono text-data-mono font-medium">Tracto: PBX-1234</span>
+<span class="text-[11px] bg-surface-container px-2 py-0.5 rounded">Licencia Tipo E CAN</span>
+</div>
+<div class="flex items-center justify-between text-[11px] pt-1">
+<span class="flex items-center gap-1 text-on-surface-variant">
+<span class="material-symbols-outlined text-[14px] text-secondary">phone_iphone</span>
+            App Móvil Conductor v2.4
+          </span>
+<span class="text-secondary font-medium">GPS Activo</span>
+</div>
+</div>
+<div class="grid grid-cols-2 gap-2 pt-0.5">
+<button class="h-11 flex items-center justify-center gap-1.5 rounded-lg bg-surface-container text-on-surface hover:bg-surface-container-high active:scale-95 font-label-md text-label-md transition-all" type="button">
+<span class="material-symbols-outlined text-[17px]">pin_drop</span>
+          Rastrear Viaje
+        </button>
+<button class="h-11 flex items-center justify-center gap-1.5 rounded-lg bg-surface-container-high text-on-surface hover:bg-surface-dim active:scale-95 font-label-md text-label-md transition-all" type="button">
+<span class="material-symbols-outlined text-[17px]">contact_phone</span>
+          Contactar
+        </button>
+</div>
+</article>
+<!-- Tarjeta 4: Jorge Benítez -->
+<article class="p-4 rounded-xl bg-surface-container-lowest shadow-sm flex flex-col gap-3 transition-all">
+<div class="flex items-start justify-between gap-2">
+<div class="flex items-center gap-3 min-w-0">
+<div class="relative w-11 h-11 rounded-full bg-[#FEF3C7] flex items-center justify-center shrink-0">
+<span class="font-title-sm text-title-sm text-[#B45309]">JB</span>
+<span class="absolute bottom-0 right-0 w-3 h-3 rounded-full bg-[#B45309] ring-2 ring-surface-container-lowest"></span>
+</div>
+<div class="flex flex-col min-w-0">
+<h2 class="font-title-sm text-title-sm text-on-surface truncate">Jorge Benítez</h2>
+<p class="font-body-sm text-body-sm text-on-surface-variant truncate">Despachador Patio CEBAF Huaquillas</p>
+</div>
+</div>
+<span class="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full bg-[#FEF3C7] text-[#B45309] font-label-sm text-label-sm font-semibold shrink-0">
+<span class="material-symbols-outlined text-[13px]">warning</span>
+          ALERTA 2FA
+        </span>
+</div>
+<div class="flex flex-col gap-1 p-2.5 rounded-lg bg-[#FEF3C7]/40 font-body-sm text-body-sm text-[#B45309]">
+<div class="flex items-center gap-1.5 font-medium text-[12px]">
+<span class="material-symbols-outlined text-[16px]">admin_panel_settings</span>
+<span>Autenticación de 2 factores no configurada</span>
+</div>
+<p class="text-[11px] text-on-surface-variant">Límite de gracia binacional vence en 14 horas.</p>
+</div>
+<button class="w-full h-11 flex items-center justify-center gap-1.5 rounded-lg bg-[#B45309] text-white hover:bg-[#92400e] active:scale-95 font-label-md text-label-md shadow-sm transition-all" type="button">
+<span class="material-symbols-outlined text-[18px]">lock_clock</span>
+        Forzar Registro 2FA Ahora
+      </button>
+</article>
+</section>
+<!-- Registro de Auditoría en Vivo -->
+<section class="flex flex-col gap-space-sm mt-1">
+<div class="flex items-center justify-between px-0.5">
+<div class="flex items-center gap-2">
+<span class="w-2 h-2 rounded-full bg-secondary animate-ping"></span>
+<h2 class="font-title-sm text-title-sm text-on-surface">Últimos Registros de Auditoría</h2>
+</div>
+<span class="font-label-sm text-label-sm text-secondary font-medium">TIEMPO REAL</span>
+</div>
+<div class="flex flex-col p-3.5 rounded-xl bg-surface-container-lowest shadow-sm gap-3">
+<!-- Item 1 -->
+<div class="flex items-start gap-3">
+<div class="w-8 h-8 rounded-lg bg-[#DCFCE7] text-[#15803D] flex items-center justify-center shrink-0 mt-0.5">
+<span class="material-symbols-outlined text-[18px]">verified</span>
+</div>
+<div class="flex flex-col flex-1 min-w-0">
+<div class="flex items-baseline justify-between gap-1">
+<span class="font-label-md text-label-md text-on-surface truncate">Cierre Contable Aprobado</span>
+<span class="font-data-mono text-data-mono text-[11px] text-on-surface-variant shrink-0">25m</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant truncate">
+            Por <span class="font-medium text-on-surface">Carmen Viteri</span> · Manifiesto <span class="font-data-mono text-[12px] text-secondary">#VIA-2025-0878</span>
+</p>
+</div>
+</div>
+<div class="h-[1px] bg-surface-container-low w-full"></div>
+<!-- Item 2 -->
+<div class="flex items-start gap-3">
+<div class="w-8 h-8 rounded-lg bg-surface-container-high text-secondary flex items-center justify-center shrink-0 mt-0.5">
+<span class="material-symbols-outlined text-[18px]">sync_alt</span>
+</div>
+<div class="flex flex-col flex-1 min-w-0">
+<div class="flex items-baseline justify-between gap-1">
+<span class="font-label-md text-label-md text-on-surface truncate">Actualización Estado Aduanero</span>
+<span class="font-data-mono text-data-mono text-[11px] text-on-surface-variant shrink-0">1h</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant truncate">
+            Por <span class="font-medium text-on-surface">Carlos Mendoza</span> · Despacho <span class="font-data-mono text-[12px] text-secondary">#VIA-2025-0892</span>
+</p>
+</div>
+</div>
+<div class="h-[1px] bg-surface-container-low w-full"></div>
+<!-- Item 3 -->
+<div class="flex items-start gap-3">
+<div class="w-8 h-8 rounded-lg bg-secondary-fixed text-on-secondary-fixed flex items-center justify-center shrink-0 mt-0.5">
+<span class="material-symbols-outlined text-[18px]">login</span>
+</div>
+<div class="flex flex-col flex-1 min-w-0">
+<div class="flex items-baseline justify-between gap-1">
+<span class="font-label-md text-label-md text-on-surface truncate">Inicio de Sesión Móvil</span>
+<span class="font-data-mono text-data-mono text-[11px] text-on-surface-variant shrink-0">3h</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant truncate">
+            Por <span class="font-medium text-on-surface">Manuel Soria</span> · Antena GPS Tulcán (Frontera)
+          </p>
+</div>
+</div>
+<!-- Botón de texto -->
+<button class="w-full pt-2 flex items-center justify-center gap-1 text-secondary font-label-md text-label-md hover:underline active:opacity-75 transition-opacity" type="button">
+<span>Ver todos los 142 registros de hoy</span>
+<span class="material-symbols-outlined text-[16px]">arrow_forward</span>
+</button>
+</div>
+</section>
+<!-- Botón Secundario de Acción Inferior -->
+<section class="pt-1 pb-2">
+<button class="w-full h-12 flex items-center justify-center gap-2 rounded-xl bg-surface-container-lowest text-on-surface font-title-sm text-title-sm shadow-sm hover:bg-surface-container-low active:bg-surface-container transition-all" type="button">
+<span class="material-symbols-outlined text-[20px] text-secondary">picture_as_pdf</span>
+<span>Exportar Registro de Auditoría (PDF)</span>
+</button>
+</section>
+</div>
+<script>
+  (function initUsuariosAuditoria() {
+    // Interacción simple en selector de pestañas
+    const tabs = document.querySelectorAll('.tab-btn');
+    tabs.forEach(btn => {
+      btn.addEventListener('click', () => {
+        tabs.forEach(t => {
+          t.classList.remove('bg-primary', 'text-on-primary');
+          t.classList.add('bg-surface-container', 'text-on-surface-variant');
+        });
+        btn.classList.remove('bg-surface-container', 'text-on-surface-variant');
+        btn.classList.add('bg-primary', 'text-on-primary');
+      });
+    });
+
+    // Filtro reactivo en el campo de búsqueda
+    const searchInput = document.getElementById('user-search-input');
+    const cards = document.querySelectorAll('#user-cards-container article');
+    if (searchInput) {
+      searchInput.addEventListener('input', (e) => {
+        const query = e.target.value.toLowerCase().trim();
+        cards.forEach(card => {
+          const text = card.textContent.toLowerCase();
+          if (text.includes(query)) {
+            card.style.display = 'flex';
+          } else {
+            card.style.display = 'none';
+          }
+        });
+      });
+    }
+  })();
+</script></main><nav class="fixed bottom-0 w-full z-50 pb-safe bg-surface/90 backdrop-blur-xl shadow-[0_-2px_12px_rgba(0,0,0,0.05)]" data-active-classes="text-secondary"><div class="flex justify-around items-center h-16 px-space-xs"><a class="flex-1 flex flex-col items-center justify-center h-full min-h-[44px] gap-0.5 text-on-surface-variant hover:text-on-surface transition-colors" data-path="inicio" href="#"><span class="material-symbols-outlined text-[24px]">dashboard</span><span class="font-label-sm text-label-sm truncate">Inicio</span></a><a class="flex-1 flex flex-col items-center justify-center h-full min-h-[44px] gap-0.5 text-on-surface-variant hover:text-on-surface transition-colors" data-path="disponibilidad" href="#"><span class="material-symbols-outlined text-[24px]">rv_hookup</span><span class="font-label-sm text-label-sm truncate">Disponibilidad</span></a><a class="flex-1 flex flex-col items-center justify-center h-full min-h-[44px] gap-0.5 text-on-surface-variant hover:text-on-surface transition-colors" data-path="viajes" href="#"><span class="material-symbols-outlined text-[24px]">alt_route</span><span class="font-label-sm text-label-sm truncate">Viajes</span></a><a class="flex-1 flex flex-col items-center justify-center h-full min-h-[44px] gap-0.5 text-on-surface-variant hover:text-on-surface transition-colors" data-path="contabilidad" href="#"><span class="material-symbols-outlined text-[24px]">receipt_long</span><span class="font-label-sm text-label-sm truncate">Contabilidad</span></a><a class="flex-1 flex flex-col items-center justify-center h-full min-h-[44px] gap-0.5 text-on-surface-variant hover:text-on-surface transition-colors" data-path="usuarios-y-auditoria" href="#"><span class="material-symbols-outlined text-[24px]">manage_accounts</span><span class="font-label-sm text-label-sm truncate">Menú</span></a></div></nav></body></html>

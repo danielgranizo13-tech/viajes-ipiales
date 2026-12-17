@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+
+<html lang="es"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_dashboard" name="shell-type"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@500&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config={darkMode:"class",theme:{extend:{"colors":{"primary-container":"#0e1c2f","on-secondary-fixed":"#00174b","surface-variant":"#d3e4fe","secondary-fixed":"#dbe1ff","background":"#f8f9ff","on-tertiary-fixed":"#00164e","surface-container-low":"#eff4ff","on-surface-variant":"#44474c","on-tertiary":"#ffffff","surface-dim":"#cbdbf5","surface-tint":"#525f75","tertiary-container":"#00164e","tertiary":"#000000","on-primary-fixed-variant":"#3a475c","surface-container-lowest":"#ffffff","primary-fixed":"#d6e3fe","surface-container-high":"#dce9ff","outline-variant":"#c5c6cd","on-secondary-container":"#fefcff","on-background":"#0b1c30","secondary":"#0051d5","error-container":"#ffdad6","error":"#ba1a1a","surface-container":"#e5eeff","on-error-container":"#93000a","on-primary":"#ffffff","secondary-container":"#316bf3","inverse-primary":"#bac7e1","on-secondary":"#ffffff","on-primary-fixed":"#0e1c2f","inverse-surface":"#213145","on-surface":"#0b1c30","on-primary-container":"#77849c","inverse-on-surface":"#eaf1ff","surface":"#f8f9ff","surface-bright":"#f8f9ff","primary":"#000000","on-tertiary-container":"#6780d3","tertiary-fixed":"#dce1ff","surface-container-highest":"#d3e4fe","secondary-fixed-dim":"#b4c5ff","on-error":"#ffffff","outline":"#75777d","on-tertiary-fixed-variant":"#264191","on-secondary-fixed-variant":"#003ea8","tertiary-fixed-dim":"#b6c4ff","primary-fixed-dim":"#bac7e1"},"borderRadius":{"DEFAULT":"0.25rem","lg":"0.5rem","xl":"0.75rem","full":"9999px"},"spacing":{"space-2xl":"3rem","margin":"1rem","margin-desktop":"2rem","space-lg":"1.5rem","gutter":"1rem","space-xs":"0.25rem","space-sm":"0.5rem","space-xl":"2rem","space-md":"1rem","gutter-desktop":"1.5rem"},"fontFamily":{"headline-xl":["Inter"],"headline-xl-mobile":["Inter"],"headline-lg-mobile":["Inter"],"body-md":["Inter"],"body-lg":["Inter"],"label-sm":["Inter"],"title-md":["Inter"],"body-sm":["Inter"],"label-lg":["Inter"],"data-mono":["JetBrains Mono"],"title-sm":["Inter"],"headline-lg":["Inter"],"label-md":["Inter"]},"fontSize":{"headline-xl":["36px",{"lineHeight":"44px","letterSpacing":"-0.02em","fontWeight":"700"}],"headline-xl-mobile":["28px",{"lineHeight":"36px","letterSpacing":"-0.01em","fontWeight":"700"}],"headline-lg-mobile":["20px",{"lineHeight":"28px","fontWeight":"600"}],"body-md":["14px",{"lineHeight":"20px","fontWeight":"400"}],"body-lg":["16px",{"lineHeight":"24px","fontWeight":"400"}],"label-sm":["11px",{"lineHeight":"14px","letterSpacing":"0.04em","fontWeight":"700"}],"title-md":["18px",{"lineHeight":"24px","fontWeight":"600"}],"body-sm":["12px",{"lineHeight":"16px","fontWeight":"400"}],"label-lg":["14px",{"lineHeight":"20px","fontWeight":"500"}],"data-mono":["13px",{"lineHeight":"18px","fontWeight":"500"}],"title-sm":["16px",{"lineHeight":"22px","fontWeight":"600"}],"headline-lg":["24px",{"lineHeight":"32px","letterSpacing":"-0.01em","fontWeight":"600"}],"label-md":["12px",{"lineHeight":"16px","letterSpacing":"0.02em","fontWeight":"600"}]}}}}</script></head><body class="bg-surface font-body-md text-on-surface antialiased"><aside class="fixed left-0 top-0 h-full w-64 bg-surface-container-lowest shadow-[0_1px_8px_rgba(0,0,0,0.04)] z-40 flex flex-col justify-between"><div class="flex flex-col"><div class="h-16 px-space-md flex items-center gap-space-sm bg-surface-container-lowest"><div class="w-9 h-9 rounded-lg bg-secondary flex items-center justify-center text-on-secondary shadow-sm"><span class="material-symbols-outlined text-[20px]">local_shipping</span></div><div class="flex flex-col"><span class="font-title-sm text-title-sm text-on-surface tracking-tight leading-none">TransporteOps</span><span class="font-label-sm text-label-sm text-on-surface-variant font-data-mono uppercase tracking-wider mt-0.5">EC • PE Corredor</span></div></div><div class="px-space-md py-space-xs"><div class="bg-surface-container-low rounded-lg p-space-sm flex items-center justify-between"><div class="flex items-center gap-1.5"><span class="w-2 h-2 rounded-full bg-secondary"></span><span class="font-label-sm text-label-sm text-on-surface">Huaquillas • Tumbes</span></div><span class="font-label-sm text-label-sm text-secondary font-data-mono">ONLINE</span></div></div><nav class="flex flex-col gap-1 px-space-sm mt-space-sm overflow-y-auto" data-active-classes="bg-secondary text-on-secondary font-semibold shadow-sm"><a class="flex items-center gap-space-sm px-space-md py-2.5 rounded-lg text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-colors font-label-lg text-label-lg" data-path="inicio" href="#"><span class="material-symbols-outlined text-[20px]">home</span><span>Inicio</span></a><a class="flex items-center gap-space-sm px-space-md py-2.5 rounded-lg text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-colors font-label-lg text-label-lg" data-path="tablero-de-disponibilidad" href="#"><span class="material-symbols-outlined text-[20px]">grid_view</span><span>Tablero de disponibilidad</span></a><a class="flex items-center gap-space-sm px-space-md py-2.5 rounded-lg text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-colors font-label-lg text-label-lg" data-path="planificacion-de-viajes" href="#"><span class="material-symbols-outlined text-[20px]">route</span><span>Planificación de viajes</span></a><a class="flex items-center gap-space-sm px-space-md py-2.5 rounded-lg text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-colors font-label-lg text-label-lg" data-path="seguimiento-de-viajes" href="#"><span class="material-symbols-outlined text-[20px]">distance</span><span>Seguimiento de viajes</span></a><a class="flex items-center gap-space-sm px-space-md py-2.5 rounded-lg text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-colors font-label-lg text-label-lg" data-path="contabilidad" href="#"><span class="material-symbols-outlined text-[20px]">receipt_long</span><span>Contabilidad</span></a><a class="flex items-center gap-space-sm px-space-md py-2.5 rounded-lg text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-colors font-label-lg text-label-lg" data-path="maestros" href="#"><span class="material-symbols-outlined text-[20px]">database</span><span>Maestros</span></a><a class="flex items-center gap-space-sm px-space-md py-2.5 rounded-lg text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-colors font-label-lg text-label-lg" data-path="reportes" href="#"><span class="material-symbols-outlined text-[20px]">monitoring</span><span>Reportes</span></a><a class="flex items-center gap-space-sm px-space-md py-2.5 rounded-lg text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-colors font-label-lg text-label-lg" data-path="usuarios-y-auditoria" href="#"><span class="material-symbols-outlined text-[20px]">verified_user</span><span>Usuarios y auditoría</span></a></nav></div><div class="p-space-sm m-space-sm bg-surface-container-low rounded-lg flex items-center justify-between"><div class="flex flex-col"><span class="font-label-sm text-label-sm text-on-surface-variant">Soporte Operativo</span><span class="font-data-mono text-body-sm text-on-surface font-medium">+593 2 399 2200</span></div><span class="material-symbols-outlined text-secondary text-[20px]">support_agent</span></div></aside><div class="pl-64"><header class="fixed top-0 left-64 right-0 h-16 bg-surface-container-lowest/90 backdrop-blur-xl shadow-[0_1px_8px_rgba(0,0,0,0.04)] z-30 flex items-center justify-between px-space-margin-desktop"><div class="flex items-center gap-space-md flex-1 max-w-xl"><div class="relative w-full flex items-center"><span class="material-symbols-outlined absolute left-3 text-on-surface-variant text-[20px]">search</span><input class="w-full pl-10 pr-space-md py-2 rounded-lg bg-surface-container-low font-body-sm text-body-sm text-on-surface placeholder:text-on-surface-variant focus:outline-none focus:bg-surface-container-lowest" placeholder="Buscar manifiesto, placa (EC/PE), DNI/Cédula o contenedor..." type="text"/></div></div><div class="flex items-center gap-space-md"><div class="hidden xl:flex items-center gap-space-sm"><div class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-surface-container-low"><span class="w-2 h-2 rounded-full bg-secondary"></span><span class="font-label-sm text-label-sm text-on-surface font-data-mono">CEBAF Tumbes: NORMAL</span></div><div class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-surface-container-low"><span class="w-2 h-2 rounded-full bg-secondary"></span><span class="font-label-sm text-label-sm text-on-surface font-data-mono">SENAE Huaquillas: ACTIVO</span></div></div><div class="flex items-center gap-space-sm"><button class="w-9 h-9 rounded-lg bg-surface-container-low flex items-center justify-center text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-colors relative" title="Alertas operativas" type="button"><span class="material-symbols-outlined text-[20px]">notifications</span><span class="absolute top-1.5 right-1.5 w-2 h-2 bg-error rounded-full"></span></button><button class="w-9 h-9 rounded-lg bg-surface-container-low flex items-center justify-center text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-colors" title="Aduana e integraciones" type="button"><span class="material-symbols-outlined text-[20px]">cloud_sync</span></button></div><div class="flex items-center gap-space-sm pl-space-sm"><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div><div class="hidden sm:flex flex-col text-left"><span class="font-label-md text-label-md text-on-surface leading-tight">M. Andrade</span><span class="font-label-sm text-label-sm text-on-surface-variant font-data-mono">Despacho Int.</span></div></div></div></header><main class="w-full pt-16 bg-surface px-space-margin-desktop py-space-lg"><div class="flex flex-col w-full relative">
+<!-- Capa Base Contextual de Auditoría (Fondo Semitransparente con Telemetría Criptográfica) -->
+<div class="w-full flex flex-col gap-space-lg select-none pointer-events-none opacity-40 blur-[2px] filter">
+<!-- Header del Dashboard Subyacente -->
+<div class="flex items-center justify-between bg-surface-container-lowest p-space-lg rounded-xl shadow-sm">
+<div class="flex items-center gap-space-md">
+<div class="w-12 h-12 rounded-lg bg-surface-container-high flex items-center justify-center text-secondary">
+<span class="material-symbols-outlined text-[28px]">shield_lock</span>
+</div>
+<div class="flex flex-col">
+<div class="flex items-center gap-2">
+<span class="font-headline-lg text-headline-lg text-on-surface">Historial de Auditoría SHA-256</span>
+<span class="px-2 py-0.5 rounded-full bg-secondary-fixed text-on-secondary-fixed font-data-mono text-label-sm font-semibold">LEDGER ACTIVO</span>
+</div>
+<span class="font-body-sm text-body-sm text-on-surface-variant font-data-mono">Nodo CEBAF-HQ-01 | Consenso Binacional CAN v3.9 | Operador: Carlos Mendoza P. (EC-OPR-94021)</span>
+</div>
+</div>
+<div class="flex items-center gap-space-sm">
+<div class="bg-surface-container-low px-3 py-2 rounded-lg text-right">
+<span class="font-label-sm text-label-sm text-on-surface-variant block uppercase font-data-mono">Altura Actual Bloque</span>
+<span class="font-data-mono text-title-md font-bold text-on-surface">#849,208</span>
+</div>
+</div>
+</div>
+<!-- Lista simulada de eventos de ledger de fondo -->
+<div class="bg-surface-container-lowest rounded-xl shadow-sm p-space-md flex flex-col gap-2">
+<div class="flex items-center justify-between p-space-sm bg-surface-container rounded-lg">
+<span class="font-data-mono text-body-sm text-secondary font-semibold">Bloque #849204 · TX-849204-EC-PE-9041</span>
+<span class="font-body-sm text-body-sm text-on-surface">Modificación de estado aduanero — Viaje #VIA-2025-0892</span>
+<span class="font-data-mono text-label-sm text-on-surface-variant">e3b0c442...7852b81a</span>
+</div>
+<div class="flex items-center justify-between p-space-sm bg-surface-container-lowest rounded-lg">
+<span class="font-data-mono text-body-sm text-on-surface-variant">Bloque #849203 · TX-849203-EC-PE-8890</span>
+<span class="font-body-sm text-body-sm text-on-surface">Validación de Pesaje Ejes — Báscula Binacional Sur</span>
+<span class="font-data-mono text-label-sm text-on-surface-variant">7f83b165...82901924</span>
+</div>
+</div>
+</div>
+<!-- MODAL PRINCIPAL: Backdrop Oscuro & Ventana Flotante de Alta Fidelidad -->
+<div class="fixed inset-0 z-50 flex items-center justify-center p-space-md sm:p-space-lg bg-inverse-surface/65 backdrop-blur-md overflow-y-auto" id="crypto-modal">
+<div class="w-full max-w-6xl my-auto bg-surface-container-lowest rounded-xl shadow-2xl flex flex-col overflow-hidden max-h-[942px]">
+<!-- 1. Encabezado del Modal -->
+<div class="bg-surface-container-lowest p-space-lg flex flex-col gap-space-sm relative">
+<div class="flex items-start justify-between gap-space-md">
+<div class="flex flex-col gap-1.5">
+<div class="flex items-center gap-space-sm flex-wrap">
+<span class="w-8 h-8 rounded-lg bg-surface-container-high text-secondary flex items-center justify-center">
+<span class="material-symbols-outlined text-[20px]">verified</span>
+</span>
+<h2 class="font-title-md text-title-md text-on-surface tracking-tight">
+                Inspección Técnica de Bloque &amp; Certificado JSON
+              </h2>
+<span class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-surface-container-high text-on-surface-variant font-data-mono text-label-sm font-semibold">
+                Bloque #849204 • CAN Inmutable
+              </span>
+<span class="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full bg-secondary-fixed text-on-secondary-fixed font-data-mono text-label-sm font-semibold">
+<span class="material-symbols-outlined text-[14px]">check_circle</span>
+                Sello Válido Merkle Root
+              </span>
+</div>
+<div class="flex items-center gap-space-xs text-on-surface-variant font-data-mono text-body-sm flex-wrap">
+<span class="font-semibold text-secondary">ID Transacción:</span>
+<span>TX-849204-EC-PE-9041</span>
+<span class="text-outline">•</span>
+<span>Sellado el 18/05/2025 10:14:22 UTC-5 (Quito)</span>
+<span class="text-outline">•</span>
+<span class="text-on-surface">Canal SENAE: CEBAF Huaquillas</span>
+</div>
+</div>
+<button class="w-9 h-9 rounded-lg bg-surface-container-low hover:bg-surface-container text-on-surface-variant hover:text-on-surface flex items-center justify-center transition-colors" id="btn-close-modal" title="Cerrar modal" type="button">
+<span class="material-symbols-outlined text-[20px]">close</span>
+</button>
+</div>
+<!-- 2. Barra de Herramientas y Navegación Interna -->
+<div class="flex items-center justify-between mt-space-sm pt-space-xs flex-wrap gap-space-sm">
+<!-- Pestañas -->
+<div class="flex items-center gap-1 bg-surface-container-low p-1 rounded-lg">
+<button class="tab-btn px-3 py-1.5 rounded bg-surface-container-lowest text-on-surface font-label-md text-label-md shadow-sm transition-all flex items-center gap-1.5" type="button">
+<span class="material-symbols-outlined text-[16px] text-secondary">code</span>
+<span>Payload JSON Estructurado</span>
+</button>
+<button class="tab-btn px-3 py-1.5 rounded hover:bg-surface-container text-on-surface-variant font-label-md text-label-md transition-all flex items-center gap-1.5" type="button">
+<span class="material-symbols-outlined text-[16px]">key</span>
+<span>Detalle Criptográfico &amp; Firma PKI</span>
+</button>
+<button class="tab-btn px-3 py-1.5 rounded hover:bg-surface-container text-on-surface-variant font-label-md text-label-md transition-all flex items-center gap-1.5" type="button">
+<span class="material-symbols-outlined text-[16px]">account_tree</span>
+<span>Árbol Merkle &amp; Encadenamiento</span>
+</button>
+<button class="tab-btn px-3 py-1.5 rounded hover:bg-surface-container text-on-surface-variant font-label-md text-label-md transition-all flex items-center gap-1.5" type="button">
+<span class="material-symbols-outlined text-[16px]">gavel</span>
+<span>Validez Jurídica CAN</span>
+</button>
+</div>
+<!-- Acciones Rápidas -->
+<div class="flex items-center gap-2">
+<button class="px-3 py-1.5 rounded-lg bg-surface-container-low hover:bg-surface-container text-on-surface font-label-sm text-label-sm flex items-center gap-1.5 transition-colors" id="btn-copy-json" type="button">
+<span class="material-symbols-outlined text-[16px] text-secondary">content_copy</span>
+<span id="copy-text">Copiar JSON Completo</span>
+</button>
+<button class="px-3 py-1.5 rounded-lg bg-surface-container-low hover:bg-surface-container text-on-surface font-label-sm text-label-sm flex items-center gap-1.5 transition-colors" type="button">
+<span class="material-symbols-outlined text-[16px]">download</span>
+<span>Descargar .json</span>
+</button>
+<button class="px-3 py-1.5 rounded-lg bg-secondary text-on-secondary font-label-sm text-label-sm flex items-center gap-1.5 transition-colors shadow-sm hover:opacity-95" type="button">
+<span class="material-symbols-outlined text-[16px]">domain_verification</span>
+<span>Validar Hash en Nodo CAN</span>
+</button>
+</div>
+</div>
+</div>
+<!-- 3. Contenido Principal dividido en 2 columnas -->
+<div class="p-space-lg bg-surface-container-low overflow-y-auto flex-1 grid grid-cols-1 lg:grid-cols-12 gap-space-lg">
+<!-- Columna Izquierda (60%): Visor de Código JSON de Alta Fidelidad -->
+<div class="lg:col-span-7 flex flex-col bg-inverse-surface rounded-xl overflow-hidden shadow-md">
+<!-- Barra de título del visor -->
+<div class="bg-primary-container px-space-md py-2.5 flex items-center justify-between text-on-primary-container">
+<div class="flex items-center gap-2">
+<span class="w-3 h-3 rounded-full bg-error inline-block"></span>
+<span class="w-3 h-3 rounded-full bg-secondary inline-block"></span>
+<span class="w-3 h-3 rounded-full bg-surface-variant inline-block"></span>
+<span class="ml-2 font-data-mono text-label-sm text-inverse-on-surface">block-849204-audit-payload.json</span>
+</div>
+<div class="flex items-center gap-3">
+<span class="font-data-mono text-label-sm text-primary-fixed">RAW JSON v3.9</span>
+<span class="material-symbols-outlined text-[16px] text-primary-fixed">data_object</span>
+</div>
+</div>
+<!-- Ventana de Código con Syntax Highlighting -->
+<div class="p-space-md overflow-x-auto font-data-mono text-body-sm leading-relaxed text-inverse-on-surface bg-inverse-surface flex-1 select-text">
+<pre class="m-0 font-data-mono"><code>{
+  <span class="text-surface-variant font-semibold">"schema_version"</span>: <span class="text-primary-fixed">"v3.9-CAN-LOGISTICS"</span>,
+  <span class="text-surface-variant font-semibold">"block_height"</span>: <span class="text-secondary-fixed">849204</span>,
+  <span class="text-surface-variant font-semibold">"previous_block_hash"</span>: <span class="text-primary-fixed">"7f83b1657ff18392a104928f64299f2c810b429188201fa88290192418e"</span>,
+  <span class="text-surface-variant font-semibold">"current_block_hash"</span>: <span class="text-secondary-fixed-dim font-bold">"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b81a"</span>,
+  <span class="text-surface-variant font-semibold">"merkle_root"</span>: <span class="text-secondary-fixed-dim">"a4f89d31c0e25810293847561029384756102938475610293847561029384756"</span>,
+  <span class="text-surface-variant font-semibold">"timestamp_utc"</span>: <span class="text-primary-fixed">"2025-05-18T15:14:22.408Z"</span>,
+  <span class="text-surface-variant font-semibold">"local_time_quito"</span>: <span class="text-primary-fixed">"2025-05-18 10:14:22 UTC-5"</span>,
+  <span class="text-surface-variant font-semibold">"operator"</span>: {
+    <span class="text-surface-variant font-semibold">"user_id"</span>: <span class="text-primary-fixed">"USR-001"</span>,
+    <span class="text-surface-variant font-semibold">"name"</span>: <span class="text-primary-fixed">"Carlos Mendoza P."</span>,
+    <span class="text-surface-variant font-semibold">"role"</span>: <span class="text-primary-fixed">"Supervisor CAN Nivel 2"</span>,
+    <span class="text-surface-variant font-semibold">"license_id"</span>: <span class="text-primary-fixed">"EC-OPR-94021"</span>,
+    <span class="text-surface-variant font-semibold">"workstation_ip"</span>: <span class="text-primary-fixed">"190.152.44.12"</span>,
+    <span class="text-surface-variant font-semibold">"auth_method"</span>: <span class="text-primary-fixed">"WebAuthn / YubiKey 5C NFC (CAN-SEC-USB-09)"</span>
+  },
+  <span class="text-surface-variant font-semibold">"event"</span>: {
+    <span class="text-surface-variant font-semibold">"category"</span>: <span class="text-secondary-fixed">"CUSTOMS_DISPATCH_UPDATE"</span>,
+    <span class="text-surface-variant font-semibold">"action"</span>: <span class="text-error-container font-semibold">"RETENCION_ADUANERA_SENAE"</span>,
+    <span class="text-surface-variant font-semibold">"trip_id"</span>: <span class="text-primary-fixed">"VIA-2025-0892"</span>,
+    <span class="text-surface-variant font-semibold">"manifest_mic_dta"</span>: <span class="text-primary-fixed">"MIC-EC-PE-9041"</span>,
+    <span class="text-surface-variant font-semibold">"checkpoint"</span>: <span class="text-primary-fixed">"CEBAF Huaquillas (Frontera Sur)"</span>,
+    <span class="text-surface-variant font-semibold">"inspection_type"</span>: <span class="text-primary-fixed">"AFORO_FISICO_CANAL_ROJO"</span>,
+    <span class="text-surface-variant font-semibold">"reason"</span>: <span class="text-primary-fixed">"Inspección física canal rojo dispuesta por autoridad aduanera SENAE"</span>,
+    <span class="text-surface-variant font-semibold">"gps_coordinates"</span>: [<span class="text-secondary-fixed">-3.478</span>, <span class="text-secondary-fixed">-80.229</span>]
+  },
+  <span class="text-surface-variant font-semibold">"crypto_signature"</span>: {
+    <span class="text-surface-variant font-semibold">"algorithm"</span>: <span class="text-primary-fixed">"Ed25519-SHA256"</span>,
+    <span class="text-surface-variant font-semibold">"tsa_timestamp_token"</span>: <span class="text-primary-fixed">"RFC3161-COMPLIANT-BCE-TSA-092"</span>,
+    <span class="text-surface-variant font-semibold">"public_key_fingerprint"</span>: <span class="text-primary-fixed">"SHA256:d8a9f...4e1b"</span>,
+    <span class="text-surface-variant font-semibold">"signature_value"</span>: <span class="text-primary-fixed">"3a01f89bc442...9921bdfc08129034aa10"</span>
+  }
+}</code></pre>
+</div>
+<!-- Barra de Estado del Editor al pie -->
+<div class="bg-primary-container px-space-md py-2 flex items-center justify-between text-on-primary-container font-data-mono text-label-sm">
+<div class="flex items-center gap-space-md">
+<span class="inline-flex items-center gap-1">
+<span class="w-1.5 h-1.5 rounded-full bg-secondary"></span>
+                UTF-8
+              </span>
+<span>JSON Formatted</span>
+<span>1.42 KB</span>
+</div>
+<div class="flex items-center gap-space-sm text-primary-fixed">
+<span>38 líneas</span>
+<span class="material-symbols-outlined text-[16px]">terminal</span>
+</div>
+</div>
+</div>
+<!-- Columna Derecha (40%): Ficha de Verificación Criptográfica y Metadatos -->
+<div class="lg:col-span-5 flex flex-col gap-space-md">
+<!-- Tarjeta 1: Estado de Encadenamiento Inmutable -->
+<div class="bg-surface-container-lowest p-space-md rounded-xl shadow-sm flex flex-col gap-space-sm">
+<div class="flex items-center justify-between">
+<span class="font-title-sm text-title-sm text-on-surface flex items-center gap-2">
+<span class="material-symbols-outlined text-secondary text-[20px]">link</span>
+                Encadenamiento Inmutable
+              </span>
+<span class="px-2 py-0.5 rounded-full bg-surface-container-high text-on-surface font-data-mono text-label-sm">
+                Consenso 5/5
+              </span>
+</div>
+<div class="flex flex-col gap-2 font-data-mono text-body-sm mt-1">
+<!-- Bloque Padre -->
+<div class="p-2.5 rounded-lg bg-surface-container-low flex items-center justify-between">
+<div class="flex flex-col">
+<span class="text-label-sm text-on-surface-variant">Bloque Padre</span>
+<span class="font-semibold text-on-surface">#849203</span>
+</div>
+<div class="flex items-center gap-1 text-secondary text-label-sm font-semibold">
+<span class="material-symbols-outlined text-[16px]">check_circle</span>
+<span>Enlace verificado</span>
+</div>
+</div>
+<!-- Bloque Actual (Destacado) -->
+<div class="p-2.5 rounded-lg bg-surface-container-high flex items-center justify-between">
+<div class="flex flex-col">
+<span class="text-label-sm text-secondary font-bold">Bloque Actual Inspeccionado</span>
+<span class="font-bold text-on-surface">#849204 (TX Actual)</span>
+</div>
+<div class="flex items-center gap-1 text-secondary text-label-sm font-semibold">
+<span class="material-symbols-outlined text-[16px]">lock</span>
+<span>Sellado sin alteración</span>
+</div>
+</div>
+<!-- Siguiente Bloque -->
+<div class="p-2.5 rounded-lg bg-surface-container-low flex items-center justify-between">
+<div class="flex flex-col">
+<span class="text-label-sm text-on-surface-variant">Siguiente Bloque</span>
+<span class="font-semibold text-on-surface">#849205</span>
+</div>
+<div class="flex items-center gap-1 text-secondary text-label-sm font-semibold">
+<span class="material-symbols-outlined text-[16px]">check_circle</span>
+<span>Encadenado ✓</span>
+</div>
+</div>
+</div>
+<div class="p-2 bg-surface-container-low rounded-lg mt-1 flex items-center justify-between text-on-surface-variant text-label-sm font-data-mono">
+<span>Distancia del génesis: 849,204</span>
+<span>Confirmaciones: 4</span>
+</div>
+</div>
+<!-- Tarjeta 2: Firma Digital y Certificado PKI -->
+<div class="bg-surface-container-lowest p-space-md rounded-xl shadow-sm flex flex-col gap-space-sm">
+<div class="flex items-center justify-between">
+<span class="font-title-sm text-title-sm text-on-surface flex items-center gap-2">
+<span class="material-symbols-outlined text-secondary text-[20px]">badge</span>
+                Firma Digital &amp; Certificado PKI
+              </span>
+<span class="px-2 py-0.5 rounded-full bg-secondary-fixed text-on-secondary-fixed font-data-mono text-label-sm">
+                FIDO2 HW
+              </span>
+</div>
+<div class="grid grid-cols-1 gap-2.5 text-body-sm">
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase font-data-mono">Autoridad Certificadora (CA)</span>
+<span class="font-medium text-on-surface">Banco Central del Ecuador (BCE) / Convenio SUNAT Perú</span>
+</div>
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase font-data-mono">Estándar de Certificado</span>
+<div class="flex items-center gap-2">
+<span class="font-medium text-on-surface">X.509 v3 con Token Hardware NFC</span>
+<span class="text-secondary font-data-mono text-label-sm">SHA-256</span>
+</div>
+</div>
+<div class="flex items-center justify-between p-2 rounded-lg bg-surface-container-low">
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase font-data-mono">Estado Revocación OCSP</span>
+<span class="text-on-surface font-semibold flex items-center gap-1">
+<span class="w-2 h-2 rounded-full bg-secondary inline-block"></span>
+                    Activo y Válido (Consulta en 14ms)
+                  </span>
+</div>
+<span class="material-symbols-outlined text-secondary text-[20px]">bolt</span>
+</div>
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase font-data-mono">Estampado de Tiempo (TSA)</span>
+<div class="flex items-center justify-between bg-surface-container-low px-2 py-1.5 rounded-lg font-data-mono text-label-sm">
+<span class="text-on-surface">RFC 3161 • BCE-TSA-092</span>
+<span class="text-secondary font-semibold">VERIFICADO</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Tarjeta 3: Marco Probatorio y No Repudio -->
+<div class="bg-surface-container-lowest p-space-md rounded-xl shadow-sm flex flex-col gap-space-xs">
+<span class="font-title-sm text-title-sm text-on-surface flex items-center gap-2">
+<span class="material-symbols-outlined text-secondary text-[20px]">policy</span>
+              Marco Probatorio y No Repudio
+            </span>
+<p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed mt-1">
+              Registro inalterable con validez jurídica plena ante <strong class="text-on-surface">SENAE (Ecuador)</strong> y <strong class="text-on-surface">SUNAT (Perú)</strong>, admitido como prueba pericial documental binacional.
+            </p>
+<div class="flex items-center gap-2 mt-2 pt-2 bg-surface-container-low p-2 rounded-lg">
+<span class="material-symbols-outlined text-secondary text-[18px]">verified_user</span>
+<span class="font-label-sm text-label-sm text-on-surface font-data-mono">
+                Decisión 399 &amp; 837 de la Comunidad Andina (CAN)
+              </span>
+</div>
+</div>
+</div>
+</div>
+<!-- 4. Pie del Modal (Footer de Acciones) -->
+<div class="bg-surface-container-lowest px-space-lg py-space-md flex flex-col sm:flex-row items-center justify-between gap-space-md">
+<!-- Aviso Legal a la Izquierda -->
+<div class="flex items-center gap-2 text-on-surface-variant text-body-sm">
+<span class="material-symbols-outlined text-secondary text-[18px]">security</span>
+<span class="font-body-sm text-body-sm">
+            Este certificado garantiza que el registro <strong class="text-on-surface">no ha sido alterado</strong> desde su emisión original.
+          </span>
+</div>
+<!-- Botones de Acción a la Derecha -->
+<div class="flex items-center gap-space-sm w-full sm:w-auto justify-end">
+<button class="px-4 py-2 rounded-lg bg-surface-container-low hover:bg-surface-container text-on-surface font-label-md text-label-md transition-colors min-h-[44px]" id="btn-close-footer" type="button">
+            Cerrar
+          </button>
+<button class="px-4 py-2 rounded-lg bg-surface-container-low hover:bg-surface-container text-on-surface font-label-md text-label-md flex items-center gap-2 transition-colors min-h-[44px]" type="button">
+<span class="material-symbols-outlined text-[18px] text-secondary">picture_as_pdf</span>
+<span>Descargar Certificado Firmado (PDF)</span>
+</button>
+<button class="px-4 py-2 rounded-lg bg-secondary hover:opacity-95 text-on-secondary font-label-md text-label-md flex items-center gap-2 transition-all min-h-[44px] shadow-sm" id="btn-verify-central" type="button">
+<span class="material-symbols-outlined text-[18px]">autorenew</span>
+<span>Re-verificar Integridad en Nodo Central</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+</div>
+<script>
+  // Control de interacción ligera de las pestañas
+  const tabButtons = document.querySelectorAll('.tab-btn');
+  tabButtons.forEach(btn => {
+    btn.addEventListener('click', () => {
+      tabButtons.forEach(b => {
+        b.classList.remove('bg-surface-container-lowest', 'text-on-surface', 'shadow-sm');
+        b.classList.add('text-on-surface-variant');
+      });
+      btn.classList.add('bg-surface-container-lowest', 'text-on-surface', 'shadow-sm');
+      btn.classList.remove('text-on-surface-variant');
+    });
+  });
+
+  // Botón Copiar JSON
+  const copyBtn = document.getElementById('btn-copy-json');
+  const copyText = document.getElementById('copy-text');
+  if (copyBtn && copyText) {
+    copyBtn.addEventListener('click', () => {
+      const jsonContent = document.querySelector('pre code').innerText;
+      navigator.clipboard.writeText(jsonContent).then(() => {
+        const original = copyText.innerText;
+        copyText.innerText = '¡Copiado al Portapapeles!';
+        setTimeout(() => {
+          copyText.innerText = original;
+        }, 2200);
+      });
+    });
+  }
+
+  // Microinteracción Re-verificar Nodo Central
+  const verifyBtn = document.getElementById('btn-verify-central');
+  if (verifyBtn) {
+    verifyBtn.addEventListener('click', () => {
+      const originalText = verifyBtn.innerHTML;
+      verifyBtn.innerHTML = '<span class="material-symbols-outlined text-[18px] animate-spin">refresh</span><span>Consultando Nodos CAN...</span>';
+      setTimeout(() => {
+        verifyBtn.innerHTML = '<span class="material-symbols-outlined text-[18px]">task_alt</span><span>100% Verificado (5/5 Nodos)</span>';
+        setTimeout(() => {
+          verifyBtn.innerHTML = originalText;
+        }, 2600);
+      }, 1200);
+    });
+  }
+
+  // Cierre de Modal Simulado
+  const modal = document.getElementById('crypto-modal');
+  const closeBtn = document.getElementById('btn-close-modal');
+  const closeFooterBtn = document.getElementById('btn-close-footer');
+
+  function closeModal() {
+    if (modal) {
+      modal.classList.add('opacity-0', 'pointer-events-none', 'transition-opacity', 'duration-200');
+      setTimeout(() => {
+        modal.style.display = 'none';
+      }, 200);
+    }
+  }
+
+  if (closeBtn) closeBtn.addEventListener('click', closeModal);
+  if (closeFooterBtn) closeFooterBtn.addEventListener('click', closeModal);
+</script></main></div><div class="hidden fixed inset-0 z-50 bg-inverse-surface/50 backdrop-blur-sm flex items-center justify-center p-space-md" id="global-modal-overlay"><div class="w-full max-w-2xl bg-surface-container-lowest rounded-xl shadow-2xl p-space-lg"><div class="flex items-center justify-between pb-space-sm"><h3 class="font-title-md text-title-md text-on-surface">Detalle Operativo</h3><button class="text-on-surface-variant hover:text-on-surface p-1" type="button"><span class="material-symbols-outlined">close</span></button></div><div class="py-space-md font-body-md text-body-md text-on-surface-variant" id="modal-dynamic-content">Cargando detalles de inspección y aduana binacional...</div></div></div></body></html>

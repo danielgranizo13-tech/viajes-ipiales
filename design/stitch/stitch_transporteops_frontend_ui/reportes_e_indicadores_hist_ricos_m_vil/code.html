@@ -1,0 +1,400 @@
+<!DOCTYPE html>
+
+<html class="h-full" lang="es"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" name="viewport"/><meta content="mobile_tab" name="shell-type"/><title>TransporteOps</title><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@500;600&amp;display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { colors: { "on-primary-container": "#77849c", "background": "#f8f9ff", "surface-dim": "#cbdbf5", "surface": "#f8f9ff", "on-surface-variant": "#44474c", "outline-variant": "#c5c6cd", "primary": "#000000", "inverse-on-surface": "#eaf1ff", "primary-fixed-dim": "#bac7e1", "tertiary-container": "#00164e", "surface-bright": "#f8f9ff", "surface-variant": "#d3e4fe", "surface-tint": "#525f75", "on-background": "#0b1c30", "on-secondary-fixed": "#00174b", "primary-fixed": "#d6e3fe", "error-container": "#ffdad6", "surface-container-low": "#eff4ff", "on-secondary": "#ffffff", "on-secondary-fixed-variant": "#003ea8", "on-tertiary-container": "#6780d3", "error": "#ba1a1a", "on-tertiary-fixed-variant": "#264191", "on-primary-fixed-variant": "#3a475c", "secondary-fixed": "#dbe1ff", "on-tertiary-fixed": "#00164e", "on-error": "#ffffff", "on-primary": "#ffffff", "tertiary-fixed": "#dce1ff", "inverse-primary": "#bac7e1", "secondary-fixed-dim": "#b4c5ff", "on-primary-fixed": "#0e1c2f", "on-tertiary": "#ffffff", "outline": "#75777d", "surface-container": "#e5eeff", "surface-container-high": "#dce9ff", "tertiary": "#000000", "on-error-container": "#93000a", "secondary": "#0051d5", "on-surface": "#0b1c30", "surface-container-highest": "#d3e4fe", "secondary-container": "#316bf3", "tertiary-fixed-dim": "#b6c4ff", "primary-container": "#0e1c2f", "on-secondary-container": "#fefcff", "inverse-surface": "#213145", "surface-container-lowest": "#ffffff" }, borderRadius: { "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px" }, spacing: { "space-xl": "2rem", "space-md": "1rem", "margin": "1rem", "gutter": "1rem", "space-sm": "0.5rem", "space-lg": "1.5rem", "space-2xl": "3rem", "gutter-desktop": "1.5rem", "margin-desktop": "2rem", "space-xs": "0.25rem" }, fontFamily: { "headline-lg": ["Inter"], "data-mono": ["JetBrains Mono"], "label-sm": ["Inter"], "headline-xl": ["Inter"], "body-md": ["Inter"], "label-lg": ["Inter"], "title-md": ["Inter"], "title-sm": ["Inter"], "headline-xl-mobile": ["Inter"], "body-sm": ["Inter"], "headline-lg-mobile": ["Inter"], "body-lg": ["Inter"], "label-md": ["Inter"] }, fontSize: { "headline-lg": ["24px", { lineHeight: "32px", letterSpacing: "-0.01em", fontWeight: "600" }], "data-mono": ["13px", { lineHeight: "18px", fontWeight: "500" }], "label-sm": ["11px", { lineHeight: "14px", letterSpacing: "0.04em", fontWeight: "700" }], "headline-xl": ["36px", { lineHeight: "44px", letterSpacing: "-0.02em", fontWeight: "700" }], "body-md": ["14px", { lineHeight: "20px", fontWeight: "400" }], "label-lg": ["14px", { lineHeight: "20px", fontWeight: "500" }], "title-md": ["18px", { lineHeight: "24px", fontWeight: "600" }], "title-sm": ["16px", { lineHeight: "22px", fontWeight: "600" }], "headline-xl-mobile": ["28px", { lineHeight: "36px", letterSpacing: "-0.01em", fontWeight: "700" }], "body-sm": ["12px", { lineHeight: "16px", fontWeight: "400" }], "headline-lg-mobile": ["20px", { lineHeight: "28px", fontWeight: "600" }], "body-lg": ["16px", { lineHeight: "24px", fontWeight: "400" }], "label-md": ["12px", { lineHeight: "16px", letterSpacing: "0.02em", fontWeight: "600" }] } } } };</script><style>@layer base{html,body{width:100%;min-height:100%;margin:0;padding:0;}body{-webkit-tap-highlight-color:transparent;overscroll-behavior-y:none;}.pb-safe{padding-bottom:env(safe-area-inset-bottom,0px);}.pt-safe{padding-top:env(safe-area-inset-top,0px);}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head><body class="bg-surface font-body-md text-on-surface min-h-screen flex flex-col antialiased selection:bg-secondary-fixed"><header class="fixed top-0 w-full z-50 bg-surface/90 backdrop-blur-xl shadow-[0_1px_8px_rgba(0,0,0,0.04)] pt-safe"><div class="h-14 px-margin flex items-center justify-between gap-space-sm"><div class="flex items-center gap-space-sm min-w-0"><div class="flex items-center justify-center w-8 h-8 rounded-lg bg-secondary text-on-secondary shrink-0 shadow-[0_1px_4px_rgba(0,81,213,0.3)]"><span class="material-symbols-outlined text-[20px]">local_shipping</span></div><div class="flex flex-col min-w-0"><div class="flex items-center gap-space-xs"><span class="font-title-sm text-title-sm text-on-surface tracking-tight truncate">TransporteOps</span></div><div class="flex items-center gap-1"><span class="w-1.5 h-1.5 rounded-full bg-[#15803D] animate-pulse"></span><span class="font-label-sm text-label-sm uppercase tracking-wider text-on-surface-variant">EC-PE EN LÍNEA</span></div></div></div><div class="flex items-center gap-space-xs shrink-0"><button aria-label="Notificaciones y alertas de despacho" class="relative w-11 h-11 flex items-center justify-center rounded-lg text-on-surface hover:bg-surface-container active:bg-surface-container-high transition-colors" type="button"><span class="material-symbols-outlined text-[22px]">notifications</span><span class="absolute top-2 right-2 w-2.5 h-2.5 bg-error rounded-full ring-2 ring-surface"></span></button><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center shrink-0"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></div></header><main class="flex-1 flex flex-col relative w-full px-margin pt-14 pb-24 bg-surface"><div class="flex flex-col w-full pb-6 space-y-4">
+<!-- Screen Header & Fast Export -->
+<div class="flex items-center justify-between pt-1">
+<div class="flex flex-col min-w-0">
+<span class="font-headline-lg-mobile text-headline-lg-mobile text-on-surface tracking-tight truncate">Reportes &amp; KPIs</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant flex items-center gap-1.5 mt-0.5">
+<span class="material-symbols-outlined text-[14px] text-secondary">analytics</span>
+        Monitoreo Binacional EC · PE · CO
+      </span>
+</div>
+<button aria-label="Exportar Resumen" class="h-10 px-3.5 rounded-lg bg-surface-container-high hover:bg-surface-variant active:scale-95 text-on-surface font-label-md text-label-md flex items-center gap-1.5 transition-all shadow-sm" id="btn-export-quick" type="button">
+<span class="material-symbols-outlined text-[18px] text-secondary">file_download</span>
+<span>Exportar</span>
+</button>
+</div>
+<!-- Period Filters (Touch friendly horizontal pills) -->
+<div class="overflow-x-auto no-scrollbar -mx-margin px-margin py-0.5">
+<div aria-label="Filtro de periodo" class="flex items-center gap-2 min-w-max" role="tablist">
+<button aria-selected="false" class="period-pill h-9 px-4 rounded-full bg-surface-container text-on-surface-variant font-label-md text-label-md transition-all active:scale-95 hover:bg-surface-container-high" role="tab" type="button">
+        Mes Actual
+      </button>
+<button aria-selected="true" class="period-pill h-9 px-4 rounded-full bg-primary text-on-primary font-label-md text-label-md transition-all shadow-sm shadow-primary/20" role="tab" type="button">
+        Último Trimestre
+      </button>
+<button aria-selected="false" class="period-pill h-9 px-4 rounded-full bg-surface-container text-on-surface-variant font-label-md text-label-md transition-all active:scale-95 hover:bg-surface-container-high" role="tab" type="button">
+        Año 2025
+      </button>
+<button aria-selected="false" class="period-pill h-9 px-3 rounded-full bg-surface-container text-on-surface-variant font-label-md text-label-md flex items-center gap-1 transition-all active:scale-95 hover:bg-surface-container-high" role="tab" type="button">
+<span class="material-symbols-outlined text-[16px]">calendar_today</span>
+<span>Personalizado</span>
+</button>
+</div>
+</div>
+<!-- 2x2 Tactical Operational KPI Grid -->
+<div class="grid grid-cols-2 gap-2.5">
+<!-- Card 1: Total Despachos -->
+<div class="bg-surface-container-lowest rounded-xl p-3.5 shadow-sm flex flex-col justify-between">
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-on-surface-variant">Despachos</span>
+<div class="w-7 h-7 rounded-lg bg-surface-container-low flex items-center justify-center text-secondary">
+<span class="material-symbols-outlined text-[16px]">local_shipping</span>
+</div>
+</div>
+<div class="mt-2">
+<div class="font-headline-lg-mobile text-headline-lg-mobile text-on-surface font-bold tracking-tight">486</div>
+<div class="mt-1 flex items-center gap-1">
+<span class="inline-flex items-center text-[11px] font-semibold text-[#15803D] bg-surface-container-low px-1.5 py-0.5 rounded">
+<span class="material-symbols-outlined text-[13px]">arrow_upward</span>14%
+          </span>
+<span class="font-body-sm text-[10px] text-on-surface-variant leading-tight truncate">vs Q anterior</span>
+</div>
+</div>
+</div>
+<!-- Card 2: SLA On-Time -->
+<div class="bg-surface-container-lowest rounded-xl p-3.5 shadow-sm flex flex-col justify-between">
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-on-surface-variant">On-Time SLA</span>
+<div class="w-7 h-7 rounded-lg bg-surface-container-low flex items-center justify-center text-secondary">
+<span class="material-symbols-outlined text-[16px]">verified</span>
+</div>
+</div>
+<div class="mt-2">
+<div class="font-headline-lg-mobile text-headline-lg-mobile text-on-surface font-bold tracking-tight">91.8%</div>
+<div class="mt-1 flex items-center gap-1">
+<span class="w-1.5 h-1.5 rounded-full bg-[#15803D]"></span>
+<span class="font-body-sm text-[11px] text-on-surface-variant truncate">Meta CAN: 90.0%</span>
+</div>
+</div>
+</div>
+<!-- Card 3: Tiempo Medio Aduana -->
+<div class="bg-surface-container-lowest rounded-xl p-3.5 shadow-sm flex flex-col justify-between">
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-on-surface-variant">T. Aduanas</span>
+<div class="w-7 h-7 rounded-lg bg-surface-container-low flex items-center justify-center text-error">
+<span class="material-symbols-outlined text-[16px]">timelapse</span>
+</div>
+</div>
+<div class="mt-2">
+<div class="font-headline-lg-mobile text-headline-lg-mobile text-on-surface font-bold tracking-tight">5h 42m</div>
+<div class="mt-1 font-data-mono text-[10px] text-on-surface-variant tracking-tight truncate">
+          Rum 6.2h · CEBAF 2.1h
+        </div>
+</div>
+</div>
+<!-- Card 4: Margen Operativo -->
+<div class="bg-surface-container-lowest rounded-xl p-3.5 shadow-sm flex flex-col justify-between">
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-on-surface-variant">Margen Op.</span>
+<div class="w-7 h-7 rounded-lg bg-surface-container-low flex items-center justify-center text-secondary">
+<span class="material-symbols-outlined text-[16px]">trending_up</span>
+</div>
+</div>
+<div class="mt-2">
+<div class="font-headline-lg-mobile text-headline-lg-mobile text-on-surface font-bold tracking-tight">16.4%</div>
+<div class="mt-1 font-data-mono text-[11px] text-on-surface-variant tracking-tight truncate">
+          $227.2k USD acum.
+        </div>
+</div>
+</div>
+</div>
+<!-- Operational Focus: Border Control Points & Bottlenecks -->
+<div class="bg-surface-container-lowest rounded-xl p-4 shadow-sm space-y-3.5">
+<div class="flex items-start justify-between">
+<div class="flex flex-col">
+<div class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-[18px] text-error">warning</span>
+<span class="font-title-sm text-title-sm text-on-surface">Cuellos de Botella en Frontera</span>
+</div>
+<span class="font-body-sm text-body-sm text-on-surface-variant mt-0.5">Tiempo medio de retención aduanera</span>
+</div>
+<span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full text-label-sm font-label-sm bg-surface-container-high text-on-surface-variant">
+        Auditado Q3
+      </span>
+</div>
+<!-- Progress Bars for Critical Crossings -->
+<div class="space-y-3 pt-1">
+<!-- Crossing 1: Rumichaca -->
+<div class="space-y-1.5">
+<div class="flex items-center justify-between font-label-md text-label-md">
+<span class="text-on-surface font-semibold flex items-center gap-1">
+<span class="w-2 h-2 rounded-full bg-error"></span>
+            Paso Rumichaca (EC ⇄ CO)
+          </span>
+<span class="font-data-mono text-error font-bold">6h 15m</span>
+</div>
+<div class="h-2 w-full rounded-full bg-surface-container-high overflow-hidden">
+<div class="h-full rounded-full bg-error transition-all" style="width: 82%;"></div>
+</div>
+<div class="flex items-center justify-between text-[11px] text-on-surface-variant">
+<span>Aforo físico intensivo SENAE</span>
+<span class="text-error font-medium">+1h 45m vs norma CAN</span>
+</div>
+</div>
+<!-- Crossing 2: CEBAF Huaquillas -->
+<div class="space-y-1.5">
+<div class="flex items-center justify-between font-label-md text-label-md">
+<span class="text-on-surface font-semibold flex items-center gap-1">
+<span class="w-2 h-2 rounded-full bg-[#15803D]"></span>
+            CEBAF Huaquillas (EC ⇄ PE)
+          </span>
+<span class="font-data-mono text-[#15803D] font-bold">2h 10m</span>
+</div>
+<div class="h-2 w-full rounded-full bg-surface-container-high overflow-hidden">
+<div class="h-full rounded-full bg-[#15803D] transition-all" style="width: 28%;"></div>
+</div>
+<div class="flex items-center justify-between text-[11px] text-on-surface-variant">
+<span>Ventanilla única SUNAT-SENAE</span>
+<span class="text-[#15803D] font-medium">En rango meta</span>
+</div>
+</div>
+</div>
+<!-- Delay Causes Chips -->
+<div class="pt-2">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-on-surface-variant block mb-2">
+        Factores de demora declarados
+      </span>
+<div class="flex flex-wrap gap-1.5">
+<span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-lg bg-error-container/60 text-on-surface font-label-sm text-[11px]">
+<span class="font-data-mono font-bold text-error">52%</span> Aforo Físico
+        </span>
+<span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-lg bg-surface-container text-on-surface font-label-sm text-[11px]">
+<span class="font-data-mono font-bold text-on-surface">28%</span> Trámite Migratorio
+        </span>
+<span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-lg bg-surface-container text-on-surface font-label-sm text-[11px]">
+<span class="font-data-mono font-bold text-on-surface">12%</span> Agrocalidad
+        </span>
+<span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-lg bg-surface-container text-on-surface font-label-sm text-[11px]">
+<span class="font-data-mono font-bold text-on-surface">8%</span> Congestión
+        </span>
+</div>
+</div>
+</div>
+<!-- Corridor Performance (Interactive Accordion-like Cards) -->
+<div class="space-y-2.5">
+<div class="flex items-center justify-between px-0.5">
+<div class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-[20px] text-secondary">alt_route</span>
+<span class="font-title-sm text-title-sm text-on-surface">Rendimiento por Corredor</span>
+</div>
+<span class="font-label-sm text-label-sm text-secondary font-semibold">3 activos</span>
+</div>
+<!-- Corredor Norte -->
+<div class="bg-surface-container-lowest rounded-xl p-3.5 shadow-sm space-y-3">
+<div class="flex items-start justify-between">
+<div class="flex flex-col min-w-0">
+<div class="flex items-center gap-1.5">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-secondary font-bold">Corredor Norte</span>
+<span class="w-1 h-1 rounded-full bg-outline-variant"></span>
+<span class="font-label-sm text-label-sm text-on-surface-variant font-data-mono">184 viajes</span>
+</div>
+<div class="font-title-sm text-title-sm text-on-surface font-semibold truncate mt-0.5">
+            Quito [EC] ⇄ Ipiales [CO]
+          </div>
+</div>
+<span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full text-xs font-semibold bg-[#FEF3C7] text-[#B45309]">
+<span class="material-symbols-outlined text-[13px]">schedule</span> 89.4%
+        </span>
+</div>
+<div class="grid grid-cols-2 gap-2 bg-surface-container-low/80 rounded-lg p-2.5">
+<div>
+<span class="font-label-sm text-[11px] text-on-surface-variant block">Flete Promedio</span>
+<span class="font-data-mono font-bold text-on-surface text-[14px]">$2,850 USD</span>
+</div>
+<div>
+<span class="font-label-sm text-[11px] text-on-surface-variant block">Margen Promedio</span>
+<span class="font-data-mono font-bold text-on-surface text-[14px]">17.2%</span>
+</div>
+</div>
+<div class="flex items-center justify-between pt-0.5">
+<span class="font-body-sm text-[12px] text-error flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px]">info</span>
+          19 viajes con demora aduanera
+        </span>
+<button class="h-8 px-2.5 rounded-lg bg-surface-container hover:bg-surface-container-high active:scale-95 text-on-surface font-label-sm text-label-sm flex items-center gap-1 transition-all" type="button">
+<span>Ver retrasos</span>
+<span class="material-symbols-outlined text-[14px]">chevron_right</span>
+</button>
+</div>
+</div>
+<!-- Corredor Sur -->
+<div class="bg-surface-container-lowest rounded-xl p-3.5 shadow-sm space-y-3">
+<div class="flex items-start justify-between">
+<div class="flex flex-col min-w-0">
+<div class="flex items-center gap-1.5">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-secondary font-bold">Corredor Sur</span>
+<span class="w-1 h-1 rounded-full bg-outline-variant"></span>
+<span class="font-label-sm text-label-sm text-on-surface-variant font-data-mono">142 viajes</span>
+</div>
+<div class="font-title-sm text-title-sm text-on-surface font-semibold truncate mt-0.5">
+            Huaquillas [EC] ⇄ Lima [PE]
+          </div>
+</div>
+<span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full text-xs font-semibold bg-[#DCFCE7] text-[#15803D]">
+<span class="material-symbols-outlined text-[13px]">check_circle</span> 94.1%
+        </span>
+</div>
+<div class="grid grid-cols-2 gap-2 bg-surface-container-low/80 rounded-lg p-2.5">
+<div>
+<span class="font-label-sm text-[11px] text-on-surface-variant block">Flete Promedio</span>
+<span class="font-data-mono font-bold text-on-surface text-[14px]">$3,450 USD</span>
+</div>
+<div>
+<span class="font-label-sm text-[11px] text-on-surface-variant block">Margen Promedio</span>
+<span class="font-data-mono font-bold text-on-surface text-[14px]">15.8%</span>
+</div>
+</div>
+</div>
+<!-- Corredor Costa -->
+<div class="bg-surface-container-lowest rounded-xl p-3.5 shadow-sm space-y-3">
+<div class="flex items-start justify-between">
+<div class="flex flex-col min-w-0">
+<div class="flex items-center gap-1.5">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-secondary font-bold">Corredor Costa</span>
+<span class="w-1 h-1 rounded-full bg-outline-variant"></span>
+<span class="font-label-sm text-label-sm text-on-surface-variant font-data-mono">98 viajes</span>
+</div>
+<div class="font-title-sm text-title-sm text-on-surface font-semibold truncate mt-0.5">
+            Guayaquil [EC] ⇄ Chiclayo [PE]
+          </div>
+</div>
+<span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full text-xs font-semibold bg-[#DCFCE7] text-[#15803D]">
+<span class="material-symbols-outlined text-[13px]">check_circle</span> 93.5%
+        </span>
+</div>
+<div class="grid grid-cols-2 gap-2 bg-surface-container-low/80 rounded-lg p-2.5">
+<div>
+<span class="font-label-sm text-[11px] text-on-surface-variant block">Flete Promedio</span>
+<span class="font-data-mono font-bold text-on-surface text-[14px]">$2,320 USD</span>
+</div>
+<div>
+<span class="font-label-sm text-[11px] text-on-surface-variant block">Margen Promedio</span>
+<span class="font-data-mono font-bold text-on-surface text-[14px]">18.0%</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Operational Leadership Podium (Top Carriers & Best Driver) -->
+<div class="bg-surface-container-lowest rounded-xl p-4 shadow-sm space-y-3.5">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-[20px] text-secondary">military_tech</span>
+<span class="font-title-sm text-title-sm text-on-surface">Cuadro de Honor Q3</span>
+</div>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Flota &amp; Operadores</span>
+</div>
+<!-- Top Carriers List -->
+<div class="space-y-2">
+<!-- 1st Place Carrier -->
+<div class="flex items-center justify-between p-2.5 rounded-xl bg-surface-container-low">
+<div class="flex items-center gap-2.5 min-w-0">
+<div class="w-8 h-8 rounded-full bg-[#FEF3C7] text-[#B45309] font-bold text-label-md flex items-center justify-center shrink-0 shadow-sm">
+            1º
+          </div>
+<div class="flex flex-col min-w-0">
+<span class="font-label-lg text-label-lg text-on-surface font-bold truncate">TransAndina Express</span>
+<span class="font-body-sm text-[11px] text-on-surface-variant truncate">192 viajes binacionales</span>
+</div>
+</div>
+<div class="text-right shrink-0">
+<span class="font-data-mono font-bold text-[#15803D] text-[13px] block">96.2%</span>
+<span class="font-label-sm text-[10px] text-on-surface-variant uppercase">SLA Cumplido</span>
+</div>
+</div>
+<!-- 2nd Place Carrier -->
+<div class="flex items-center justify-between p-2.5 rounded-xl bg-surface-container-low/70">
+<div class="flex items-center gap-2.5 min-w-0">
+<div class="w-8 h-8 rounded-full bg-surface-container-high text-on-surface font-bold text-label-md flex items-center justify-center shrink-0">
+            2º
+          </div>
+<div class="flex flex-col min-w-0">
+<span class="font-label-lg text-label-lg text-on-surface font-semibold truncate">Logística del Norte</span>
+<span class="font-body-sm text-[11px] text-on-surface-variant truncate">120 viajes binacionales</span>
+</div>
+</div>
+<div class="text-right shrink-0">
+<span class="font-data-mono font-bold text-[#15803D] text-[13px] block">93.8%</span>
+<span class="font-label-sm text-[10px] text-on-surface-variant uppercase">SLA Cumplido</span>
+</div>
+</div>
+<!-- Featured Driver Spotlight Card -->
+<div class="p-3 rounded-xl bg-surface-container flex items-center gap-3">
+<div class="relative shrink-0">
+<img class="w-12 h-12 rounded-full object-cover" data-alt="Portrait of Manuel Soria, an experienced professional truck driver wearing a company uniform and cap, smiling confidently in front of a modern transport rig at sunrise" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBoMcag3MLOZh9QONmBwY3_ZdiXYJBSpMgUdJqfV0-vpS_TrTlhja7JVuan1J0c25ege3smvooct1ezV6Lv86CjBEEni5i8ZbGXgCoenJcABuQudLzdxyK0_qbtEZNIlXQqNMUq4wLi8eB-14T5BXrC-8VtDb9xnwvaPvp6bnKURbsI4DEFSRalVWjhXcEcDwHk4z_eUk1uNXzrRPVOyWYy-OQ9PkgHMpmFSUsxv_w"/>
+<div class="absolute -bottom-1 -right-1 w-5 h-5 rounded-full bg-secondary text-on-secondary flex items-center justify-center text-[12px] shadow-sm">
+<span class="material-symbols-outlined text-[13px]">verified_user</span>
+</div>
+</div>
+<div class="flex flex-col min-w-0 flex-1">
+<div class="flex items-center gap-1.5">
+<span class="font-label-sm text-[10px] font-bold uppercase tracking-wider text-secondary">Conductor Destacado</span>
+</div>
+<span class="font-title-sm text-title-sm text-on-surface font-bold truncate">Manuel Soria</span>
+<span class="font-body-sm text-[11px] text-on-surface-variant truncate">48 despachos · Cero precintos rotos</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Executive Download & Management Dispatch Actions -->
+<div class="pt-2 space-y-2.5">
+<button class="w-full min-h-[48px] px-4 py-3 rounded-xl bg-secondary text-on-secondary font-title-sm text-title-sm font-semibold flex items-center justify-center gap-2 shadow-md hover:bg-secondary/90 active:scale-[0.98] transition-all" id="btn-download-pdf" type="button">
+<span class="material-symbols-outlined text-[20px]">picture_as_pdf</span>
+<span>Descargar Informe Ejecutivo Q3 (PDF)</span>
+</button>
+<button class="w-full min-h-[44px] px-4 py-2.5 rounded-xl bg-surface-container hover:bg-surface-container-high text-on-surface font-label-lg text-label-lg font-medium flex items-center justify-center gap-2 active:scale-[0.98] transition-all" id="btn-email-management" type="button">
+<span class="material-symbols-outlined text-[18px] text-on-surface-variant">mail</span>
+<span>Enviar por Correo a Gerencia</span>
+</button>
+</div>
+</div>
+<script>
+  // Simple interactive feedback for mobile pills & buttons
+  document.addEventListener('DOMContentLoaded', () => {
+    const pills = document.querySelectorAll('.period-pill');
+    pills.forEach(pill => {
+      pill.addEventListener('click', () => {
+        pills.forEach(p => {
+          p.classList.remove('bg-primary', 'text-on-primary', 'shadow-sm', 'shadow-primary/20');
+          p.classList.add('bg-surface-container', 'text-on-surface-variant');
+          p.setAttribute('aria-selected', 'false');
+        });
+        pill.classList.remove('bg-surface-container', 'text-on-surface-variant');
+        pill.classList.add('bg-primary', 'text-on-primary', 'shadow-sm', 'shadow-primary/20');
+        pill.setAttribute('aria-selected', 'true');
+      });
+    });
+
+    const exportBtn = document.getElementById('btn-export-quick');
+    const pdfBtn = document.getElementById('btn-download-pdf');
+    const emailBtn = document.getElementById('btn-email-management');
+
+    const showToast = (message) => {
+      const existing = document.getElementById('ops-toast');
+      if (existing) existing.remove();
+      const toast = document.createElement('div');
+      toast.id = 'ops-toast';
+      toast.className = 'fixed bottom-20 left-1/2 -translate-x-1/2 px-4 py-2 bg-inverse-surface text-inverse-on-surface font-label-md text-label-md rounded-full shadow-lg z-50 flex items-center gap-2 animate-fade-in';
+      toast.innerHTML = '<span class="material-symbols-outlined text-[16px] text-[#DCFCE7]">check_circle</span>' + message;
+      document.body.appendChild(toast);
+      setTimeout(() => toast.remove(), 2600);
+    };
+
+    if (exportBtn) exportBtn.addEventListener('click', () => showToast('Generando paquete CSV/XLS...'));
+    if (pdfBtn) pdfBtn.addEventListener('click', () => showToast('Descargando Informe Ejecutivo Q3 (PDF)...'));
+    if (emailBtn) emailBtn.addEventListener('click', () => showToast('Despachado a comite.directivo@transporteops.com'));
+  });
+</script></main><nav class="fixed bottom-0 w-full z-50 pb-safe bg-surface/90 backdrop-blur-xl shadow-[0_-2px_12px_rgba(0,0,0,0.05)]" data-active-classes="text-secondary"><div class="flex justify-around items-center h-16 px-space-xs"><a class="flex-1 flex flex-col items-center justify-center h-full min-h-[44px] gap-0.5 text-on-surface-variant hover:text-on-surface transition-colors" data-path="inicio" href="#"><span class="material-symbols-outlined text-[24px]">dashboard</span><span class="font-label-sm text-label-sm truncate">Inicio</span></a><a class="flex-1 flex flex-col items-center justify-center h-full min-h-[44px] gap-0.5 text-on-surface-variant hover:text-on-surface transition-colors" data-path="disponibilidad" href="#"><span class="material-symbols-outlined text-[24px]">rv_hookup</span><span class="font-label-sm text-label-sm truncate">Disponibilidad</span></a><a class="flex-1 flex flex-col items-center justify-center h-full min-h-[44px] gap-0.5 text-on-surface-variant hover:text-on-surface transition-colors" data-path="viajes" href="#"><span class="material-symbols-outlined text-[24px]">alt_route</span><span class="font-label-sm text-label-sm truncate">Viajes</span></a><a class="flex-1 flex flex-col items-center justify-center h-full min-h-[44px] gap-0.5 text-on-surface-variant hover:text-on-surface transition-colors" data-path="contabilidad" href="#"><span class="material-symbols-outlined text-[24px]">receipt_long</span><span class="font-label-sm text-label-sm truncate">Contabilidad</span></a><a class="flex-1 flex flex-col items-center justify-center h-full min-h-[44px] gap-0.5 text-on-surface-variant hover:text-on-surface transition-colors" data-path="maestros" href="#"><span class="material-symbols-outlined text-[24px]">grid_view</span><span class="font-label-sm text-label-sm truncate">Maestros</span></a></div></nav></body></html>

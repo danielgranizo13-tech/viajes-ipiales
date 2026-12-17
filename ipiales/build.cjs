@@ -1,0 +1,10 @@
+const fs=require('node:fs'),path=require('node:path');
+process.chdir(__dirname);
+const stage=fs.mkdtempSync(path.join(process.env.TMPDIR||require('node:os').tmpdir(),'viajes-ipiales-'));
+const out=path.join(stage,'site');fs.mkdirSync(out);
+const build=require('esbuild').buildSync({entryPoints:['main.tsx'],outfile:path.join(out,'app.js'),jsx:'automatic',bundle:true,metafile:true,publicPath:'/',legalComments:'eof',minify:true,define:{'import.meta.env.VITE_API_URL':'"/api"','process.env.NODE_ENV':'"production"'},loader:{'.woff2':'file','.woff':'file'}});
+for(const [name,meta] of Object.entries(build.metafile.inputs))if(name.includes('/features/')&&!name.endsWith('.css')&&!/\/(PublicAvailabilityAdminPage|PublicTripPage)\.tsx$/.test(name))throw Error('No publicar: '+name);
+fs.copyFileSync('../frontend/public/bearcargo.png',path.join(out,'bearcargo.png'));
+fs.writeFileSync(path.join(out,'index.html'),'<!doctype html><html lang="es"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#0b192c"><link rel="icon" href="/bearcargo.png"><link rel="stylesheet" href="/app.css"><title>BearCargo · Viajes Ipiales</title></head><body><div id="root"></div><script defer src="/app.js"></script></body></html>');
+for(const f of ['server.cjs','session.cjs','availability.cjs','trips.cjs','package.json','package-lock.json','Dockerfile'])fs.copyFileSync(f,path.join(stage,f));
+console.log(stage);

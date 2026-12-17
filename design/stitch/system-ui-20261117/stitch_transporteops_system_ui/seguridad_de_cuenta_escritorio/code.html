@@ -1,0 +1,792 @@
+<!DOCTYPE html>
+
+<html lang="es"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_dashboard" name="shell-type"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config={darkMode:"class",theme:{extend:{"colors":{"inverse-on-surface":"#eaf1ff","tertiary-fixed":"#95f8a7","surface-dim":"#cbdbf5","inverse-primary":"#bac7e1","outline":"#75777d","on-secondary-fixed":"#00174b","inverse-surface":"#213145","surface-container-high":"#dce9ff","secondary":"#0051d5","surface-tint":"#525f75","surface-container-low":"#eff4ff","surface":"#f8f9ff","on-error-container":"#93000a","on-surface-variant":"#44474c","outline-variant":"#c5c6cd","background":"#f8f9ff","on-tertiary-fixed":"#00210a","on-secondary":"#ffffff","on-error":"#ffffff","on-primary":"#ffffff","on-primary-fixed-variant":"#3a475c","tertiary-fixed-dim":"#79db8d","primary-fixed":"#d6e3fe","on-secondary-container":"#fefcff","secondary-fixed":"#dbe1ff","on-secondary-fixed-variant":"#003ea8","surface-container-lowest":"#ffffff","on-primary-container":"#77849c","on-primary-fixed":"#0e1c2f","secondary-fixed-dim":"#b4c5ff","secondary-container":"#316bf3","primary-fixed-dim":"#bac7e1","surface-container":"#e5eeff","tertiary-container":"#00210a","primary":"#000000","surface-variant":"#d3e4fe","tertiary":"#000000","on-surface":"#0b1c30","surface-bright":"#f8f9ff","on-background":"#0b1c30","error-container":"#ffdad6","surface-container-highest":"#d3e4fe","on-tertiary-container":"#339650","primary-container":"#0e1c2f","on-tertiary-fixed-variant":"#005323","error":"#ba1a1a","on-tertiary":"#ffffff"},"borderRadius":{"DEFAULT":"0.25rem","lg":"0.5rem","xl":"0.75rem","full":"9999px"},"spacing":{"space-lg":"1.5rem","gutter-mobile":"0.75rem","space-md":"1rem","space-xs":"0.25rem","gutter":"1rem","margin":"1.5rem","margin-mobile":"1rem","space-sm":"0.5rem","space-xl":"2rem"},"fontFamily":{"label-caps":["Inter"],"code-lg":["JetBrains Mono"],"headline-md":["Inter"],"code-md":["JetBrains Mono"],"headline-xl-mobile":["Inter"],"code-sm":["JetBrains Mono"],"headline-xl":["Inter"],"headline-lg":["Inter"],"title-sm":["Inter"],"body-sm":["Inter"],"body-md":["Inter"]},"fontSize":{"label-caps":["11px",{"lineHeight":"16px","letterSpacing":"0.05em","fontWeight":"600"}],"code-lg":["16px",{"lineHeight":"24px","fontWeight":"600"}],"headline-md":["20px",{"lineHeight":"28px","fontWeight":"600"}],"code-md":["13px",{"lineHeight":"18px","fontWeight":"500"}],"headline-xl-mobile":["24px",{"lineHeight":"32px","letterSpacing":"-0.01em","fontWeight":"700"}],"code-sm":["11px",{"lineHeight":"16px","fontWeight":"500"}],"headline-xl":["32px",{"lineHeight":"40px","letterSpacing":"-0.02em","fontWeight":"700"}],"headline-lg":["24px",{"lineHeight":"32px","letterSpacing":"-0.01em","fontWeight":"600"}],"title-sm":["16px",{"lineHeight":"24px","fontWeight":"600"}],"body-sm":["12px",{"lineHeight":"16px","fontWeight":"400"}],"body-md":["14px",{"lineHeight":"20px","fontWeight":"400"}]}}}}</script></head><body class="bg-background font-body-md text-on-surface antialiased"><aside class="fixed left-0 top-0 h-full w-64 bg-primary-container text-on-primary-fixed z-50 flex flex-col justify-between shadow-[0_1px_8px_rgba(0,0,0,0.04)]"><div class="flex flex-col"><div class="h-16 flex items-center px-space-md gap-space-sm bg-inverse-surface"><div class="w-8 h-8 rounded-lg bg-secondary flex items-center justify-center text-on-secondary shadow-sm"><span class="material-symbols-outlined text-[20px]">local_shipping</span></div><div class="flex flex-col"><span class="font-headline-md text-title-sm tracking-tight font-bold text-surface-container-lowest leading-none">TransporteOps</span><span class="font-label-caps text-label-caps text-tertiary-fixed-dim uppercase tracking-wider mt-1">Binacional CO • PE</span></div></div><div class="px-space-md py-space-sm bg-inverse-surface/40 flex items-center justify-between"><span class="font-label-caps text-label-caps text-outline-variant uppercase">Corredor Ipiales - Tumbes</span><div class="flex items-center gap-1.5"><span class="w-2 h-2 rounded-full bg-tertiary-fixed animate-pulse"></span><span class="font-code-sm text-code-sm text-surface-container-lowest">En Línea</span></div></div><nav class="flex flex-col gap-1 px-space-sm py-space-md overflow-y-auto" data-active-classes="bg-secondary-container text-on-secondary-container font-semibold shadow-sm"><a class="flex items-center gap-space-sm px-space-md py-2.5 rounded-lg text-outline-variant hover:bg-inverse-surface hover:text-surface-container-lowest transition-colors" data-path="inicio" href="#"><span class="material-symbols-outlined text-[20px]">dashboard</span><span class="font-body-md text-body-md">Inicio</span></a><a class="flex items-center gap-space-sm px-space-md py-2.5 rounded-lg text-outline-variant hover:bg-inverse-surface hover:text-surface-container-lowest transition-colors" data-path="disponibilidad-de-flota" href="#"><span class="material-symbols-outlined text-[20px]">rv_hookup</span><span class="font-body-md text-body-md">Disponibilidad de flota</span></a><a class="flex items-center gap-space-sm px-space-md py-2.5 rounded-lg text-outline-variant hover:bg-inverse-surface hover:text-surface-container-lowest transition-colors" data-path="planificacion-de-viajes" href="#"><span class="material-symbols-outlined text-[20px]">route</span><span class="font-body-md text-body-md">Planificación de viajes</span></a><a class="flex items-center gap-space-sm px-space-md py-2.5 rounded-lg text-outline-variant hover:bg-inverse-surface hover:text-surface-container-lowest transition-colors" data-path="seguimiento" href="#"><span class="material-symbols-outlined text-[20px]">radar</span><span class="font-body-md text-body-md">Seguimiento</span></a><a class="flex items-center gap-space-sm px-space-md py-2.5 rounded-lg text-outline-variant hover:bg-inverse-surface hover:text-surface-container-lowest transition-colors" data-path="contabilidad" href="#"><span class="material-symbols-outlined text-[20px]">account_balance_wallet</span><span class="font-body-md text-body-md">Contabilidad</span></a><a class="flex items-center gap-space-sm px-space-md py-2.5 rounded-lg text-outline-variant hover:bg-inverse-surface hover:text-surface-container-lowest transition-colors" data-path="maestros-del-sistema" href="#"><span class="material-symbols-outlined text-[20px]">dataset</span><span class="font-body-md text-body-md">Maestros del sistema</span></a><a class="flex items-center gap-space-sm px-space-md py-2.5 rounded-lg text-outline-variant hover:bg-inverse-surface hover:text-surface-container-lowest transition-colors" data-path="reportes-e-indicadores" href="#"><span class="material-symbols-outlined text-[20px]">query_stats</span><span class="font-body-md text-body-md">Reportes e indicadores</span></a><a class="flex items-center gap-space-sm px-space-md py-2.5 rounded-lg text-outline-variant hover:bg-inverse-surface hover:text-surface-container-lowest transition-colors" data-path="usuarios-y-auditoria" href="#"><span class="material-symbols-outlined text-[20px]">admin_panel_settings</span><span class="font-body-md text-body-md">Usuarios y auditoría</span></a></nav></div><div class="p-space-sm bg-inverse-surface/80 m-space-sm rounded-lg flex flex-col gap-space-sm"><div class="flex items-center gap-space-sm px-space-sm py-1"><div class="w-9 h-9 rounded-full bg-secondary-container flex items-center justify-center text-on-secondary-container shrink-0"><span class="font-title-sm text-title-sm font-bold">CM</span></div><div class="flex flex-col min-w-0"><span class="font-body-sm text-body-sm font-semibold text-surface-container-lowest truncate">Carlos Mendoza</span><span class="font-label-caps text-label-caps text-outline-variant truncate">Sup. de Operaciones</span></div></div><div class="flex items-center justify-between pt-space-xs"><a class="font-code-sm text-code-sm text-secondary-fixed hover:text-surface-container-lowest flex items-center gap-1 transition-colors" data-path="mi-cuenta-seguridad" href="#"><span class="material-symbols-outlined text-[16px]">manage_accounts</span><span>Configuración</span></a><a class="font-code-sm text-code-sm text-outline-variant hover:text-error transition-colors" data-path="login" href="#"><span class="material-symbols-outlined text-[18px]">logout</span></a></div></div></aside><div class="pl-64"><header class="fixed top-0 left-64 right-0 h-16 bg-surface/90 backdrop-blur-xl shadow-[0_1px_8px_rgba(0,0,0,0.04)] z-40 flex items-center justify-between px-space-lg"><div class="flex items-center gap-space-md"><div class="flex items-center gap-2 font-body-sm text-body-sm text-on-surface-variant"><a class="hover:text-secondary flex items-center gap-1 transition-colors" data-path="inicio" href="#"><span class="material-symbols-outlined text-[18px]">home</span><span>Inicio</span></a><span class="material-symbols-outlined text-[14px] text-outline">chevron_right</span><a class="hover:text-secondary transition-colors" data-path="mi-cuenta" href="#">Mi cuenta</a><span class="material-symbols-outlined text-[14px] text-outline">chevron_right</span><span class="font-title-sm text-title-sm text-on-surface font-semibold">Seguridad</span></div><div class="h-4 w-px bg-outline-variant hidden sm:block"></div><div class="hidden lg:flex items-center gap-2 bg-surface-container-low px-space-sm py-1 rounded-full"><span class="w-2 h-2 rounded-full bg-tertiary-fixed-dim"></span><span class="font-code-sm text-code-sm text-on-surface">Aduana Ipiales (DIAN): Despacho Normal</span></div></div><div class="flex items-center gap-space-md"><div class="flex items-center gap-1 bg-surface-container-low p-1 rounded-lg"><button class="w-8 h-8 flex items-center justify-center text-on-surface-variant hover:text-on-surface hover:bg-surface-container rounded transition-colors" type="button"><span class="material-symbols-outlined text-[20px]">search</span></button><button class="relative w-8 h-8 flex items-center justify-center text-on-surface-variant hover:text-on-surface hover:bg-surface-container rounded transition-colors" type="button"><span class="material-symbols-outlined text-[20px]">notifications</span><span class="absolute top-1 right-1 w-2 h-2 rounded-full bg-error"></span></button><button class="w-8 h-8 flex items-center justify-center text-on-surface-variant hover:text-on-surface hover:bg-surface-container rounded transition-colors" type="button"><span class="material-symbols-outlined text-[20px]">help_outline</span></button></div><div class="relative group flex items-center gap-space-sm pl-space-sm cursor-pointer"><div class="flex flex-col text-right hidden sm:flex"><span class="font-title-sm text-title-sm font-semibold text-on-surface leading-tight">Carlos Mendoza</span><span class="font-code-sm text-code-sm text-secondary leading-none">Administrador Central</span></div><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div><div class="absolute right-0 top-12 w-64 p-space-md bg-surface-container-lowest rounded-xl shadow-[0_20px_25px_-5px_rgba(11,25,44,0.12),0_8px_10px_-6px_rgba(11,25,44,0.08)] hidden group-hover:flex flex-col gap-space-sm z-50"><div class="flex items-center gap-space-sm pb-space-sm"><div class="w-10 h-10 rounded-full bg-secondary-container flex items-center justify-center text-on-secondary-container font-headline-md text-headline-md">CM</div><div class="flex flex-col min-w-0"><p class="font-title-sm text-title-sm font-semibold text-on-surface truncate">Carlos Mendoza</p><p class="font-code-sm text-code-sm text-on-surface-variant truncate">c.mendoza@transporteops.com</p></div></div><div class="bg-surface-container-low p-space-sm rounded-lg flex flex-col gap-1"><div class="flex justify-between items-center"><span class="font-label-caps text-label-caps text-on-surface-variant uppercase">Rol Activo</span><span class="font-code-sm text-code-sm text-secondary-container font-semibold">Supervisor G1</span></div><div class="flex justify-between items-center"><span class="font-label-caps text-label-caps text-on-surface-variant uppercase">Sede Aduanera</span><span class="font-code-sm text-code-sm text-on-surface font-semibold">Ipiales (CO)</span></div></div><div class="flex flex-col pt-space-xs"><a class="flex items-center gap-space-sm py-2 px-space-sm rounded-md font-body-sm text-body-sm text-on-surface hover:bg-surface-container-low transition-colors" data-path="mi-cuenta-seguridad" href="#"><span class="material-symbols-outlined text-[18px] text-secondary">lock_person</span><span>Seguridad y Credenciales</span></a><a class="flex items-center gap-space-sm py-2 px-space-sm rounded-md font-body-sm text-body-sm text-on-surface hover:bg-surface-container-low transition-colors" data-path="mi-cuenta" href="#"><span class="material-symbols-outlined text-[18px] text-on-surface-variant">person</span><span>Perfil de Usuario</span></a><a class="flex items-center gap-space-sm py-2 px-space-sm rounded-md font-body-sm text-body-sm text-error hover:bg-error-container transition-colors mt-1" data-path="login" href="#"><span class="material-symbols-outlined text-[18px]">logout</span><span>Cerrar Sesión</span></a></div></div></div></div></header><main class="relative pt-16 bg-background min-h-screen px-space-lg py-space-lg"><div class="flex flex-col w-full gap-space-lg">
+<!-- PAGE HEADER & USER PROFILE STRIP -->
+<div class="flex flex-col xl:flex-row xl:items-center justify-between gap-space-md bg-surface-container-lowest p-space-lg rounded-xl shadow-sm">
+<div class="flex flex-col gap-1 max-w-2xl">
+<div class="flex items-center gap-space-xs text-secondary font-code-sm text-code-sm uppercase tracking-wider">
+<span class="material-symbols-outlined text-[16px]">verified_user</span>
+<span>Módulo de Control y Acceso Criptográfico</span>
+</div>
+<h1 class="font-headline-xl text-headline-xl text-on-surface tracking-tight">Seguridad de la Cuenta</h1>
+<p class="font-body-md text-body-md text-on-surface-variant">
+        Administre sus credenciales de acceso, autenticación de doble factor y sesiones activas en el ecosistema TransporteOps.
+      </p>
+</div>
+<!-- User Profile Badge & Security Metric -->
+<div class="flex flex-wrap items-center gap-space-md p-space-sm bg-surface-container-low rounded-xl">
+<div class="flex items-center gap-space-sm pr-space-md">
+<div class="relative">
+<div class="w-12 h-12 rounded-xl bg-primary-container text-surface-container-lowest flex items-center justify-center font-headline-md text-headline-md font-bold shadow-sm">
+            CM
+          </div>
+<span class="absolute -bottom-1 -right-1 w-4 h-4 bg-tertiary-fixed-dim rounded-full flex items-center justify-center shadow-sm">
+<span class="material-symbols-outlined text-tertiary-container text-[12px] font-bold">check</span>
+</span>
+</div>
+<div class="flex flex-col min-w-0">
+<div class="flex items-center gap-2">
+<span class="font-title-sm text-title-sm font-semibold text-on-surface">Carlos Mendoza</span>
+<span class="px-2 py-0.5 rounded-full bg-secondary-fixed text-on-secondary-fixed font-code-sm text-code-sm">ADMIN</span>
+</div>
+<span class="font-code-sm text-code-sm text-on-surface-variant truncate">carlos.mendoza@transporteops.com</span>
+<span class="font-body-sm text-body-sm text-outline flex items-center gap-1 mt-0.5">
+<span class="material-symbols-outlined text-[14px]">location_on</span> Sede Ipiales (COL) · Frontera Sur
+          </span>
+</div>
+</div>
+<div class="flex flex-col justify-center px-space-md py-1 bg-surface-container-lowest rounded-lg shadow-sm">
+<div class="flex items-center justify-between gap-4 mb-1">
+<span class="font-label-caps text-label-caps text-on-surface-variant uppercase">Nivel de Seguridad</span>
+<span class="font-code-md text-code-md text-on-tertiary-container font-bold flex items-center gap-1">
+<span class="material-symbols-outlined text-[15px]">check_circle</span> 85% Fuerte
+          </span>
+</div>
+<div class="w-40 h-2 bg-surface-container-high rounded-full overflow-hidden flex">
+<div class="h-full bg-tertiary-fixed-dim rounded-full" style="width: 85%;"></div>
+</div>
+</div>
+</div>
+</div>
+<!-- TAB NAVIGATION BAR -->
+<div class="flex items-center justify-between border-b-0 bg-surface-container-lowest px-space-md pt-2 rounded-xl shadow-sm">
+<div class="flex items-center gap-space-sm" id="tabGroup" role="tablist">
+<button class="flex items-center gap-2 px-space-md py-3 rounded-t-lg font-title-sm text-title-sm text-secondary bg-surface-container-low transition-all" id="btn-tab-all" onclick="switchSecurityTab('tab-all')" type="button">
+<span class="material-symbols-outlined text-[18px]">view_quilt</span>
+<span>Panel General de Seguridad</span>
+</button>
+<button class="flex items-center gap-2 px-space-md py-3 rounded-t-lg font-title-sm text-title-sm text-on-surface-variant hover:text-on-surface transition-all" id="btn-tab-pwd" onclick="switchSecurityTab('tab-pwd')" type="button">
+<span class="material-symbols-outlined text-[18px]">lock_reset</span>
+<span>Contraseña</span>
+</button>
+<button class="flex items-center gap-2 px-space-md py-3 rounded-t-lg font-title-sm text-title-sm text-on-surface-variant hover:text-on-surface transition-all" id="btn-tab-2fa" onclick="switchSecurityTab('tab-2fa')" type="button">
+<span class="material-symbols-outlined text-[18px]">phonelink_lock</span>
+<span>Verificación en dos pasos (2FA)</span>
+<span class="w-2 h-2 rounded-full bg-tertiary-fixed-dim"></span>
+</button>
+<button class="flex items-center gap-2 px-space-md py-3 rounded-t-lg font-title-sm text-title-sm text-on-surface-variant hover:text-on-surface transition-all" id="btn-tab-sessions" onclick="switchSecurityTab('tab-sessions')" type="button">
+<span class="material-symbols-outlined text-[18px]">devices</span>
+<span>Sesiones Activas</span>
+<span class="font-code-sm text-code-sm px-1.5 py-0.2 rounded-full bg-surface-container-high text-on-surface">3</span>
+</button>
+</div>
+<!-- Contingency links preview -->
+<div class="hidden lg:flex items-center gap-3 text-body-sm pb-1">
+<span class="font-label-caps text-label-caps text-outline uppercase tracking-wider">Flujos de Contingencia:</span>
+<a class="font-code-sm text-code-sm text-secondary hover:underline flex items-center gap-1" href="#">
+<span class="material-symbols-outlined text-[14px]">open_in_new</span> Vista previa: Olvidé contraseña
+      </a>
+<span class="text-outline-variant">·</span>
+<a class="font-code-sm text-code-sm text-secondary hover:underline flex items-center gap-1" href="#">
+<span class="material-symbols-outlined text-[14px]">restart_alt</span> Restablecer contraseña
+      </a>
+</div>
+</div>
+<!-- MAIN TABBED / SECTIONAL CANVAS -->
+<div class="grid grid-cols-1 xl:grid-cols-12 gap-space-lg items-start">
+<!-- LEFT COLUMN: PASSWORD & STATUS BANNER (5 cols) -->
+<div class="xl:col-span-5 flex flex-col gap-space-lg" id="section-password-col">
+<!-- SECCIÓN 1: CAMBIO DE CONTRASEÑA -->
+<section class="bg-surface-container-lowest p-space-lg rounded-xl shadow-sm flex flex-col gap-space-md">
+<div class="flex items-center justify-between pb-space-xs">
+<div class="flex items-center gap-space-sm">
+<div class="w-9 h-9 rounded-lg bg-surface-container-low flex items-center justify-center text-on-surface">
+<span class="material-symbols-outlined text-[20px]">password</span>
+</div>
+<div>
+<h2 class="font-headline-md text-headline-md text-on-surface">Cambio de Contraseña</h2>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Actualice periódicamente su clave para mitigar riesgos.</p>
+</div>
+</div>
+<span class="font-code-sm text-code-sm text-outline px-2 py-1 rounded bg-surface-container-low">Último cambio: 48d</span>
+</div>
+<form class="flex flex-col gap-space-md" onsubmit="event.preventDefault();">
+<!-- Contraseña actual -->
+<div class="flex flex-col gap-1.5">
+<div class="flex items-center justify-between">
+<label class="font-label-caps text-label-caps text-on-surface uppercase">Contraseña actual</label>
+<a class="font-code-sm text-code-sm text-secondary hover:underline" href="#">¿He olvidado mi contraseña actual?</a>
+</div>
+<div class="relative flex items-center">
+<input class="w-full bg-surface-container-lowest text-on-surface font-code-md text-code-md px-3.5 py-2.5 pr-10 rounded-lg shadow-sm focus:outline-none focus:ring-2 focus:ring-secondary/40" id="input-curr-pwd" placeholder="Ingrese su clave vigente" type="password" value="SuperAdmin@Ipiales2025!"/>
+<button class="absolute right-3 text-outline hover:text-on-surface transition-colors" onclick="togglePasswordVisibility('input-curr-pwd', this)" type="button">
+<span class="material-symbols-outlined text-[18px]">visibility</span>
+</button>
+</div>
+</div>
+<!-- Nueva contraseña -->
+<div class="flex flex-col gap-1.5">
+<label class="font-label-caps text-label-caps text-on-surface uppercase">Nueva contraseña</label>
+<div class="relative flex items-center">
+<input class="w-full bg-surface-container-lowest text-on-surface font-code-md text-code-md px-3.5 py-2.5 pr-10 rounded-lg shadow-sm focus:outline-none focus:ring-2 focus:ring-secondary/40" id="input-new-pwd" placeholder="Nueva credencial robusta" type="password" value="Tr@nsport3Ops#2026.Bin"/>
+<button class="absolute right-3 text-outline hover:text-on-surface transition-colors" onclick="togglePasswordVisibility('input-new-pwd', this)" type="button">
+<span class="material-symbols-outlined text-[18px]">visibility</span>
+</button>
+</div>
+</div>
+<!-- Confirmación de nueva contraseña -->
+<div class="flex flex-col gap-1.5">
+<label class="font-label-caps text-label-caps text-on-surface uppercase">Confirmar nueva contraseña</label>
+<div class="relative flex items-center">
+<input class="w-full bg-surface-container-lowest text-on-surface font-code-md text-code-md px-3.5 py-2.5 pr-10 rounded-lg shadow-sm focus:outline-none focus:ring-2 focus:ring-secondary/40" id="input-confirm-pwd" placeholder="Repita la nueva credencial" type="password" value="Tr@nsport3Ops#2026.Bin"/>
+<button class="absolute right-3 text-outline hover:text-on-surface transition-colors" onclick="togglePasswordVisibility('input-confirm-pwd', this)" type="button">
+<span class="material-symbols-outlined text-[18px]">visibility</span>
+</button>
+</div>
+</div>
+<!-- Indicador de fortaleza en tiempo real -->
+<div class="p-space-sm bg-surface-container-low rounded-lg flex flex-col gap-2">
+<div class="flex items-center justify-between">
+<span class="font-label-caps text-label-caps text-on-surface-variant uppercase">Fortaleza de contraseña</span>
+<span class="font-code-sm text-code-sm font-semibold text-on-tertiary-container flex items-center gap-1">
+<span class="material-symbols-outlined text-[15px]">verified</span> Muy Segura (92/100)
+              </span>
+</div>
+<!-- Segmented progress bar -->
+<div class="grid grid-cols-5 gap-1.5 h-1.5 w-full">
+<div class="bg-tertiary-fixed-dim rounded-full h-full"></div>
+<div class="bg-tertiary-fixed-dim rounded-full h-full"></div>
+<div class="bg-tertiary-fixed-dim rounded-full h-full"></div>
+<div class="bg-tertiary-fixed-dim rounded-full h-full"></div>
+<div class="bg-tertiary-fixed-dim/80 rounded-full h-full"></div>
+</div>
+</div>
+<!-- Lista de requisitos visibles con checks -->
+<div class="flex flex-col gap-2 bg-surface-container-lowest p-space-sm rounded-lg">
+<span class="font-label-caps text-label-caps text-outline uppercase tracking-wider">Políticas de seguridad obligatorias</span>
+<ul class="flex flex-col gap-1.5 font-body-sm text-body-sm">
+<li class="flex items-center gap-2 text-on-surface">
+<span class="material-symbols-outlined text-[16px] text-tertiary-fixed-dim" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+<span>Mínimo 12 caracteres (Actual: 22 caracteres)</span>
+</li>
+<li class="flex items-center gap-2 text-on-surface">
+<span class="material-symbols-outlined text-[16px] text-tertiary-fixed-dim" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+<span>Al menos una letra mayúscula y una minúscula</span>
+</li>
+<li class="flex items-center gap-2 text-on-surface">
+<span class="material-symbols-outlined text-[16px] text-tertiary-fixed-dim" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+<span>Al menos un número (0-9)</span>
+</li>
+<li class="flex items-center gap-2 text-on-surface">
+<span class="material-symbols-outlined text-[16px] text-tertiary-fixed-dim" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+<span>Al menos un carácter especial (@, #, $, ., etc.)</span>
+</li>
+<li class="flex items-center gap-2 text-on-surface">
+<span class="material-symbols-outlined text-[16px] text-tertiary-fixed-dim" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+<span>No contiene nombre de usuario, DNI ni palabras comunes del glosario aduanero</span>
+</li>
+</ul>
+</div>
+<!-- Acciones -->
+<div class="flex items-center justify-between pt-2">
+<button class="px-space-md py-2.5 bg-secondary hover:bg-secondary/90 text-on-secondary rounded-lg font-title-sm text-title-sm font-semibold flex items-center gap-2 shadow-sm transition-transform active:scale-95" type="submit">
+<span class="material-symbols-outlined text-[18px]">key</span>
+<span>Actualizar contraseña</span>
+</button>
+<button class="px-space-sm py-2 text-on-surface-variant hover:text-on-surface font-body-sm text-body-sm transition-colors" type="reset">
+              Descartar
+            </button>
+</div>
+</form>
+</section>
+<!-- ADUANA & AUDIT QUICK TIP -->
+<div class="p-space-md bg-surface-container rounded-xl flex items-start gap-space-sm">
+<span class="material-symbols-outlined text-secondary text-[22px] mt-0.5">shield_with_heart</span>
+<div class="flex flex-col gap-1">
+<span class="font-title-sm text-title-sm font-semibold text-on-surface">Garantía de Auditoría Binacional</span>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+            Cualquier cambio de contraseña desconecta automáticamente terminales desatendidos en puestos aduaneros de Rumichaca y Aguas Verdes tras 15 minutos de inactividad.
+          </p>
+</div>
+</div>
+</div>
+<!-- RIGHT COLUMN: 2FA & ACTIVE SESSIONS (7 cols) -->
+<div class="xl:col-span-7 flex flex-col gap-space-lg" id="section-2fa-sessions-col">
+<!-- SECCIÓN 2: VERIFICACIÓN EN DOS PASOS (2FA) -->
+<section class="bg-surface-container-lowest p-space-lg rounded-xl shadow-sm flex flex-col gap-space-md">
+<!-- Header 2FA con Estado Actual -->
+<div class="flex flex-col sm:flex-row sm:items-center justify-between gap-space-sm pb-space-xs">
+<div class="flex items-center gap-space-sm">
+<div class="w-9 h-9 rounded-lg bg-surface-container-low flex items-center justify-center text-on-surface">
+<span class="material-symbols-outlined text-[20px]">find_replace</span>
+</div>
+<div>
+<div class="flex items-center gap-2">
+<h2 class="font-headline-md text-headline-md text-on-surface">Verificación en dos pasos (2FA)</h2>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Protección TOTP para autorizaciones de despacho y manifiestos.</p>
+</div>
+</div>
+<!-- Estado actual semaforizado -->
+<div class="flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-tertiary-fixed text-on-tertiary-fixed font-code-sm text-code-sm font-bold shadow-sm self-start sm:self-auto">
+<span class="material-symbols-outlined text-[16px] text-tertiary-container">verified_user</span>
+<span>2FA Activado y Protegido</span>
+</div>
+</div>
+<!-- Flujo Visual de Configuración / Gestión en 3 Pasos -->
+<div class="flex flex-col gap-space-md">
+<!-- Paso 1 & 2: Grid dividida -->
+<div class="grid grid-cols-1 md:grid-cols-12 gap-space-md">
+<!-- Paso 1: Escanear código QR -->
+<div class="md:col-span-6 p-space-md bg-surface-container-low rounded-xl flex flex-col gap-space-sm">
+<div class="flex items-center justify-between">
+<span class="font-label-caps text-label-caps text-secondary uppercase font-bold flex items-center gap-1">
+<span class="w-5 h-5 rounded-full bg-secondary text-on-secondary flex items-center justify-center text-[10px]">1</span>
+                  Escanear Código QR
+                </span>
+<span class="font-code-sm text-code-sm text-outline">Google / Microsoft Auth</span>
+</div>
+<!-- QR Graphic Frame -->
+<div class="flex items-center justify-center py-2">
+<div class="p-3 bg-surface-container-lowest rounded-xl shadow-sm flex flex-col items-center">
+<!-- Sharp inline SVG QR representation for high-fidelity technical look -->
+<svg class="w-36 h-36 text-primary-container" fill="currentColor" viewbox="0 0 120 120">
+<!-- Position Detection Patterns Top-Left -->
+<rect height="30" rx="3" width="30" x="10" y="10"></rect>
+<rect fill="white" height="18" width="18" x="16" y="16"></rect>
+<rect height="10" width="10" x="20" y="20"></rect>
+<!-- Top-Right -->
+<rect height="30" rx="3" width="30" x="80" y="10"></rect>
+<rect fill="white" height="18" width="18" x="86" y="16"></rect>
+<rect height="10" width="10" x="90" y="20"></rect>
+<!-- Bottom-Left -->
+<rect height="30" rx="3" width="30" x="10" y="80"></rect>
+<rect fill="white" height="18" width="18" x="16" y="86"></rect>
+<rect height="10" width="10" x="20" y="90"></rect>
+<!-- Data dots simulation -->
+<rect height="6" width="6" x="46" y="12"></rect>
+<rect height="6" width="6" x="58" y="12"></rect>
+<rect height="6" width="6" x="68" y="12"></rect>
+<rect height="6" width="6" x="46" y="24"></rect>
+<rect height="6" width="6" x="62" y="24"></rect>
+<rect height="6" width="6" x="52" y="34"></rect>
+<rect height="6" width="6" x="64" y="34"></rect>
+<rect height="6" width="6" x="12" y="48"></rect>
+<rect height="6" width="6" x="24" y="48"></rect>
+<rect height="6" width="6" x="36" y="48"></rect>
+<rect height="6" width="6" x="48" y="48"></rect>
+<rect height="6" width="6" x="60" y="48"></rect>
+<rect height="6" width="6" x="72" y="48"></rect>
+<rect height="6" width="6" x="84" y="48"></rect>
+<rect height="6" width="6" x="98" y="48"></rect>
+<rect height="6" width="6" x="48" y="60"></rect>
+<rect height="6" width="6" x="60" y="60"></rect>
+<rect height="6" width="6" x="80" y="60"></rect>
+<rect height="6" width="6" x="92" y="60"></rect>
+<rect height="6" width="6" x="48" y="72"></rect>
+<rect height="6" width="6" x="66" y="72"></rect>
+<rect height="6" width="6" x="48" y="84"></rect>
+<rect height="6" width="6" x="60" y="84"></rect>
+<rect height="6" width="6" x="72" y="84"></rect>
+<rect height="6" width="6" x="86" y="84"></rect>
+<rect height="6" width="6" x="98" y="84"></rect>
+<rect height="6" width="6" x="48" y="98"></rect>
+<rect height="6" width="6" x="68" y="98"></rect>
+<rect height="6" width="6" x="80" y="98"></rect>
+<rect height="6" width="6" x="92" y="98"></rect>
+</svg>
+<span class="font-code-sm text-code-sm text-outline mt-1">TOTP SHA-256</span>
+</div>
+</div>
+<!-- Clave secreta manual -->
+<div class="flex flex-col gap-1">
+<span class="font-label-caps text-label-caps text-on-surface-variant uppercase">Clave manual alternativa</span>
+<div class="flex items-center justify-between p-2 rounded bg-surface-container-lowest shadow-inner">
+<code class="font-code-md text-code-md font-bold text-on-surface tracking-wider" id="secretKeyText">TOPS-7X99-2KB8-LIMA</code>
+<button class="px-2 py-1 bg-surface-container text-on-surface hover:bg-surface-container-high rounded font-code-sm text-code-sm flex items-center gap-1 transition-colors" id="btnCopyKey" onclick="copySecretKey()" type="button">
+<span class="material-symbols-outlined text-[14px]">content_copy</span>
+<span>Copiar</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Paso 2: Validación con código de 6 dígitos -->
+<div class="md:col-span-6 p-space-md bg-surface-container-low rounded-xl flex flex-col justify-between gap-space-sm">
+<div class="flex flex-col gap-1">
+<div class="flex items-center justify-between">
+<span class="font-label-caps text-label-caps text-secondary uppercase font-bold flex items-center gap-1">
+<span class="w-5 h-5 rounded-full bg-secondary text-on-secondary flex items-center justify-center text-[10px]">2</span>
+                    Validar Autenticador
+                  </span>
+<span class="font-code-sm text-code-sm text-tertiary-fixed-dim font-bold flex items-center gap-1">
+<span class="w-2 h-2 rounded-full bg-tertiary-fixed animate-ping"></span> Sincronizado
+                  </span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+                  Ingrese el token dinámico de 6 dígitos emitido en su terminal móvil.
+                </p>
+</div>
+<!-- Segmented 6-digit display -->
+<div class="flex flex-col items-center gap-2 my-auto py-2">
+<div class="flex items-center gap-2">
+<div class="flex items-center gap-1.5 font-code-lg text-code-lg">
+<input class="w-9 h-11 text-center font-bold bg-surface-container-lowest text-on-surface rounded-lg shadow-sm focus:ring-2 focus:ring-secondary/50 focus:outline-none" maxlength="1" type="text" value="5"/>
+<input class="w-9 h-11 text-center font-bold bg-surface-container-lowest text-on-surface rounded-lg shadow-sm focus:ring-2 focus:ring-secondary/50 focus:outline-none" maxlength="1" type="text" value="8"/>
+<input class="w-9 h-11 text-center font-bold bg-surface-container-lowest text-on-surface rounded-lg shadow-sm focus:ring-2 focus:ring-secondary/50 focus:outline-none" maxlength="1" type="text" value="2"/>
+</div>
+<span class="text-outline font-bold text-lg">-</span>
+<div class="flex items-center gap-1.5 font-code-lg text-code-lg">
+<input class="w-9 h-11 text-center font-bold bg-surface-container-lowest text-on-surface rounded-lg shadow-sm focus:ring-2 focus:ring-secondary/50 focus:outline-none" maxlength="1" type="text" value="9"/>
+<input class="w-9 h-11 text-center font-bold bg-surface-container-lowest text-on-surface rounded-lg shadow-sm focus:ring-2 focus:ring-secondary/50 focus:outline-none" maxlength="1" type="text" value="1"/>
+<input class="w-9 h-11 text-center font-bold bg-surface-container-lowest text-on-surface rounded-lg shadow-sm focus:ring-2 focus:ring-secondary/50 focus:outline-none" maxlength="1" type="text" value="4"/>
+</div>
+</div>
+<span class="font-code-sm text-code-sm text-on-surface-variant">El código rota en 18 segundos</span>
+</div>
+<button class="w-full py-2.5 bg-secondary hover:bg-secondary/90 text-on-secondary rounded-lg font-title-sm text-title-sm font-semibold flex items-center justify-center gap-2 shadow-sm transition-transform active:scale-95" type="button">
+<span class="material-symbols-outlined text-[18px]">lock_clock</span>
+<span>Verificar código</span>
+</button>
+</div>
+</div>
+<!-- Paso 3: Códigos de respaldo de emergencia -->
+<div class="p-space-md bg-surface-container-low rounded-xl flex flex-col gap-space-sm">
+<div class="flex items-center justify-between">
+<span class="font-label-caps text-label-caps text-secondary uppercase font-bold flex items-center gap-1">
+<span class="w-5 h-5 rounded-full bg-secondary text-on-secondary flex items-center justify-center text-[10px]">3</span>
+                Códigos de Respaldo de Emergencia
+              </span>
+<span class="px-2 py-0.5 rounded bg-surface-container font-code-sm text-code-sm text-on-surface font-semibold">8 Disponibles</span>
+</div>
+<!-- Caution banner -->
+<div class="p-3 bg-amber-50 text-amber-900 rounded-lg flex items-start gap-2 shadow-sm">
+<span class="material-symbols-outlined text-[20px] text-amber-700 mt-0.5">warning</span>
+<p class="font-body-sm text-body-sm leading-snug">
+                Guarde estos códigos en un lugar seguro. Cada código solo puede usarse una vez en caso de perder acceso a su aplicación autenticadora durante tránsitos aduaneros.
+              </p>
+</div>
+<!-- 8 Backup codes grid -->
+<div class="grid grid-cols-2 sm:grid-cols-4 gap-2 py-1" id="backupCodesContainer">
+<div class="p-2.5 bg-surface-container-lowest rounded-lg text-center font-code-md text-code-md font-semibold text-on-surface tracking-wider shadow-sm">
+                8B29-417A
+              </div>
+<div class="p-2.5 bg-surface-container-lowest rounded-lg text-center font-code-md text-code-md font-semibold text-on-surface tracking-wider shadow-sm">
+                99C1-F032
+              </div>
+<div class="p-2.5 bg-surface-container-lowest rounded-lg text-center font-code-md text-code-md font-semibold text-on-surface tracking-wider shadow-sm">
+                24D8-E519
+              </div>
+<div class="p-2.5 bg-surface-container-lowest rounded-lg text-center font-code-md text-code-md font-semibold text-on-surface tracking-wider shadow-sm">
+                71FA-0083
+              </div>
+<div class="p-2.5 bg-surface-container-lowest rounded-lg text-center font-code-md text-code-md font-semibold text-on-surface tracking-wider shadow-sm">
+                55E2-119D
+              </div>
+<div class="p-2.5 bg-surface-container-lowest rounded-lg text-center font-code-md text-code-md font-semibold text-on-surface tracking-wider shadow-sm">
+                38AB-7741
+              </div>
+<div class="p-2.5 bg-surface-container-lowest rounded-lg text-center font-code-md text-code-md font-semibold text-on-surface tracking-wider shadow-sm">
+                6201-9C44
+              </div>
+<div class="p-2.5 bg-surface-container-lowest rounded-lg text-center font-code-md text-code-md font-semibold text-on-surface tracking-wider shadow-sm">
+                10FE-8290
+              </div>
+</div>
+<!-- Backup Codes Utility Buttons -->
+<div class="flex flex-wrap items-center justify-between gap-space-sm pt-1">
+<div class="flex items-center gap-2">
+<button class="px-3 py-2 bg-surface-container-lowest hover:bg-surface-container text-on-surface rounded-lg font-code-sm text-code-sm font-semibold flex items-center gap-1.5 shadow-sm transition-colors" id="btnCopyAllCodes" onclick="copyAllBackupCodes()" type="button">
+<span class="material-symbols-outlined text-[16px]">copy_all</span>
+<span>Copiar los 8 códigos</span>
+</button>
+<button class="px-3 py-2 bg-surface-container-lowest hover:bg-surface-container text-on-surface rounded-lg font-code-sm text-code-sm font-semibold flex items-center gap-1.5 shadow-sm transition-colors" onclick="downloadBackupCodes()" type="button">
+<span class="material-symbols-outlined text-[16px]">download</span>
+<span>Descargar .TXT</span>
+</button>
+</div>
+<!-- Admin controls & disable 2FA -->
+<div class="flex items-center gap-2">
+<button class="px-3 py-2 bg-surface-container text-on-surface hover:bg-surface-container-high rounded-lg font-body-sm text-body-sm font-medium transition-colors" type="button">
+                  Ver registros de uso
+                </button>
+<button class="px-3 py-2 bg-surface-container-lowest hover:bg-error-container text-error rounded-lg font-body-sm text-body-sm font-semibold flex items-center gap-1 shadow-sm transition-colors" onclick="triggerDisable2FAModal()" type="button">
+<span class="material-symbols-outlined text-[16px]">lock_open</span>
+<span>Desactivar 2FA</span>
+</button>
+</div>
+</div>
+<!-- Alert context notice for deactivate -->
+<div class="text-outline text-right font-code-sm text-code-sm">
+              * Desactivar 2FA requiere confirmación estricta de su contraseña actual.
+            </div>
+</div>
+</div>
+</section>
+<!-- SECCIÓN 3: GESTIÓN DE SESIONES ACTIVAS -->
+<section class="bg-surface-container-lowest p-space-lg rounded-xl shadow-sm flex flex-col gap-space-md">
+<!-- Header Sesiones & Botón de Revocación Masiva -->
+<div class="flex flex-col sm:flex-row sm:items-center justify-between gap-space-sm pb-space-xs">
+<div class="flex items-center gap-space-sm">
+<div class="w-9 h-9 rounded-lg bg-surface-container-low flex items-center justify-center text-on-surface">
+<span class="material-symbols-outlined text-[20px]">devices_other</span>
+</div>
+<div>
+<h2 class="font-headline-md text-headline-md text-on-surface">Gestión de Sesiones Activas</h2>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Dispositivos y terminales conectados con su identidad.</p>
+</div>
+</div>
+<button class="px-3 py-2 bg-surface-container-lowest hover:bg-error-container text-error rounded-lg font-title-sm text-title-sm font-semibold flex items-center gap-2 shadow-sm transition-colors self-start sm:self-auto" onclick="confirmRevokeOtherSessions()" type="button">
+<span class="material-symbols-outlined text-[18px]">power_settings_new</span>
+<span>Cerrar todas las demás sesiones</span>
+</button>
+</div>
+<!-- Lista Detallada de Sesiones Activas -->
+<div class="flex flex-col gap-space-sm">
+<!-- Sesión 1: Laptop Dell XPS (Actual) -->
+<div class="p-space-md bg-surface-container-low rounded-xl flex flex-col md:flex-row md:items-center justify-between gap-space-md shadow-sm">
+<div class="flex items-start gap-space-sm">
+<div class="w-11 h-11 rounded-lg bg-surface-container-lowest text-secondary flex items-center justify-center shrink-0 shadow-sm">
+<span class="material-symbols-outlined text-[24px]">laptop_mac</span>
+</div>
+<div class="flex flex-col">
+<div class="flex flex-wrap items-center gap-2">
+<span class="font-title-sm text-title-sm font-semibold text-on-surface">Laptop Dell XPS · Chrome 122 en Windows 11</span>
+<span class="px-2 py-0.5 rounded-full bg-tertiary-fixed text-on-tertiary-fixed font-code-sm text-code-sm font-bold flex items-center gap-1">
+<span class="w-1.5 h-1.5 rounded-full bg-tertiary-container"></span> Esta sesión (Dispositivo actual)
+                  </span>
+</div>
+<div class="flex flex-wrap items-center gap-x-3 gap-y-1 font-body-sm text-body-sm text-on-surface-variant mt-1">
+<span class="flex items-center gap-1">
+<span class="material-symbols-outlined text-[15px] text-outline">pin_drop</span> Ipiales, Nariño (Colombia)
+                  </span>
+<span>·</span>
+<span class="font-code-md text-code-md text-on-surface font-semibold">IP: 181.143.88.24</span>
+<span>·</span>
+<span class="text-on-tertiary-container font-semibold flex items-center gap-1">
+<span class="w-2 h-2 rounded-full bg-tertiary-fixed-dim animate-pulse"></span> Activa ahora
+                  </span>
+</div>
+</div>
+</div>
+<div class="flex items-center gap-2 self-end md:self-center">
+<span class="font-code-sm text-code-sm text-outline px-2.5 py-1 bg-surface-container-lowest rounded">
+                Token ID: #TK-8824-COL
+              </span>
+</div>
+</div>
+<!-- Sesión 2: iPhone 15 Pro -->
+<div class="p-space-md bg-surface-container-lowest rounded-xl flex flex-col md:flex-row md:items-center justify-between gap-space-md shadow-sm">
+<div class="flex items-start gap-space-sm">
+<div class="w-11 h-11 rounded-lg bg-surface-container-low text-on-surface flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-[24px]">smartphone</span>
+</div>
+<div class="flex flex-col">
+<div class="flex items-center gap-2">
+<span class="font-title-sm text-title-sm font-semibold text-on-surface">iPhone 15 Pro · Safari Mobile en iOS 17.3</span>
+</div>
+<div class="flex flex-wrap items-center gap-x-3 gap-y-1 font-body-sm text-body-sm text-on-surface-variant mt-1">
+<span class="flex items-center gap-1">
+<span class="material-symbols-outlined text-[15px] text-outline">near_me</span> Rumichaca / Tulcán (Frontera CO-EC)
+                  </span>
+<span>·</span>
+<span class="font-code-md text-code-md text-on-surface font-semibold">IP: 190.157.210.105</span>
+<span>·</span>
+<span class="font-code-sm text-code-sm text-outline">Último uso: Hace 42 minutos</span>
+</div>
+</div>
+</div>
+<div class="flex items-center gap-2 self-end md:self-center">
+<button class="px-3 py-1.5 bg-surface-container-lowest hover:bg-error-container text-error rounded-lg font-code-sm text-code-sm font-semibold flex items-center gap-1 shadow-sm transition-colors" onclick="revokeSingleSession(this, 'iPhone 15 Pro')" type="button">
+<span class="material-symbols-outlined text-[15px]">logout</span>
+<span>Cerrar sesión</span>
+</button>
+</div>
+</div>
+<!-- Sesión 3: Estación de Despacho (PC) -->
+<div class="p-space-md bg-surface-container-lowest rounded-xl flex flex-col md:flex-row md:items-center justify-between gap-space-md shadow-sm">
+<div class="flex items-start gap-space-sm">
+<div class="w-11 h-11 rounded-lg bg-surface-container-low text-on-surface flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-[24px]">desktop_windows</span>
+</div>
+<div class="flex flex-col">
+<div class="flex items-center gap-2">
+<span class="font-title-sm text-title-sm font-semibold text-on-surface">Estación de Despacho (PC) · Firefox 123 en Linux Ubuntu</span>
+</div>
+<div class="flex flex-wrap items-center gap-x-3 gap-y-1 font-body-sm text-body-sm text-on-surface-variant mt-1">
+<span class="flex items-center gap-1">
+<span class="material-symbols-outlined text-[15px] text-outline">location_city</span> Tumbes / Lima (Perú)
+                  </span>
+<span>·</span>
+<span class="font-code-md text-code-md text-on-surface font-semibold">IP: 200.48.112.5</span>
+<span>·</span>
+<span class="font-code-sm text-code-sm text-outline">Último uso: Ayer a las 18:35</span>
+</div>
+</div>
+</div>
+<div class="flex items-center gap-2 self-end md:self-center">
+<button class="px-3 py-1.5 bg-surface-container-lowest hover:bg-error-container text-error rounded-lg font-code-sm text-code-sm font-semibold flex items-center gap-1 shadow-sm transition-colors" onclick="revokeSingleSession(this, 'Estación Linux Perú')" type="button">
+<span class="material-symbols-outlined text-[15px]">logout</span>
+<span>Cerrar sesión</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Bloque Inferior: Últimos Accesos y Auditoría de Seguridad -->
+<div class="flex flex-col gap-space-sm pt-space-sm">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-[18px] text-outline">manage_search</span>
+<span class="font-label-caps text-label-caps text-on-surface uppercase tracking-wider">Últimos Accesos y Auditoría de Seguridad (UTC-5)</span>
+</div>
+<span class="font-code-sm text-code-sm text-secondary">Registro inmutable SHA-256</span>
+</div>
+<div class="overflow-x-auto rounded-lg shadow-sm">
+<table class="w-full text-left font-body-md text-body-md">
+<thead class="bg-primary-container text-surface-container-lowest font-label-caps text-label-caps uppercase">
+<tr>
+<th class="py-2.5 px-3.5">Fecha / Hora (UTC-5)</th>
+<th class="py-2.5 px-3.5">Dispositivo / Entorno</th>
+<th class="py-2.5 px-3.5">Dirección IP</th>
+<th class="py-2.5 px-3.5">Ubicación Estimada</th>
+<th class="py-2.5 px-3.5 text-right">Resultado</th>
+</tr>
+</thead>
+<tbody class="divide-y-0 bg-surface-container-lowest text-on-surface font-body-sm text-body-sm">
+<!-- Log 1: Exitoso con 2FA -->
+<tr class="hover:bg-surface-container-low transition-colors">
+<td class="py-2.5 px-3.5 font-code-md text-code-md font-semibold text-on-surface">26/Feb/2026 08:30</td>
+<td class="py-2.5 px-3.5 flex items-center gap-1.5">
+<span class="material-symbols-outlined text-[16px] text-outline">desktop_windows</span>
+<span>Chrome Windows 11</span>
+</td>
+<td class="py-2.5 px-3.5 font-code-md text-code-md">181.143.88.24</td>
+<td class="py-2.5 px-3.5">Ipiales (CO)</td>
+<td class="py-2.5 px-3.5 text-right">
+<span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-tertiary-fixed text-on-tertiary-fixed font-code-sm text-code-sm font-bold">
+<span class="material-symbols-outlined text-[13px] text-tertiary-container">verified</span>
+<span>✓ Acceso Exitoso (2FA)</span>
+</span>
+</td>
+</tr>
+<!-- Log 2: Exitoso Safari -->
+<tr class="hover:bg-surface-container-low transition-colors">
+<td class="py-2.5 px-3.5 font-code-md text-code-md font-semibold text-on-surface">25/Feb/2026 21:15</td>
+<td class="py-2.5 px-3.5 flex items-center gap-1.5">
+<span class="material-symbols-outlined text-[16px] text-outline">smartphone</span>
+<span>Safari iOS 17</span>
+</td>
+<td class="py-2.5 px-3.5 font-code-md text-code-md">190.157.210.105</td>
+<td class="py-2.5 px-3.5">Rumichaca (CO-EC)</td>
+<td class="py-2.5 px-3.5 text-right">
+<span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-tertiary-fixed text-on-tertiary-fixed font-code-sm text-code-sm font-bold">
+<span class="material-symbols-outlined text-[13px] text-tertiary-container">check_circle</span>
+<span>✓ Acceso Exitoso</span>
+</span>
+</td>
+</tr>
+<!-- Log 3: Error de contraseña -->
+<tr class="bg-error-container/30 hover:bg-error-container/50 transition-colors">
+<td class="py-2.5 px-3.5 font-code-md text-code-md font-semibold text-error">24/Feb/2026 14:02</td>
+<td class="py-2.5 px-3.5 flex items-center gap-1.5 text-error">
+<span class="material-symbols-outlined text-[16px]">device_unknown</span>
+<span>Desconocido (Raw Client)</span>
+</td>
+<td class="py-2.5 px-3.5 font-code-md text-code-md text-error font-bold">186.84.90.11</td>
+<td class="py-2.5 px-3.5 text-error">Cali (CO)</td>
+<td class="py-2.5 px-3.5 text-right">
+<span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-error text-on-error font-code-sm text-code-sm font-bold shadow-sm">
+<span class="material-symbols-outlined text-[13px]">gpp_bad</span>
+<span>✗ Contraseña Incorrecta</span>
+</span>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+<div class="flex items-center justify-between text-body-sm pt-1">
+<span class="font-code-sm text-code-sm text-outline">Mostrando últimos 3 eventos de autenticación de los últimos 30 días</span>
+<button class="font-code-sm text-code-sm text-secondary hover:underline flex items-center gap-1" type="button">
+<span>Exportar registro completo de auditoría (CSV)</span>
+<span class="material-symbols-outlined text-[14px]">file_download</span>
+</button>
+</div>
+</div>
+</section>
+</div>
+</div>
+<!-- FLOATING FEEDBACK TOAST (Hidden by default, triggered by JS) -->
+<div class="fixed bottom-6 right-6 hidden z-50 bg-primary-container text-surface-container-lowest px-4 py-3 rounded-xl shadow-2xl flex items-center gap-3 transition-opacity duration-300" id="securityToast">
+<span class="material-symbols-outlined text-tertiary-fixed text-[22px]" id="toastIcon">check_circle</span>
+<div class="flex flex-col">
+<span class="font-title-sm text-title-sm font-semibold" id="toastTitle">Acción exitosa</span>
+<span class="font-body-sm text-body-sm text-surface-container-high" id="toastMsg">Los datos de seguridad se han procesado.</span>
+</div>
+</div>
+<!-- MODAL: CONFIRMACION DESACTIVACION 2FA (SIMULADO) -->
+<div class="fixed inset-0 bg-primary-container/60 backdrop-blur-sm z-50 hidden items-center justify-center p-4" id="modalDisable2FA">
+<div class="bg-surface-container-lowest rounded-2xl max-w-md w-full p-space-lg shadow-2xl flex flex-col gap-space-md animate-in fade-in zoom-in duration-150">
+<div class="flex items-center gap-space-sm text-error">
+<div class="w-10 h-10 rounded-full bg-error-container flex items-center justify-center">
+<span class="material-symbols-outlined text-[24px]">gpp_maybe</span>
+</div>
+<div>
+<h3 class="font-headline-md text-headline-md text-on-surface">Desactivar 2FA</h3>
+<p class="font-code-sm text-code-sm text-error font-medium">Acción crítica para el perfil operativo</p>
+</div>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant">
+        Desactivar la verificación de dos pasos reducirá drásticamente la seguridad de su cuenta y limitará la emisión directa de cartas de porte internacional.
+      </p>
+<div class="flex flex-col gap-1.5">
+<label class="font-label-caps text-label-caps text-on-surface uppercase">Confirme su contraseña actual</label>
+<input class="w-full bg-surface-container-low text-on-surface font-code-md text-code-md px-3.5 py-2.5 rounded-lg focus:outline-none focus:ring-2 focus:ring-error" id="modalConfirmPwd" placeholder="••••••••••••" type="password"/>
+</div>
+<div class="flex items-center justify-end gap-2 pt-2">
+<button class="px-4 py-2 bg-surface-container text-on-surface hover:bg-surface-container-high rounded-lg font-title-sm text-title-sm" onclick="closeDisable2FAModal()" type="button">
+          Cancelar
+        </button>
+<button class="px-4 py-2 bg-error hover:bg-error/90 text-on-error rounded-lg font-title-sm text-title-sm font-semibold shadow-sm" onclick="executeDisable2FA()" type="button">
+          Confirmar Desactivación
+        </button>
+</div>
+</div>
+</div>
+</div>
+<script>
+  // Toggle password input visibility
+  function togglePasswordVisibility(inputId, btn) {
+    const input = document.getElementById(inputId);
+    const icon = btn.querySelector('.material-symbols-outlined');
+    if (input.type === 'password') {
+      input.type = 'text';
+      icon.textContent = 'visibility_off';
+    } else {
+      input.type = 'password';
+      icon.textContent = 'visibility';
+    }
+  }
+
+  // Copy manual secret key
+  function copySecretKey() {
+    const text = document.getElementById('secretKeyText').innerText;
+    navigator.clipboard.writeText(text).then(() => {
+      showToast('Clave copiada al portapapeles', 'Puede configurarla manualmente en su app TOTP.');
+      const btn = document.getElementById('btnCopyKey');
+      btn.classList.add('bg-tertiary-fixed', 'text-on-tertiary-fixed');
+      setTimeout(() => {
+        btn.classList.remove('bg-tertiary-fixed', 'text-on-tertiary-fixed');
+      }, 1500);
+    });
+  }
+
+  // Copy all 8 backup codes
+  function copyAllBackupCodes() {
+    const codes = [
+      '8B29-417A', '99C1-F032', '24D8-E519', '71FA-0083',
+      '55E2-119D', '38AB-7741', '6201-9C44', '10FE-8290'
+    ].join('\n');
+    
+    navigator.clipboard.writeText(codes).then(() => {
+      showToast('8 Códigos de Respaldo Copiados', 'Almacénelos en un gestor cifrado o caja fuerte.');
+    });
+  }
+
+  // Download backup codes as plain text
+  function downloadBackupCodes() {
+    const header = "TRANSPORTEOPS - CODIGOS DE RESPALDO 2FA\n";
+    const user = "Usuario: carlos.mendoza@transporteops.com\nFecha: 26/02/2026\n\n";
+    const codes = [
+      '1. 8B29-417A', '2. 99C1-F032', '3. 24D8-E519', '4. 71FA-0083',
+      '5. 55E2-119D', '6. 38AB-7741', '7. 6201-9C44', '8. 10FE-8290'
+    ].join('\n');
+
+    const blob = new Blob([header + user + codes], { type: 'text/plain;charset=utf-8' });
+    const link = document.createElement('a');
+    link.href = URL.createObjectURL(blob);
+    link.download = 'transporteops-backup-codes-carlos-mendoza.txt';
+    link.click();
+    showToast('Archivo .TXT Descargado', 'Guarde el archivo fuera del alcance de terceros.');
+  }
+
+  // Revoke single session
+  function revokeSingleSession(btn, name) {
+    if (confirm('¿Cerrar inmediatamente la sesión en "' + name + '"?')) {
+      const card = btn.closest('.p-space-md');
+      if (card) {
+        card.style.opacity = '0.4';
+        btn.disabled = true;
+        btn.innerHTML = '<span class="material-symbols-outlined text-[15px]">done</span> Revocada';
+        showToast('Sesión Revocada', 'La conexión con ' + name + ' ha sido terminada.');
+      }
+    }
+  }
+
+  // Revoke all other sessions
+  function confirmRevokeOtherSessions() {
+    if (confirm('¿Desea cerrar todas las sesiones excepto su equipo actual (Dell XPS)?')) {
+      showToast('Sesiones Remotas Finalizadas', 'Se han invalidado 2 tokens activos en otros dispositivos.');
+    }
+  }
+
+  // Disable 2FA Modal triggers
+  function triggerDisable2FAModal() {
+    const modal = document.getElementById('modalDisable2FA');
+    modal.classList.remove('hidden');
+    modal.classList.add('flex');
+  }
+
+  function closeDisable2FAModal() {
+    const modal = document.getElementById('modalDisable2FA');
+    modal.classList.add('hidden');
+    modal.classList.remove('flex');
+    document.getElementById('modalConfirmPwd').value = '';
+  }
+
+  function executeDisable2FA() {
+    const val = document.getElementById('modalConfirmPwd').value;
+    if (!val) {
+      alert('Por favor introduzca su contraseña para validar la revocación.');
+      return;
+    }
+    closeDisable2FAModal();
+    showToast('Solicitud Procesada', 'Se requiere doble autorización de administrador para desvincular.');
+  }
+
+  // Toast notifier
+  function showToast(title, msg) {
+    const toast = document.getElementById('securityToast');
+    document.getElementById('toastTitle').textContent = title;
+    document.getElementById('toastMsg').textContent = msg;
+    toast.classList.remove('hidden');
+    setTimeout(() => {
+      toast.classList.add('hidden');
+    }, 4000);
+  }
+
+  // Quick Tab Filtering logic for seamless view customization
+  function switchSecurityTab(tabId) {
+    const tabs = ['btn-tab-all', 'btn-tab-pwd', 'btn-tab-2fa', 'btn-tab-sessions'];
+    tabs.forEach(id => {
+      const btn = document.getElementById(id);
+      if (btn) {
+        btn.classList.remove('bg-surface-container-low', 'text-secondary');
+        btn.classList.add('text-on-surface-variant');
+      }
+    });
+
+    const activeBtn = document.getElementById('btn-' + tabId);
+    if (activeBtn) {
+      activeBtn.classList.add('bg-surface-container-low', 'text-secondary');
+      activeBtn.classList.remove('text-on-surface-variant');
+    }
+
+    const pwdCol = document.getElementById('section-password-col');
+    const rightCol = document.getElementById('section-2fa-sessions-col');
+
+    if (tabId === 'tab-all') {
+      pwdCol.classList.remove('hidden');
+      pwdCol.classList.replace('xl:col-span-12', 'xl:col-span-5');
+      rightCol.classList.remove('hidden');
+      rightCol.classList.replace('xl:col-span-12', 'xl:col-span-7');
+    } else if (tabId === 'tab-pwd') {
+      pwdCol.classList.remove('hidden');
+      pwdCol.classList.replace('xl:col-span-5', 'xl:col-span-12');
+      rightCol.classList.add('hidden');
+    } else if (tabId === 'tab-2fa' || tabId === 'tab-sessions') {
+      pwdCol.classList.add('hidden');
+      rightCol.classList.remove('hidden');
+      rightCol.classList.replace('xl:col-span-7', 'xl:col-span-12');
+    }
+  }
+</script></main></div></body></html>

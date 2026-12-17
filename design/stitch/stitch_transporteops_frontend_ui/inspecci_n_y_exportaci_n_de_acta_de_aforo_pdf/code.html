@@ -1,0 +1,680 @@
+<!DOCTYPE html>
+
+<html lang="es"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_dashboard" name="shell-type"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@500&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config={darkMode:"class",theme:{extend:{"colors":{"primary-fixed-dim":"#bac7e1","on-surface-variant":"#44474c","on-tertiary":"#ffffff","on-secondary":"#ffffff","on-error-container":"#93000a","secondary-fixed":"#dbe1ff","on-tertiary-fixed":"#00164e","inverse-on-surface":"#eaf1ff","on-primary-fixed":"#0e1c2f","tertiary-fixed":"#dce1ff","on-tertiary-fixed-variant":"#264191","on-background":"#0b1c30","surface-container-high":"#dce9ff","on-secondary-fixed":"#00174b","background":"#f8f9ff","surface-container-low":"#eff4ff","secondary":"#0051d5","on-surface":"#0b1c30","on-primary":"#ffffff","surface-container-lowest":"#ffffff","on-primary-fixed-variant":"#3a475c","primary":"#000000","secondary-fixed-dim":"#b4c5ff","surface-container-highest":"#d3e4fe","tertiary":"#000000","on-secondary-container":"#fefcff","surface-bright":"#f8f9ff","error-container":"#ffdad6","surface-container":"#e5eeff","outline-variant":"#c5c6cd","primary-fixed":"#d6e3fe","outline":"#75777d","error":"#ba1a1a","primary-container":"#0e1c2f","tertiary-container":"#00164e","tertiary-fixed-dim":"#b6c4ff","surface-variant":"#d3e4fe","inverse-surface":"#213145","surface-dim":"#cbdbf5","on-tertiary-container":"#6780d3","surface":"#f8f9ff","surface-tint":"#525f75","on-primary-container":"#77849c","on-error":"#ffffff","secondary-container":"#316bf3","on-secondary-fixed-variant":"#003ea8","inverse-primary":"#bac7e1"},"borderRadius":{"DEFAULT":"0.25rem","lg":"0.5rem","xl":"0.75rem","full":"9999px"},"spacing":{"space-md":"1rem","space-2xl":"3rem","margin":"1rem","space-xs":"0.25rem","gutter-desktop":"1.5rem","space-sm":"0.5rem","space-xl":"2rem","gutter":"1rem","margin-desktop":"2rem","space-lg":"1.5rem"},"fontFamily":{"body-md":["Inter"],"headline-xl":["Inter"],"title-md":["Inter"],"title-sm":["Inter"],"label-sm":["Inter"],"body-sm":["Inter"],"label-lg":["Inter"],"headline-lg":["Inter"],"body-lg":["Inter"],"headline-xl-mobile":["Inter"],"data-mono":["JetBrains Mono"],"label-md":["Inter"],"headline-lg-mobile":["Inter"]},"fontSize":{"body-md":["14px",{"lineHeight":"20px","fontWeight":"400"}],"headline-xl":["36px",{"lineHeight":"44px","letterSpacing":"-0.02em","fontWeight":"700"}],"title-md":["18px",{"lineHeight":"24px","fontWeight":"600"}],"title-sm":["16px",{"lineHeight":"22px","fontWeight":"600"}],"label-sm":["11px",{"lineHeight":"14px","letterSpacing":"0.04em","fontWeight":"700"}],"body-sm":["12px",{"lineHeight":"16px","fontWeight":"400"}],"label-lg":["14px",{"lineHeight":"20px","fontWeight":"500"}],"headline-lg":["24px",{"lineHeight":"32px","letterSpacing":"-0.01em","fontWeight":"600"}],"body-lg":["16px",{"lineHeight":"24px","fontWeight":"400"}],"headline-xl-mobile":["28px",{"lineHeight":"36px","letterSpacing":"-0.01em","fontWeight":"700"}],"data-mono":["13px",{"lineHeight":"18px","fontWeight":"500"}],"label-md":["12px",{"lineHeight":"16px","letterSpacing":"0.02em","fontWeight":"600"}],"headline-lg-mobile":["20px",{"lineHeight":"28px","fontWeight":"600"}]}}}}</script></head><body class="bg-surface font-body-md text-on-surface antialiased"><aside class="fixed left-0 top-0 h-screen w-72 bg-surface-container-lowest shadow-[0_1px_8px_rgba(0,0,0,0.04)] z-50 flex flex-col justify-between overflow-y-auto"><div class="p-space-lg flex flex-col gap-space-lg"><div class="flex items-center gap-space-sm"><div class="w-9 h-9 rounded-lg bg-secondary flex items-center justify-center text-on-secondary shadow-sm"><span class="material-symbols-outlined text-[22px]">local_shipping</span></div><div class="flex flex-col"><span class="font-title-sm text-title-sm text-on-surface tracking-tight leading-none">TransporteOps</span><span class="font-label-sm text-label-sm text-secondary uppercase tracking-widest mt-0.5">Binacional EC-PE</span></div></div><div class="bg-surface-container-low rounded-lg p-space-sm flex flex-col gap-space-xs"><label class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider">Corredor Activo</label><div class="flex items-center justify-between bg-surface-container-lowest px-space-sm py-1.5 rounded border border-outline-variant/40"><div class="flex items-center gap-1.5 overflow-hidden"><span class="material-symbols-outlined text-secondary text-[16px]">alt_route</span><span class="font-label-md text-label-md text-on-surface truncate">Huaquillas ⇄ Tumbes</span></div><span class="material-symbols-outlined text-on-surface-variant text-[16px]">unfold_more</span></div></div><nav class="flex flex-col gap-1" data-active-classes="bg-secondary-container text-on-secondary-container font-label-lg rounded-lg"><a class="flex items-center gap-space-sm px-space-md py-2.5 rounded-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface font-label-lg text-label-lg transition-colors" data-path="inicio" href="#"><span class="material-symbols-outlined text-[20px]">home</span><span>Inicio</span></a><a class="flex items-center gap-space-sm px-space-md py-2.5 rounded-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface font-label-lg text-label-lg transition-colors" data-path="tablero-de-disponibilidad" href="#"><span class="material-symbols-outlined text-[20px]">view_kanban</span><span>Tablero de disponibilidad</span></a><a class="flex items-center gap-space-sm px-space-md py-2.5 rounded-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface font-label-lg text-label-lg transition-colors" data-path="planificacion-de-viajes" href="#"><span class="material-symbols-outlined text-[20px]">edit_calendar</span><span>Planificación de viajes</span></a><a class="flex items-center gap-space-sm px-space-md py-2.5 rounded-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface font-label-lg text-label-lg transition-colors" data-path="seguimiento-de-viajes" href="#"><span class="material-symbols-outlined text-[20px]">share_location</span><span>Seguimiento de viajes</span></a><a class="flex items-center gap-space-sm px-space-md py-2.5 rounded-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface font-label-lg text-label-lg transition-colors" data-path="inspeccion-de-bloques" href="#"><span class="material-symbols-outlined text-[20px]">fact_check</span><span>Inspección de Bloques</span></a><a class="flex items-center gap-space-sm px-space-md py-2.5 rounded-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface font-label-lg text-label-lg transition-colors" data-path="contabilidad" href="#"><span class="material-symbols-outlined text-[20px]">payments</span><span>Contabilidad</span></a><a class="flex items-center gap-space-sm px-space-md py-2.5 rounded-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface font-label-lg text-label-lg transition-colors" data-path="maestros" href="#"><span class="material-symbols-outlined text-[20px]">inventory_2</span><span>Maestros</span></a><a class="flex items-center gap-space-sm px-space-md py-2.5 rounded-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface font-label-lg text-label-lg transition-colors" data-path="reportes" href="#"><span class="material-symbols-outlined text-[20px]">monitoring</span><span>Reportes</span></a><a class="flex items-center gap-space-sm px-space-md py-2.5 rounded-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface font-label-lg text-label-lg transition-colors" data-path="usuarios-y-auditoria" href="#"><span class="material-symbols-outlined text-[20px]">manage_accounts</span><span>Usuarios y auditoría</span></a></nav></div><div class="p-space-lg bg-surface-container-low/50 mt-auto"><a class="flex items-center gap-space-sm px-space-md py-2.5 rounded-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface font-label-lg text-label-lg transition-colors" data-path="soporte-tecnico" href="#"><span class="material-symbols-outlined text-[20px]">support_agent</span><span>Soporte Técnico</span></a></div></aside><div class="pl-72"><header class="fixed top-0 left-72 right-0 h-16 bg-surface/90 backdrop-blur-md shadow-[0_1px_8px_rgba(0,0,0,0.04)] z-40 px-space-lg flex items-center justify-between gap-space-lg"><div class="flex items-center flex-1 max-w-lg"><div class="relative w-full"><span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-on-surface-variant text-[18px]">search</span><input class="w-full h-10 pl-9 pr-4 bg-surface-container-lowest rounded-lg border border-outline-variant/50 font-body-sm text-body-sm text-on-surface placeholder:text-on-surface-variant/70 focus:outline-none focus:ring-2 focus:ring-secondary" placeholder="Buscar por manifiesto, placa o guía de remisión..." type="text"/></div></div><div class="flex items-center gap-space-md"><div class="hidden xl:flex items-center gap-2"><div class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-surface-container-lowest border border-outline-variant/40"><span class="w-2 h-2 rounded-full bg-[#15803D]"></span><span class="font-label-sm text-label-sm text-on-surface-variant">CEBAF Tumbes:</span><span class="font-label-sm text-label-sm font-semibold text-[#15803D]">FLUIDO</span></div><div class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-surface-container-lowest border border-outline-variant/40"><span class="w-2 h-2 rounded-full bg-[#B45309]"></span><span class="font-label-sm text-label-sm text-on-surface-variant">SENAE Huaquillas:</span><span class="font-label-sm text-label-sm font-semibold text-[#B45309]">DEMORA 45M</span></div></div><div class="relative flex items-center"><button class="w-9 h-9 rounded-lg bg-surface-container-lowest border border-outline-variant/40 flex items-center justify-center text-on-surface-variant hover:text-on-surface transition-colors" type="button"><span class="material-symbols-outlined text-[20px]">notifications</span></button><span class="absolute -top-1 -right-1 w-4 h-4 rounded-full bg-error text-on-error font-label-sm text-[10px] flex items-center justify-center leading-none font-bold">3</span></div><div class="flex items-center gap-space-sm pl-2 border-l border-outline-variant/30"><div class="flex flex-col text-right hidden sm:flex"><span class="font-label-md text-label-md text-on-surface leading-tight">M. Zambrano</span><span class="font-label-sm text-label-sm text-on-surface-variant">Despachador Aduanero</span></div><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></div></header><main class="w-full pt-16 bg-surface min-h-screen"><div class="flex flex-col w-full">
+<!-- BREADCRUMB & CONTEXTUAL HEADER -->
+<header class="w-full bg-surface-container-lowest shadow-sm px-space-lg py-3 sticky top-16 z-30">
+<div class="max-w-[1720px] mx-auto flex flex-col xl:flex-row xl:items-center xl:justify-between gap-space-md">
+<!-- Left side: Breadcrumb & Title with status markers -->
+<div class="flex flex-col gap-1 min-w-0">
+<nav aria-label="Ruta de navegación" class="flex items-center gap-1.5 text-on-surface-variant font-label-sm text-label-sm">
+<span class="hover:text-secondary cursor-pointer transition-colors">Control Aduanero y Aforo</span>
+<span class="material-symbols-outlined text-[14px]">chevron_right</span>
+<span class="hover:text-secondary cursor-pointer transition-colors font-data-mono text-data-mono">Expediente T8K-910</span>
+<span class="material-symbols-outlined text-[14px]">chevron_right</span>
+<span class="text-on-surface font-semibold truncate font-data-mono text-data-mono">ACT-AF-2025-08491-BINACIONAL</span>
+</nav>
+<div class="flex flex-wrap items-center gap-2">
+<h1 class="font-headline-lg text-headline-lg text-on-surface tracking-tight">Acta de Aforo Físico Binacional</h1>
+<div class="flex flex-wrap items-center gap-1.5 ml-1">
+<span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-surface-container-high text-secondary font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-[13px]">verified</span>
+              AFORO &amp; ESCÁNER COMPLETADO
+            </span>
+<span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-surface-container-lowest text-[#15803D] font-label-sm text-label-sm shadow-sm">
+<span class="material-symbols-outlined text-[13px]" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+              DICTAMEN: CONFORME / SIN NOVEDAD
+            </span>
+<span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-surface-container-low text-on-surface-variant font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-[13px]">gavel</span>
+              CAN DECISIÓN 399/837
+            </span>
+<span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-surface-container-lowest text-secondary font-label-sm text-label-sm shadow-sm">
+<span class="material-symbols-outlined text-[13px]" style="font-variation-settings: 'FILL' 1;">draw</span>
+              DOBLE FIRMA PKI OK
+            </span>
+</div>
+</div>
+</div>
+<!-- Right side: Quick Action Buttons -->
+<div class="flex flex-wrap items-center gap-2 xl:justify-end">
+<button class="inline-flex items-center gap-2 h-10 px-4 rounded-lg bg-secondary text-on-secondary font-label-lg text-label-lg shadow-sm hover:bg-secondary-container transition-colors" id="btnDownloadHeader" type="button">
+<span class="material-symbols-outlined text-[18px]">download</span>
+<span>Descargar PDF Oficial</span>
+</button>
+<button class="inline-flex items-center gap-2 h-10 px-3.5 rounded-lg bg-surface-container-lowest text-on-surface font-label-lg text-label-lg shadow-sm hover:bg-surface-container-low transition-colors" onclick="window.print()" type="button">
+<span class="material-symbols-outlined text-[18px] text-on-surface-variant">print</span>
+<span class="hidden sm:inline">Imprimir Copia</span>
+</button>
+<button class="inline-flex items-center gap-2 h-10 px-3.5 rounded-lg bg-surface-container-lowest text-on-surface font-label-lg text-label-lg shadow-sm hover:bg-surface-container-low transition-colors" id="btnVerifyCSV" type="button">
+<span class="material-symbols-outlined text-[18px] text-secondary">qr_code_scanner</span>
+<span>Validar CSV</span>
+</button>
+<button class="inline-flex items-center gap-2 h-10 px-3.5 rounded-lg bg-surface-container-lowest text-on-surface font-label-lg text-label-lg shadow-sm hover:bg-surface-container-low transition-colors" id="btnSendWS" type="button">
+<span class="material-symbols-outlined text-[18px] text-on-surface-variant">cloud_sync</span>
+<span class="hidden md:inline">Enviar SENAE/SUNAT</span>
+</button>
+<a class="inline-flex items-center justify-center w-10 h-10 rounded-lg bg-surface-container-low text-on-surface-variant hover:text-on-surface hover:bg-surface-container-high transition-colors" href="#" title="Cerrar y volver a bahías">
+<span class="material-symbols-outlined text-[20px]">close</span>
+</a>
+</div>
+</div>
+</header>
+<!-- MAIN DUAL COLUMN CANVAS -->
+<main class="w-full px-space-md lg:px-space-xl py-space-lg max-w-[1720px] mx-auto">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-space-lg items-start">
+<!-- ======================================================== -->
+<!-- LEFT COLUMN: HIGH-FIDELITY OFFICIAL A4 PDF RENDERER (65%) -->
+<!-- ======================================================== -->
+<section class="lg:col-span-8 flex flex-col gap-space-md">
+<!-- Viewer Toolbar Control (Zoom, Page Navigator, Fit) -->
+<div class="w-full bg-surface-container-lowest shadow-sm rounded-lg p-2.5 flex items-center justify-between gap-space-md">
+<div class="flex items-center gap-2">
+<span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded bg-surface-container-high font-data-mono text-data-mono text-secondary">
+<span class="material-symbols-outlined text-[15px]">picture_as_pdf</span>
+              ACTA-BIN-2025-08491.pdf
+            </span>
+<span class="hidden sm:inline font-body-sm text-body-sm text-on-surface-variant">Renderizado Vectorial Certificado</span>
+</div>
+<div class="flex items-center gap-1.5">
+<div class="inline-flex items-center bg-surface-container-low rounded-lg p-0.5">
+<button class="w-8 h-8 rounded flex items-center justify-center text-on-surface-variant hover:bg-surface-container-lowest hover:text-on-surface transition-colors" title="Zoom out" type="button">
+<span class="material-symbols-outlined text-[18px]">zoom_out</span>
+</button>
+<span class="font-data-mono text-data-mono px-2 text-on-surface">100%</span>
+<button class="w-8 h-8 rounded flex items-center justify-center text-on-surface-variant hover:bg-surface-container-lowest hover:text-on-surface transition-colors" title="Zoom in" type="button">
+<span class="material-symbols-outlined text-[18px]">zoom_in</span>
+</button>
+</div>
+<div class="inline-flex items-center gap-1 bg-surface-container-low rounded-lg px-2 py-1">
+<span class="font-body-sm text-body-sm text-on-surface-variant">Pág</span>
+<span class="font-data-mono text-data-mono text-on-surface font-semibold">1</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">/ 2</span>
+</div>
+<button class="w-8 h-8 rounded-lg bg-surface-container-low flex items-center justify-center text-on-surface-variant hover:text-on-surface transition-colors" title="Ajustar a la página" type="button">
+<span class="material-symbols-outlined text-[18px]">fit_screen</span>
+</button>
+</div>
+</div>
+<!-- A4 Document Sheet Container with PDF Ambient Shadow -->
+<article class="w-full bg-surface-container-lowest shadow-xl rounded-lg p-6 sm:p-10 md:p-12 text-on-surface font-body-md select-text relative overflow-hidden">
+<!-- Security Microprint / Watermark Guilloché Accent Line -->
+<div class="absolute top-0 left-0 right-0 h-1.5 bg-gradient-to-r from-secondary via-secondary-container to-secondary"></div>
+<!-- 1. INSTITUTIONAL BINATIONAL HEADER -->
+<div class="w-full flex flex-col gap-4 pb-6 bg-surface-container-lowest">
+<!-- CAN Center Badge -->
+<div class="flex flex-col items-center text-center">
+<div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-surface-container-high">
+<span class="material-symbols-outlined text-secondary text-[16px]">public</span>
+<span class="font-label-sm text-label-sm text-secondary uppercase tracking-widest">COMUNIDAD ANDINA (CAN) • DECISIÓN 399 / 837</span>
+</div>
+</div>
+<!-- Two-Flag Republic Header Layout -->
+<div class="grid grid-cols-2 gap-4 items-center bg-surface-container-low/60 rounded-xl p-4">
+<!-- Ecuador - SENAE -->
+<div class="flex items-center gap-3">
+<div class="w-12 h-12 rounded-lg bg-surface-container-lowest shadow-sm flex items-center justify-center text-secondary font-headline-lg">
+<span class="material-symbols-outlined text-[26px]">account_balance</span>
+</div>
+<div class="flex flex-col">
+<span class="font-title-sm text-title-sm text-on-surface leading-tight">REPÚBLICA DEL ECUADOR</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">SENAE • Servicio Nacional de Aduana</span>
+<span class="font-data-mono text-[10px] text-on-surface-variant">Distrito Aduanero Huaquillas (EC)</span>
+</div>
+</div>
+<!-- Peru - SUNAT -->
+<div class="flex items-center justify-end gap-3 text-right">
+<div class="flex flex-col">
+<span class="font-title-sm text-title-sm text-on-surface leading-tight">REPÚBLICA DEL PERÚ</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">SUNAT • Aduanas y Administración Tributaria</span>
+<span class="font-data-mono text-[10px] text-on-surface-variant">Intendencia de Aduana Tumbes (PE)</span>
+</div>
+<div class="w-12 h-12 rounded-lg bg-surface-container-lowest shadow-sm flex items-center justify-center text-secondary font-headline-lg">
+<span class="material-symbols-outlined text-[26px]">domain</span>
+</div>
+</div>
+</div>
+<!-- Document Formal Title Box -->
+<div class="text-center py-2">
+<h2 class="font-title-md text-title-md uppercase tracking-normal text-on-surface leading-snug">
+                ACTA CONJUNTA DE AFORO FÍSICO, RECONOCIMIENTO Y CONTROL INTRUSIVO / NO INTRUSIVO EN PASO FRONTERIZO INTEGRADO
+              </h2>
+<p class="font-label-md text-label-md text-secondary font-semibold mt-1">
+                CENTRO BINACIONAL DE ATENCIÓN EN FRONTERA (CEBAF HUAQUILLAS – TUMBES) • BAHÍA 03
+              </p>
+</div>
+<!-- Metadata Strip -->
+<div class="grid grid-cols-1 sm:grid-cols-3 gap-2 bg-surface-container-low rounded-lg p-3 font-data-mono text-data-mono">
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase">Acta Nº Oficial</span>
+<span class="font-bold text-on-surface">ACT-BIN-2025-08491-AF</span>
+</div>
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase">Fecha y Hora Certificada</span>
+<span class="text-on-surface">18/05/2025 10:45:12 UTC-5</span>
+</div>
+<div class="flex flex-col sm:text-right">
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase">Código CSV</span>
+<span class="font-bold text-secondary">CSV-CAN-9849204-A8F1</span>
+</div>
+</div>
+</div>
+<!-- DOCUMENT BODY BLOCKS -->
+<div class="flex flex-col gap-5 pt-2">
+<!-- CUADRO 1: DATOS GENERALES DE LA OPERACIÓN Y TRÁNSITO -->
+<section class="bg-surface-container-low/40 rounded-xl p-4">
+<div class="flex items-center gap-2 mb-3">
+<div class="w-6 h-6 rounded bg-secondary flex items-center justify-center text-on-secondary">
+<span class="font-label-sm text-label-sm font-bold">1</span>
+</div>
+<h3 class="font-title-sm text-title-sm text-on-surface uppercase tracking-tight">Datos Generales de la Operación y Tránsito Internacional</h3>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3 text-body-sm">
+<div class="bg-surface-container-lowest p-2.5 rounded-lg shadow-sm">
+<span class="font-label-sm text-label-sm text-on-surface-variant block uppercase">Manifiesto MIC / DTA</span>
+<span class="font-data-mono text-data-mono font-bold text-on-surface">MIC/DTA-2025-08491</span>
+</div>
+<div class="bg-surface-container-lowest p-2.5 rounded-lg shadow-sm">
+<span class="font-label-sm text-label-sm text-on-surface-variant block uppercase">Declaración DUA (Perú)</span>
+<span class="font-data-mono text-data-mono text-on-surface">118-2025-10-09312</span>
+</div>
+<div class="bg-surface-container-lowest p-2.5 rounded-lg shadow-sm">
+<span class="font-label-sm text-label-sm text-on-surface-variant block uppercase">Declaración DAI (Ecuador)</span>
+<span class="font-data-mono text-data-mono text-on-surface">028-2025-40-11204</span>
+</div>
+<div class="bg-surface-container-lowest p-2.5 rounded-lg shadow-sm sm:col-span-2">
+<span class="font-label-sm text-label-sm text-on-surface-variant block uppercase">Corredor Logístico y Régimen</span>
+<div class="flex items-center gap-2 mt-0.5">
+<span class="font-title-sm text-title-sm text-on-surface">Machala (El Oro, EC)</span>
+<span class="material-symbols-outlined text-secondary text-[16px]">trending_flat</span>
+<span class="font-title-sm text-title-sm text-on-surface">Puerto Paita (Piura, PE)</span>
+<span class="ml-auto inline-block px-2 py-0.5 rounded bg-surface-container-high font-label-sm text-label-sm text-on-surface-variant">Tránsito CAN Dec. 399</span>
+</div>
+</div>
+<div class="bg-surface-container-lowest p-2.5 rounded-lg shadow-sm">
+<span class="font-label-sm text-label-sm text-on-surface-variant block uppercase">Transportista Andino</span>
+<span class="font-body-md text-body-md font-semibold text-on-surface block">Trans Andinos Norte S.A.</span>
+<span class="font-data-mono text-[10px] text-on-surface-variant">Permiso: CAN-TRA-0492</span>
+</div>
+<div class="bg-surface-container-lowest p-2.5 rounded-lg shadow-sm">
+<span class="font-label-sm text-label-sm text-on-surface-variant block uppercase">Unidad Tractora • Placa</span>
+<div class="flex items-center justify-between">
+<span class="font-data-mono text-data-mono font-bold text-secondary text-[15px]">T8K-910</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Volvo FH 540 (2022)</span>
+</div>
+</div>
+<div class="bg-surface-container-lowest p-2.5 rounded-lg shadow-sm">
+<span class="font-label-sm text-label-sm text-on-surface-variant block uppercase">Semirremolque Frío • Placa</span>
+<div class="flex items-center justify-between">
+<span class="font-data-mono text-data-mono font-bold text-on-surface text-[15px]">R8B-992</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Thermo King Precedent</span>
+</div>
+</div>
+<div class="bg-surface-container-lowest p-2.5 rounded-lg shadow-sm">
+<span class="font-label-sm text-label-sm text-on-surface-variant block uppercase">Conductor Acreditado</span>
+<div class="flex items-center justify-between">
+<span class="font-body-md text-body-md font-semibold text-on-surface">Mario Guamán Ch.</span>
+<span class="inline-flex items-center gap-0.5 text-[#15803D] font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-[14px]">fingerprint</span> Cotejo OK
+                    </span>
+</div>
+<span class="font-data-mono text-[10px] text-on-surface-variant">Licencia: CAN-PE-99419</span>
+</div>
+</div>
+</section>
+<!-- CUADRO 2: DESCRIPCIÓN DE MERCANCÍA Y CONTROL METROLÓGICO / FITOSANITARIO -->
+<section class="bg-surface-container-low/40 rounded-xl p-4">
+<div class="flex items-center gap-2 mb-3">
+<div class="w-6 h-6 rounded bg-secondary flex items-center justify-center text-on-secondary">
+<span class="font-label-sm text-label-sm font-bold">2</span>
+</div>
+<h3 class="font-title-sm text-title-sm text-on-surface uppercase tracking-tight">Descripción de Mercancía y Control Metrológico Fitosanitario</h3>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-4 gap-3">
+<div class="md:col-span-2 bg-surface-container-lowest p-3 rounded-lg shadow-sm flex flex-col justify-between">
+<div>
+<span class="font-label-sm text-label-sm text-on-surface-variant block uppercase">Descripción Arancelaria y Carga</span>
+<p class="font-body-md text-body-md text-on-surface font-medium mt-1">
+                      Banano Cavendish Premium fresco para exportación marítima en contenedor refrigerado.
+                    </p>
+</div>
+<div class="mt-2 pt-2 bg-surface-container-low/50 rounded p-2 flex items-center justify-between font-label-sm text-label-sm">
+<span class="text-on-surface-variant">Partida CAN: <strong class="font-data-mono text-on-surface">0803.90.11.00</strong></span>
+<span class="text-on-surface-variant">Bultos: <strong class="font-data-mono text-on-surface">1,080 cajas (20 pallets)</strong></span>
+</div>
+</div>
+<div class="bg-surface-container-lowest p-3 rounded-lg shadow-sm flex flex-col justify-between">
+<div>
+<span class="font-label-sm text-label-sm text-on-surface-variant block uppercase">Pesaje en Báscula Certificada</span>
+<div class="space-y-1 mt-1 font-data-mono text-body-sm">
+<div class="flex justify-between"><span class="text-on-surface-variant">Peso Bruto:</span> <span class="font-bold">42,180 kg</span></div>
+<div class="flex justify-between"><span class="text-on-surface-variant">Tara Tracto:</span> <span>15,620 kg</span></div>
+<div class="flex justify-between"><span class="text-on-surface-variant">Neto Verif:</span> <span class="text-secondary font-bold">26,560 kg</span></div>
+</div>
+</div>
+<span class="inline-block mt-2 px-1.5 py-0.5 rounded bg-surface-container-high font-label-sm text-[10px] text-on-surface-variant text-center">
+                    Tolerancia: +0.22% (Normativa ±1.0%)
+                  </span>
+</div>
+<div class="bg-surface-container-lowest p-3 rounded-lg shadow-sm flex flex-col justify-between">
+<div>
+<span class="font-label-sm text-label-sm text-on-surface-variant block uppercase">Control Térmico Fitosanitario</span>
+<div class="flex items-center gap-2 mt-2">
+<div class="w-10 h-10 rounded-lg bg-surface-container-high flex items-center justify-center text-secondary">
+<span class="material-symbols-outlined text-[22px]">thermostat</span>
+</div>
+<div>
+<span class="font-data-mono text-headline-lg font-bold text-on-surface leading-none">+13.2 ºC</span>
+<span class="block font-label-sm text-label-sm text-[#15803D] mt-0.5 font-semibold">Óptimo Agrocalidad</span>
+</div>
+</div>
+</div>
+<span class="font-label-sm text-[10px] text-on-surface-variant mt-2">
+                    Certificado SENASA: PE-0982-AGR
+                  </span>
+</div>
+</div>
+</section>
+<!-- CUADRO 3: VERIFICACIÓN DE PRECINTOS Y SELLOS ADUANEROS -->
+<section class="bg-surface-container-low/40 rounded-xl p-4">
+<div class="flex items-center gap-2 mb-3">
+<div class="w-6 h-6 rounded bg-secondary flex items-center justify-center text-on-secondary">
+<span class="font-label-sm text-label-sm font-bold">3</span>
+</div>
+<h3 class="font-title-sm text-title-sm text-on-surface uppercase tracking-tight">Verificación de Precintos Satelitales y Mecánicos</h3>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-3">
+<div class="bg-surface-container-lowest p-3.5 rounded-lg shadow-sm flex items-start gap-3">
+<div class="w-10 h-10 rounded-lg bg-surface-container-high flex items-center justify-center text-secondary shrink-0">
+<span class="material-symbols-outlined text-[20px]">nfc</span>
+</div>
+<div class="flex-1 min-w-0">
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase">Precinto Satelital RFID / GPS</span>
+<span class="px-2 py-0.5 rounded-full bg-surface-container-low text-[#15803D] font-label-sm text-label-sm font-bold">INTEGRO</span>
+</div>
+<p class="font-data-mono text-data-mono font-bold text-on-surface mt-0.5">ID: EC-PE-904128</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">
+                      Batería al 94%. Telemetría satelital sin alertas de corte ni desviación de geocerca en Ruta E25/Panamericana Norte.
+                    </p>
+</div>
+</div>
+<div class="bg-surface-container-lowest p-3.5 rounded-lg shadow-sm flex items-start gap-3">
+<div class="w-10 h-10 rounded-lg bg-surface-container-high flex items-center justify-center text-secondary shrink-0">
+<span class="material-symbols-outlined text-[20px]">lock_reset</span>
+</div>
+<div class="flex-1 min-w-0">
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase">Sellos de Origen y Reemplazo</span>
+<span class="px-2 py-0.5 rounded bg-surface-container-low text-on-surface font-label-sm text-label-sm font-semibold">RETIRO AUTORIZADO</span>
+</div>
+<p class="font-data-mono text-data-mono text-on-surface mt-0.5">Retirados: <span class="font-semibold">SENAE-GYE-88190 / 88191</span></p>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">
+                      Nuevo precinto binacional colocado para tránsito peruano: <strong class="font-data-mono text-secondary">CAN-PE-550192</strong>.
+                    </p>
+</div>
+</div>
+</div>
+</section>
+<!-- CUADRO 4: DICTAMEN DE RECONOCIMIENTO FÍSICO, ESCÁNER Y CANINO -->
+<section class="bg-surface-container-low/40 rounded-xl p-4">
+<div class="flex items-center gap-2 mb-3">
+<div class="w-6 h-6 rounded bg-secondary flex items-center justify-center text-on-secondary">
+<span class="font-label-sm text-label-sm font-bold">4</span>
+</div>
+<h3 class="font-title-sm text-title-sm text-on-surface uppercase tracking-tight">Dictamen Pericial del Reconocimiento Físico e Intrusivo / No Intrusivo</h3>
+</div>
+<!-- Inspection Pills -->
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-3 mb-3">
+<div class="bg-surface-container-lowest p-3 rounded-lg shadow-sm flex items-center gap-3">
+<div class="w-8 h-8 rounded-full bg-surface-container-high flex items-center justify-center text-secondary">
+<span class="material-symbols-outlined text-[18px]">radiology</span>
+</div>
+<div class="min-w-0">
+<span class="font-label-sm text-label-sm text-on-surface-variant block uppercase">Escáner Rayos X (Gantry CEBAF)</span>
+<span class="font-body-md text-body-md font-semibold text-on-surface">Densidad Homogénea • Sin Bultos Ocultos</span>
+</div>
+</div>
+<div class="bg-surface-container-lowest p-3 rounded-lg shadow-sm flex items-center gap-3">
+<div class="w-8 h-8 rounded-full bg-surface-container-high flex items-center justify-center text-secondary">
+<span class="material-symbols-outlined text-[18px]">pets</span>
+</div>
+<div class="min-w-0">
+<span class="font-label-sm text-label-sm text-on-surface-variant block uppercase">Guía Canino K-9 Antinarcóticos</span>
+<span class="font-body-md text-body-md font-semibold text-[#15803D]">Inspección Negativa / Sin Marcaje</span>
+</div>
+</div>
+</div>
+<!-- Final Verdict Box -->
+<div class="bg-surface-container-lowest p-4 rounded-xl shadow-sm">
+<div class="flex items-start gap-3">
+<span class="material-symbols-outlined text-[#15803D] text-[24px] mt-0.5" style="font-variation-settings: 'FILL' 1;">gavel</span>
+<div class="flex-1">
+<span class="font-label-sm text-label-sm text-[#15803D] uppercase font-bold tracking-wider">RESOLUCIÓN VINCULANTE BINACIONAL DE LEVANTE</span>
+<p class="font-body-md text-body-md text-on-surface font-semibold mt-1 leading-relaxed">
+                      "LA MERCANCÍA INSPECCIONADA COINCIDE PLENAMENTE EN ESPECIE, CALIDAD Y CANTIDAD CON EL MANIFIESTO INTERNACIONAL MIC/DTA-2025-08491 Y FACTURAS COMERCIALES. NO SE DETECTARON MERCANCÍAS NO DECLARADAS NI ANOMALÍAS ARANCELARIAS. SE AUTORIZA EL LEVANTE, LA CONTINUACIÓN DEL VIAJE INTERNACIONAL Y EL REGISTRO EN VUCE/ECUAPASS."
+                    </p>
+</div>
+</div>
+</div>
+</section>
+<!-- 5. DUAL PKI DIGITAL SIGNATURES & OFFICIAL SEALS -->
+<section class="mt-4 pt-6 bg-surface-container-lowest">
+<div class="text-center mb-4">
+<span class="font-label-sm text-label-sm text-secondary uppercase tracking-widest font-semibold">
+                  SUSCRIPCIÓN DIGITAL VINCULANTE • FIRMA ELECTRÓNICA AVANZADA (DECISIÓN 587 CAN)
+                </span>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+<!-- Ecuador Inspector Signature Card -->
+<div class="bg-surface-container-low/50 p-4 rounded-xl shadow-sm flex flex-col justify-between">
+<div class="flex items-start justify-between gap-2">
+<div>
+<span class="font-label-sm text-label-sm text-on-surface-variant block uppercase">Funcionario Aduanero Ecuador</span>
+<h4 class="font-title-sm text-title-sm text-on-surface mt-0.5">Insp. Carlos Morales V.</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Fiscalizador Especializado SENAE</p>
+<p class="font-data-mono text-[11px] text-on-surface-variant mt-1">RUC: 1709482910001 • CEBAF Huaquillas</p>
+</div>
+<!-- QR Box Dummy representation -->
+<div class="w-16 h-16 bg-surface-container-lowest rounded-lg p-1.5 shadow-sm flex flex-col items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-on-surface text-[34px]">qr_code_2</span>
+<span class="font-data-mono text-[8px] text-on-surface-variant mt-0.5">BCE PKI</span>
+</div>
+</div>
+<div class="mt-3 pt-2 bg-surface-container-lowest/80 rounded p-2 text-[11px] font-data-mono text-on-surface-variant space-y-0.5">
+<div class="flex justify-between"><span>Certificado:</span> <strong class="text-on-surface">Banco Central del Ecuador RSA-4096</strong></div>
+<div class="flex justify-between"><span>Sello de Tiempo:</span> <span>18/05/2025 10:44:02 UTC-5</span></div>
+<div class="flex justify-between text-[#15803D] font-bold"><span>OCSP Validez:</span> <span>REVOKED = FALSE (VIGENTE)</span></div>
+</div>
+</div>
+<!-- Peru Inspector Signature Card -->
+<div class="bg-surface-container-low/50 p-4 rounded-xl shadow-sm flex flex-col justify-between">
+<div class="flex items-start justify-between gap-2">
+<div>
+<span class="font-label-sm text-label-sm text-on-surface-variant block uppercase">Funcionario Aduanero Perú</span>
+<h4 class="font-title-sm text-title-sm text-on-surface mt-0.5">Ing. Roberto Peña L.</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Oficial de Reconocimiento Físico SUNAT</p>
+<p class="font-data-mono text-[11px] text-on-surface-variant mt-1">DNI: 09849201 • Intendencia Tumbes</p>
+</div>
+<div class="w-16 h-16 bg-surface-container-lowest rounded-lg p-1.5 shadow-sm flex flex-col items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-on-surface text-[34px]">qr_code_2</span>
+<span class="font-data-mono text-[8px] text-on-surface-variant mt-0.5">RENIEC</span>
+</div>
+</div>
+<div class="mt-3 pt-2 bg-surface-container-lowest/80 rounded p-2 text-[11px] font-data-mono text-on-surface-variant space-y-0.5">
+<div class="flex justify-between"><span>Certificado:</span> <strong class="text-on-surface">RENIEC / SUNAT SHA-256 with ECDSA</strong></div>
+<div class="flex justify-between"><span>Sello de Tiempo:</span> <span>18/05/2025 10:45:12 UTC-5</span></div>
+<div class="flex justify-between text-[#15803D] font-bold"><span>OCSP Validez:</span> <span>CERT_OK • NO REPUDIO</span></div>
+</div>
+</div>
+</div>
+<!-- CAN Central Legal Banner -->
+<div class="mt-4 p-2.5 rounded-lg bg-surface-container text-center">
+<span class="font-label-sm text-label-sm text-on-surface font-semibold tracking-wide">
+                  • DOCUMENTO MATRIZ FIRMADO ELECTRÓNICAMENTE CON VALIDEZ PLENA, FE PÚBLICA Y NO REPUDIO EN ECUADOR Y PERÚ •
+                </span>
+</div>
+</section>
+</div>
+<!-- Document Footer Pagination -->
+<footer class="mt-8 pt-4 flex flex-col sm:flex-row items-center justify-between font-data-mono text-[11px] text-on-surface-variant gap-2">
+<span>Sistema Binacional TransporteOps v4.8 • Operador CEBAF Huaquillas-Tumbes</span>
+<span class="font-bold">Hoja 1 de 2 • Expediente T8K-910 / ACT-AF-2025-08491</span>
+</footer>
+</article>
+</section>
+<!-- ======================================================== -->
+<!-- RIGHT COLUMN: FORENSIC, CRYPTO & EXPORT TOOLBAR (35%)   -->
+<!-- ======================================================== -->
+<aside class="lg:col-span-4 flex flex-col gap-space-md">
+<!-- CARD 1: EXPORT & FORMAT ENGINE -->
+<div class="w-full bg-surface-container-lowest shadow-md rounded-xl p-space-md">
+<div class="flex items-center justify-between pb-3">
+<div class="flex items-center gap-2">
+<div class="w-8 h-8 rounded-lg bg-surface-container-high flex items-center justify-center text-secondary">
+<span class="material-symbols-outlined text-[20px]">file_export</span>
+</div>
+<h3 class="font-title-sm text-title-sm text-on-surface">Exportación y Formatos</h3>
+</div>
+<span class="px-2 py-0.5 rounded bg-surface-container-high text-secondary font-label-sm text-label-sm font-bold">OFICIAL</span>
+</div>
+<!-- Export Preset Tabs -->
+<div class="flex flex-col gap-2 mt-2">
+<label class="font-label-sm text-label-sm text-on-surface-variant uppercase">Estándar Documental</label>
+<div class="grid grid-cols-3 gap-1.5 p-1 bg-surface-container-low rounded-lg">
+<button class="py-2 px-1 text-center rounded bg-surface-container-lowest shadow-sm font-label-md text-label-md text-on-surface font-semibold" type="button">
+                PDF/A-3b
+              </button>
+<button class="py-2 px-1 text-center rounded text-on-surface-variant hover:text-on-surface font-label-md text-label-md transition-colors" type="button">
+                JSON X.509
+              </button>
+<button class="py-2 px-1 text-center rounded text-on-surface-variant hover:text-on-surface font-label-md text-label-md transition-colors" type="button">
+                XML UBL 2.1
+              </button>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-0.5">
+              PDF/A-3b garantiza preservación legal fiduciaria por 20 años en repositorios judiciales de la Comunidad Andina.
+            </p>
+</div>
+<!-- Export Toggles / Options -->
+<div class="flex flex-col gap-2.5 mt-4 pt-3 bg-surface-container-lowest">
+<label class="flex items-center gap-2.5 cursor-pointer select-none">
+<input checked="" class="w-4 h-4 rounded text-secondary focus:ring-secondary cursor-pointer" type="checkbox"/>
+<span class="font-body-sm text-body-sm text-on-surface">Incluir radiografías de escáner Rayos X en anexo</span>
+</label>
+<label class="flex items-center gap-2.5 cursor-pointer select-none">
+<input checked="" class="w-4 h-4 rounded text-secondary focus:ring-secondary cursor-pointer" type="checkbox"/>
+<span class="font-body-sm text-body-sm text-on-surface">Adjuntar certificado de pesaje continuo báscula</span>
+</label>
+<label class="flex items-center gap-2.5 cursor-pointer select-none">
+<input checked="" class="w-4 h-4 rounded text-secondary focus:ring-secondary cursor-pointer" type="checkbox"/>
+<span class="font-body-sm text-body-sm text-on-surface">Incrustar metadatos XMP de firma forense RFC 3161</span>
+</label>
+</div>
+<!-- Main CTA Download Button -->
+<button class="w-full mt-5 h-12 rounded-lg bg-secondary text-on-secondary font-title-sm text-title-sm flex items-center justify-center gap-2 shadow-sm hover:bg-secondary-container transition-all" id="btnMainDownloadAction" type="button">
+<span class="material-symbols-outlined text-[20px]">download_for_offline</span>
+<span>Generar y Descargar PDF (842 KB)</span>
+</button>
+<div class="flex items-center justify-center gap-1.5 mt-2 text-on-surface-variant font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-[14px]">lock</span>
+            Cifrado AES-256 • Sello Electrónico Acreditado
+          </div>
+</div>
+<!-- CARD 2: FORENSIC CRYPTOGRAPHY & LEDGER VERIFICATION -->
+<div class="w-full bg-surface-container-lowest shadow-md rounded-xl p-space-md">
+<div class="flex items-center justify-between pb-3">
+<div class="flex items-center gap-2">
+<div class="w-8 h-8 rounded-lg bg-surface-container-high flex items-center justify-center text-secondary">
+<span class="material-symbols-outlined text-[20px]">enhanced_encryption</span>
+</div>
+<h3 class="font-title-sm text-title-sm text-on-surface">Criptografía y Auditoría</h3>
+</div>
+<span class="w-2.5 h-2.5 rounded-full bg-[#15803D]"></span>
+</div>
+<div class="space-y-3 mt-2">
+<!-- SHA-256 Hash Display -->
+<div class="p-2.5 rounded-lg bg-surface-container-low flex flex-col gap-1">
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase font-semibold">Resumen Criptográfico SHA-256</span>
+<button class="text-secondary hover:text-on-surface transition-colors flex items-center gap-0.5 font-label-sm text-label-sm" id="btnCopyHash" title="Copiar Hash" type="button">
+<span class="material-symbols-outlined text-[14px]">content_copy</span> Copiar
+                </button>
+</div>
+<code class="font-data-mono text-[11px] text-on-surface break-all bg-surface-container-lowest p-1.5 rounded">
+                b4c91a7e28df90ef881023a105cbf92b347102eefac88319e9104819e9fa3180
+              </code>
+</div>
+<!-- Merkle & Blockchain Status -->
+<div class="flex items-center justify-between p-2.5 rounded-lg bg-surface-container-low font-data-mono text-data-mono">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-secondary text-[18px]">hub</span>
+<div>
+<span class="font-label-sm text-label-sm text-on-surface-variant block uppercase">Árbol Merkle • Ledger CAN</span>
+<span class="font-bold text-on-surface">Bloque #849204</span>
+</div>
+</div>
+<span class="inline-flex items-center gap-1 text-[#15803D] font-label-sm text-label-sm font-semibold">
+<span class="material-symbols-outlined text-[14px]" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+                CONFIRMADO
+              </span>
+</div>
+<!-- Hardware Token Status -->
+<div class="flex items-center justify-between p-2.5 rounded-lg bg-surface-container-low">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-secondary text-[18px]">vpn_key</span>
+<div>
+<span class="font-label-sm text-label-sm text-on-surface-variant block uppercase">Hardware Token FIDO2</span>
+<span class="font-body-sm text-body-sm font-semibold text-on-surface">YubiKey 5 FIPS • Acreditado</span>
+</div>
+</div>
+<span class="px-2 py-0.5 rounded bg-surface-container-high font-label-sm text-[10px] text-secondary font-bold">
+                UV / UP OK
+              </span>
+</div>
+<!-- TSA Timestamp RFC 3161 -->
+<div class="p-2.5 rounded-lg bg-surface-container-low flex flex-col gap-0.5">
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase">Sello de Tiempo Certificado (TSA RFC 3161)</span>
+<div class="flex items-center justify-between text-body-sm">
+<span class="font-data-mono text-on-surface">2025-05-18T10:45:12.104-05:00</span>
+<span class="text-[#15803D] font-label-sm text-label-sm font-semibold">±1ms Atómico</span>
+</div>
+</div>
+</div>
+</div>
+<!-- CARD 3: AUTOMATED BINATIONAL DISPATCH SYNC -->
+<div class="w-full bg-surface-container-lowest shadow-md rounded-xl p-space-md">
+<div class="flex items-center justify-between pb-3">
+<div class="flex items-center gap-2">
+<div class="w-8 h-8 rounded-lg bg-surface-container-high flex items-center justify-center text-secondary">
+<span class="material-symbols-outlined text-[20px]">sync_saved_locally</span>
+</div>
+<h3 class="font-title-sm text-title-sm text-on-surface">Sincronización Aduanera</h3>
+</div>
+<span class="font-label-sm text-label-sm text-[#15803D] font-bold">AUTOMATIZADO</span>
+</div>
+<div class="space-y-2.5 mt-2">
+<!-- SENAE Node Status -->
+<div class="flex items-center justify-between p-2.5 rounded-lg bg-surface-container-low">
+<div class="flex items-center gap-2.5">
+<span class="w-2 h-2 rounded-full bg-[#15803D]"></span>
+<div>
+<span class="font-body-md text-body-md font-semibold text-on-surface block">SENAE ECUAPASS (Ecuador)</span>
+<span class="font-data-mono text-[11px] text-on-surface-variant">WS-SOAP • ACK-200 OK Recibido</span>
+</div>
+</div>
+<span class="material-symbols-outlined text-[#15803D] text-[18px]">done_all</span>
+</div>
+<!-- SUNAT Node Status -->
+<div class="flex items-center justify-between p-2.5 rounded-lg bg-surface-container-low">
+<div class="flex items-center gap-2.5">
+<span class="w-2 h-2 rounded-full bg-[#15803D]"></span>
+<div>
+<span class="font-body-md text-body-md font-semibold text-on-surface block">SUNAT VUCE / Aduanet (Perú)</span>
+<span class="font-data-mono text-[11px] text-on-surface-variant">REST OAuth2 • Levante Aprobado</span>
+</div>
+</div>
+<span class="material-symbols-outlined text-[#15803D] text-[18px]">done_all</span>
+</div>
+<!-- Field Notification Status -->
+<div class="flex items-center justify-between p-2.5 rounded-lg bg-surface-container-low">
+<div class="flex items-center gap-2.5">
+<span class="w-2 h-2 rounded-full bg-secondary"></span>
+<div>
+<span class="font-body-md text-body-md font-semibold text-on-surface block">Alertas a Campo (Chofer / Agente)</span>
+<span class="font-data-mono text-[11px] text-on-surface-variant">SMS + Push App • Despachado</span>
+</div>
+</div>
+<span class="material-symbols-outlined text-secondary text-[18px]">send</span>
+</div>
+</div>
+<!-- Bottom Actions -->
+<div class="pt-4 flex flex-col gap-2">
+<button class="w-full h-10 rounded-lg bg-surface-container-low text-on-surface font-label-lg text-label-lg hover:bg-surface-container-high transition-colors flex items-center justify-center gap-1.5" type="button">
+<span class="material-symbols-outlined text-[18px]">view_timeline</span>
+<span>Ver Ficha de Bloque #849204</span>
+</button>
+<button class="w-full h-10 rounded-lg bg-surface-container-low text-on-surface-variant font-label-lg text-label-lg hover:text-on-surface hover:bg-surface-container-high transition-colors flex items-center justify-center gap-1.5" type="button">
+<span class="material-symbols-outlined text-[18px]">arrow_back</span>
+<span>Volver a Bahías de Aforo</span>
+</button>
+</div>
+</div>
+</aside>
+</div>
+</main>
+<!-- NOTIFICATION TOAST (TRIGGERED ON ACTION) -->
+<div class="fixed bottom-6 right-6 z-50 transform translate-y-20 opacity-0 transition-all duration-300 pointer-events-none" id="toastNotification">
+<div class="bg-primary-container text-on-secondary px-4 py-3 rounded-xl shadow-xl flex items-center gap-3">
+<span class="material-symbols-outlined text-[#15803D] text-[22px]">check_circle</span>
+<div class="flex flex-col">
+<span class="font-title-sm text-title-sm leading-tight text-on-secondary" id="toastTitle">Documento Descargado</span>
+<span class="font-body-sm text-body-sm text-on-primary-container" id="toastMessage">El PDF oficial con firma digital ha sido generado.</span>
+</div>
+</div>
+</div>
+</div>
+<script>
+  (function initActaViewer() {
+    const toast = document.getElementById('toastNotification');
+    const toastTitle = document.getElementById('toastTitle');
+    const toastMessage = document.getElementById('toastMessage');
+
+    function showToast(title, message) {
+      if (!toast) return;
+      toastTitle.textContent = title;
+      toastMessage.textContent = message;
+      toast.classList.remove('translate-y-20', 'opacity-0', 'pointer-events-none');
+      toast.classList.add('translate-y-0', 'opacity-100');
+      
+      setTimeout(() => {
+        toast.classList.remove('translate-y-0', 'opacity-100');
+        toast.classList.add('translate-y-20', 'opacity-0', 'pointer-events-none');
+      }, 3500);
+    }
+
+    const btnDownloadHeader = document.getElementById('btnDownloadHeader');
+    const btnMainDownload = document.getElementById('btnMainDownloadAction');
+    const btnVerifyCSV = document.getElementById('btnVerifyCSV');
+    const btnSendWS = document.getElementById('btnSendWS');
+    const btnCopyHash = document.getElementById('btnCopyHash');
+
+    if (btnDownloadHeader) {
+      btnDownloadHeader.addEventListener('click', () => {
+        showToast('Descarga Iniciada', 'Descargando ACT-BIN-2025-08491-AF.pdf con firmas PKI.');
+      });
+    }
+
+    if (btnMainDownload) {
+      btnMainDownload.addEventListener('click', () => {
+        showToast('Generación PDF/A-3b Completa', 'Archivo certificado compilado (842 KB) guardado en su equipo.');
+      });
+    }
+
+    if (btnVerifyCSV) {
+      btnVerifyCSV.addEventListener('click', () => {
+        showToast('Validación CSV Exitosa', 'Código CSV-CAN-9849204-A8F1 cotejado en la base central CAN.');
+      });
+    }
+
+    if (btnSendWS) {
+      btnSendWS.addEventListener('click', () => {
+        showToast('Sincronización Web Service', 'Respuesta HTTP 200 OK de SENAE Ecuapass y SUNAT VUCE.');
+      });
+    }
+
+    if (btnCopyHash) {
+      btnCopyHash.addEventListener('click', () => {
+        const hash = 'b4c91a7e28df90ef881023a105cbf92b347102eefac88319e9104819e9fa3180';
+        if (navigator.clipboard) {
+          navigator.clipboard.writeText(hash).then(() => {
+            showToast('Hash SHA-256 Copiado', 'Hash copiado al portapapeles para cotejo forense.');
+          });
+        } else {
+          showToast('Hash Seleccionado', hash.substring(0, 16) + '...');
+        }
+      });
+    }
+  })();
+</script></main></div></body></html>

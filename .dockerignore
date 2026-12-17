@@ -1,0 +1,13 @@
+node_modules
+**/node_modules
+**/dist
+.git
+.env
+.env.*.local
+**/.env
+.local-postgres
+backend/data
+*.log
+test-results
+playwright-report
+.browser-qa

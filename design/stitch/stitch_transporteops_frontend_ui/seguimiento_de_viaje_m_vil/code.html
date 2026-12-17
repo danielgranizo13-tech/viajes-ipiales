@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+
+<html lang="es"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" name="viewport"/><meta content="mobile_tab" name="shell-type"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@500;600&amp;display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{width:100vw;margin:0;padding:0;}body{overscroll-behavior:none;}.pb-safe{padding-bottom:env(safe-area-inset-bottom,0px);}.pt-safe{padding-top:env(safe-area-inset-top,0px);}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { colors: { "on-tertiary": "#ffffff", "on-primary-container": "#77849c", "surface-container-lowest": "#ffffff", "tertiary-fixed-dim": "#b6c4ff", "primary-container": "#0e1c2f", "surface-variant": "#d3e4fe", "inverse-surface": "#213145", "secondary-container": "#316bf3", "secondary-fixed": "#dbe1ff", "error-container": "#ffdad6", "on-primary-fixed-variant": "#3a475c", "on-primary-fixed": "#0e1c2f", "outline-variant": "#c5c6cd", "on-surface-variant": "#44474c", "surface-bright": "#f8f9ff", "surface-container": "#e5eeff", "surface-tint": "#525f75", "secondary": "#0051d5", "on-secondary-container": "#fefcff", "on-tertiary-container": "#6780d3", "surface-dim": "#cbdbf5", "primary-fixed": "#d6e3fe", "error": "#ba1a1a", "inverse-primary": "#bac7e1", "on-tertiary-fixed": "#00164e", "on-surface": "#0b1c30", "surface-container-highest": "#d3e4fe", "on-secondary": "#ffffff", "surface": "#f8f9ff", "on-primary": "#ffffff", "on-background": "#0b1c30", "primary": "#000000", "on-tertiary-fixed-variant": "#264191", "tertiary": "#000000", "on-error-container": "#93000a", "background": "#f8f9ff", "primary-fixed-dim": "#bac7e1", "on-secondary-fixed-variant": "#003ea8", "tertiary-container": "#00164e", "inverse-on-surface": "#eaf1ff", "on-secondary-fixed": "#00174b", "surface-container-low": "#eff4ff", "surface-container-high": "#dce9ff", "on-error": "#ffffff", "tertiary-fixed": "#dce1ff", "outline": "#75777d", "secondary-fixed-dim": "#b4c5ff" }, borderRadius: { "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px" }, spacing: { "space-xs": "0.25rem", "space-2xl": "3rem", "space-xl": "2rem", "space-lg": "1.5rem", "gutter-desktop": "1.5rem", "margin": "1rem", "space-sm": "0.5rem", "space-md": "1rem", "margin-desktop": "2rem", "gutter": "1rem" }, fontFamily: { "body-sm": ["Inter"], "body-lg": ["Inter"], "headline-lg": ["Inter"], "label-md": ["Inter"], "data-mono": ["JetBrains Mono"], "label-sm": ["Inter"], "headline-xl": ["Inter"], "body-md": ["Inter"], "title-sm": ["Inter"], "title-md": ["Inter"], "headline-lg-mobile": ["Inter"], "label-lg": ["Inter"], "headline-xl-mobile": ["Inter"] }, fontSize: { "body-sm": ["12px", { "lineHeight": "16px", "fontWeight": "400" }], "body-lg": ["16px", { "lineHeight": "24px", "fontWeight": "400" }], "headline-lg": ["24px", { "lineHeight": "32px", "letterSpacing": "-0.01em", "fontWeight": "600" }], "label-md": ["12px", { "lineHeight": "16px", "letterSpacing": "0.02em", "fontWeight": "600" }], "data-mono": ["13px", { "lineHeight": "18px", "fontWeight": "500" }], "label-sm": ["11px", { "lineHeight": "14px", "letterSpacing": "0.04em", "fontWeight": "700" }], "headline-xl": ["36px", { "lineHeight": "44px", "letterSpacing": "-0.02em", "fontWeight": "700" }], "body-md": ["14px", { "lineHeight": "20px", "fontWeight": "400" }], "title-sm": ["16px", { "lineHeight": "22px", "fontWeight": "600" }], "title-md": ["18px", { "lineHeight": "24px", "fontWeight": "600" }], "headline-lg-mobile": ["20px", { "lineHeight": "28px", "fontWeight": "600" }], "label-lg": ["14px", { "lineHeight": "20px", "fontWeight": "500" }], "headline-xl-mobile": ["28px", { "lineHeight": "36px", "letterSpacing": "-0.01em", "fontWeight": "700" }] } } } }</script><style>body { min-height: max(884px, 100dvh); }</style><style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head><body class="bg-surface font-body-md text-body-md text-on-surface flex flex-col min-h-screen selection:bg-secondary-fixed"><header class="fixed top-0 w-full z-50 bg-surface/90 backdrop-blur-xl shadow-[0_1px_8px_rgba(0,0,0,0.04)] pt-safe"><div class="h-16 px-margin flex items-center justify-between gap-space-sm"><div class="flex items-center gap-space-sm min-w-0"><div class="w-9 h-9 rounded-lg bg-primary flex items-center justify-center flex-shrink-0"><span class="material-symbols-outlined text-on-primary text-[20px]">local_shipping</span></div><div class="flex flex-col min-w-0"><div class="flex items-center gap-space-xs"><span class="font-title-sm text-title-sm text-on-surface tracking-tight truncate">TransporteOps</span></div><div class="flex items-center gap-1.5"><span class="inline-block w-2 h-2 rounded-full bg-emerald-600 animate-pulse"></span><span class="font-data-mono text-body-sm text-on-surface-variant font-medium tracking-tight truncate">BINACIONAL: EC-PE EN LÍNEA</span></div></div></div><div class="flex items-center gap-1 flex-shrink-0"><button aria-label="Alertas operativas" class="w-11 h-11 rounded-lg flex items-center justify-center text-on-surface-variant hover:text-on-surface relative transition-colors"><span class="material-symbols-outlined text-[22px]">notifications</span><span class="absolute top-2.5 right-2.5 w-2 h-2 rounded-full bg-error ring-2 ring-surface"></span></button><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center ml-1 flex-shrink-0"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></div></header><main class="flex-1 flex flex-col relative w-full px-margin pt-16 pb-24 bg-surface"><div class="flex flex-col w-full pb-6 space-y-4">
+<!-- Cabecera de Navegación Rápida & Búsqueda -->
+<div class="flex items-center justify-between bg-surface-container-low p-space-sm rounded-xl">
+<button aria-label="Volver al listado de viajes" class="flex items-center gap-1.5 h-11 px-3 rounded-lg bg-surface-container-lowest text-on-surface shadow-sm active:scale-95 transition-transform" type="button">
+<span class="material-symbols-outlined text-[20px] text-secondary">arrow_back</span>
+<span class="font-label-md text-label-md">Viajes</span>
+</button>
+<div class="flex items-center gap-1.5">
+<button aria-label="Búsqueda rápida de viaje" class="flex items-center justify-center w-11 h-11 rounded-lg bg-surface-container-lowest text-on-surface-variant shadow-sm active:scale-95 transition-transform" type="button">
+<span class="material-symbols-outlined text-[20px]">search</span>
+</button>
+<button aria-label="Escanear código QR de manifiesto" class="flex items-center justify-center w-11 h-11 rounded-lg bg-surface-container-lowest text-on-surface-variant shadow-sm active:scale-95 transition-transform" type="button">
+<span class="material-symbols-outlined text-[20px]">qr_code_scanner</span>
+</button>
+</div>
+</div>
+<!-- Tarjeta de Identificación del Viaje & Estado -->
+<div class="bg-surface-container-lowest p-4 rounded-xl shadow-sm space-y-3">
+<div class="flex items-center justify-between gap-2">
+<div class="min-w-0">
+<span class="font-data-mono text-body-sm font-semibold text-secondary tracking-tight">#VIA-2025-0892</span>
+<span class="block font-data-mono text-body-sm text-on-surface-variant truncate">CAN: MCI-EC-2025-419</span>
+</div>
+<div class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-error-container text-on-error-container">
+<span class="material-symbols-outlined text-[15px]" style="font-variation-settings: 'FILL' 1;">warning</span>
+<span class="font-label-sm text-label-sm uppercase">Atrasado (+6h)</span>
+</div>
+</div>
+<!-- Ruta visual destacada -->
+<div class="bg-surface-container-low p-3 rounded-lg flex items-center justify-between">
+<div class="flex flex-col min-w-0">
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase">Origen</span>
+<span class="font-title-sm text-title-sm text-on-surface truncate">Quito [EC]</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant truncate">Carcelén Frío</span>
+</div>
+<div class="flex flex-col items-center px-2 flex-shrink-0">
+<span class="font-label-sm text-label-sm text-secondary font-semibold">Corredor Norte</span>
+<div class="flex items-center text-secondary gap-1 mt-0.5">
+<span class="w-6 h-0.5 bg-secondary"></span>
+<span class="material-symbols-outlined text-[18px]">local_shipping</span>
+<span class="w-6 h-0.5 bg-secondary"></span>
+</div>
+</div>
+<div class="flex flex-col items-end min-w-0 text-right">
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase">Destino</span>
+<span class="font-title-sm text-title-sm text-on-surface truncate">Ipiales [CO-PE]</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant truncate">Patio Binacional</span>
+</div>
+</div>
+</div>
+<!-- Tarjeta Unidad, Conductor y Semáforo de Retorno -->
+<div class="bg-surface-container-lowest p-4 rounded-xl shadow-sm space-y-3.5">
+<div class="flex items-start justify-between gap-3">
+<div class="flex items-center gap-3 min-w-0">
+<div class="w-12 h-12 rounded-lg bg-surface-container flex items-center justify-center flex-shrink-0 text-on-surface">
+<span class="material-symbols-outlined text-[28px]">rv_hookup</span>
+</div>
+<div class="min-w-0">
+<div class="flex items-center gap-2">
+<span class="font-data-mono text-title-sm text-on-surface font-semibold">PBX-1234</span>
+<span class="px-2 py-0.5 rounded bg-surface-container-high text-on-surface-variant font-label-sm text-label-sm">T680</span>
+</div>
+<span class="block font-body-sm text-body-sm text-on-surface-variant truncate">TransAndina Express S.A.</span>
+</div>
+</div>
+</div>
+<!-- Contacto Directo Conductor -->
+<div class="flex items-center justify-between p-2.5 rounded-lg bg-surface-container-low">
+<div class="flex items-center gap-2.5 min-w-0">
+<div class="w-9 h-9 rounded-full bg-surface-container-high flex items-center justify-center text-on-surface">
+<span class="material-symbols-outlined text-[20px]">person</span>
+</div>
+<div class="min-w-0">
+<span class="block font-title-sm text-title-sm text-on-surface truncate">Manuel Soria</span>
+<span class="block font-data-mono text-body-sm text-on-surface-variant truncate">+593 99 876 5432</span>
+</div>
+</div>
+<a aria-label="Llamar al conductor Manuel Soria" class="flex items-center justify-center h-11 px-3.5 rounded-lg bg-secondary text-on-secondary shadow-sm active:scale-95 transition-transform flex-shrink-0" href="tel:+593998765432">
+<span class="material-symbols-outlined text-[20px] mr-1">call</span>
+<span class="font-label-md text-label-md">Llamar</span>
+</a>
+</div>
+<!-- Recuadro Semáforo Operativo -->
+<div class="p-3 rounded-lg bg-error-container text-on-error-container space-y-1.5">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 1;">error</span>
+<span class="font-label-md text-label-md uppercase tracking-wider">Semáforo: NO DISPONIBLE</span>
+</div>
+<span class="font-data-mono text-body-sm font-semibold">Bloqueo P2</span>
+</div>
+<p class="font-body-sm text-body-sm">
+<strong class="font-semibold">Causa:</strong> Retención en SENAE Rumichaca por aforo físico e inspección fito/zoosanitaria.
+      </p>
+<div class="flex items-center justify-between pt-1 text-on-error-container">
+<span class="font-label-sm text-label-sm uppercase">Liberación estimada:</span>
+<span class="font-data-mono text-label-md font-bold">30 Oct, 04:00 AM</span>
+</div>
+</div>
+</div>
+<!-- Botones de Acción Operativa Gigantes (Aptos para Guantes) -->
+<div class="space-y-2 pt-1">
+<span class="block font-label-md text-label-md text-on-surface-variant uppercase px-1">Acciones de Campo</span>
+<div class="grid grid-cols-1 gap-2.5">
+<button class="w-full h-14 rounded-xl bg-secondary text-on-secondary shadow-md active:bg-secondary-container flex items-center justify-center gap-2.5 transition-transform active:scale-[0.98]" type="button">
+<span class="material-symbols-outlined text-[24px]">task_alt</span>
+<span class="font-title-sm text-title-sm">Registrar Evento de Control</span>
+</button>
+<div class="grid grid-cols-2 gap-2">
+<button class="h-12 rounded-xl bg-error text-on-error shadow-sm flex items-center justify-center gap-1.5 active:scale-[0.98] transition-transform" type="button">
+<span class="material-symbols-outlined text-[20px]">report</span>
+<span class="font-label-lg text-label-lg">Incidente</span>
+</button>
+<button class="h-12 rounded-xl bg-surface-container-high text-on-surface shadow-sm flex items-center justify-center gap-1.5 active:scale-[0.98] transition-transform" type="button">
+<span class="material-symbols-outlined text-[20px]">published_with_changes</span>
+<span class="font-label-lg text-label-lg">Confirmar Retorno</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Telemetría en Vivo & Alerta de Cadena de Frío -->
+<div class="bg-surface-container-lowest p-3.5 rounded-xl shadow-sm flex items-center justify-between">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-lg bg-surface-container-low flex items-center justify-center text-secondary">
+<span class="material-symbols-outlined text-[22px]">ac_unit</span>
+</div>
+<div>
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase">Termógrafo #R-04</span>
+<div class="flex items-center gap-1.5">
+<span class="font-data-mono text-title-md font-bold text-on-surface">-18.4 °C</span>
+<span class="w-2 h-2 rounded-full bg-emerald-600"></span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Rango OK</span>
+</div>
+</div>
+</div>
+<div class="text-right">
+<span class="font-label-sm text-label-sm text-on-surface-variant">Batería Reefer</span>
+<span class="block font-data-mono text-body-sm font-semibold text-on-surface">94% • Diésel 82%</span>
+</div>
+</div>
+<!-- Línea de Tiempo Vertical: 8 Etapas Operativas -->
+<div class="bg-surface-container-lowest p-4 rounded-xl shadow-sm space-y-3">
+<div class="flex items-center justify-between">
+<span class="font-title-sm text-title-sm text-on-surface">Bitácora del Viaje</span>
+<span class="font-label-sm text-label-sm text-secondary bg-surface-container px-2 py-0.5 rounded">Etapa 4 de 8</span>
+</div>
+<div class="relative pl-6 space-y-5 before:absolute before:left-3 before:top-2 before:bottom-3 before:w-0.5 before:bg-surface-container-high">
+<!-- 1. Planificación (Completado) -->
+<div class="relative group">
+<div class="absolute -left-6 top-0 w-6 h-6 rounded-full bg-surface-container-high text-secondary flex items-center justify-center">
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+</div>
+<div class="pl-2">
+<div class="flex items-center justify-between">
+<span class="font-label-md text-label-md text-on-surface font-semibold">1. Planificación de Orden</span>
+<span class="font-data-mono text-body-sm text-on-surface-variant">27 Oct, 08:30</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-0.5">Completado por Carlos Mendoza (Despacho Central).</p>
+</div>
+</div>
+<!-- 2. Asignación (Completado) -->
+<div class="relative group">
+<div class="absolute -left-6 top-0 w-6 h-6 rounded-full bg-surface-container-high text-secondary flex items-center justify-center">
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+</div>
+<div class="pl-2">
+<div class="flex items-center justify-between">
+<span class="font-label-md text-label-md text-on-surface font-semibold">2. Asignación de Recursos</span>
+<span class="font-data-mono text-body-sm text-on-surface-variant">27 Oct, 11:15</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-0.5">Tracto Kenworth PBX-1234 &amp; Conductor Manuel Soria.</p>
+</div>
+</div>
+<!-- 3. Carga y salida (Completado) -->
+<div class="relative group">
+<div class="absolute -left-6 top-0 w-6 h-6 rounded-full bg-surface-container-high text-secondary flex items-center justify-center">
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+</div>
+<div class="pl-2">
+<div class="flex items-center justify-between">
+<span class="font-label-md text-label-md text-on-surface font-semibold">3. Carga y Salida de Hub</span>
+<span class="font-data-mono text-body-sm text-on-surface-variant">28 Oct, 06:40</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-0.5">26 Tn perecibles precintadas (Sello EC-48992).</p>
+</div>
+</div>
+<!-- 4. Seguimiento (ACTUAL / RESALTADA) -->
+<div class="relative group">
+<div class="absolute -left-6 top-0 w-6 h-6 rounded-full bg-error text-on-error flex items-center justify-center animate-bounce">
+<span class="material-symbols-outlined text-[16px]">priority_high</span>
+</div>
+<div class="pl-2 bg-surface-container-low p-3 rounded-xl shadow-inner">
+<div class="flex items-center justify-between">
+<span class="font-title-sm text-title-sm text-error font-bold">4. Seguimiento en Frontera</span>
+<span class="px-2 py-0.5 rounded-full bg-error text-on-error font-label-sm text-label-sm">En curso</span>
+</div>
+<div class="mt-1 flex items-center gap-1.5 text-on-surface font-data-mono text-body-sm">
+<span class="material-symbols-outlined text-[16px] text-error">schedule</span>
+<span>28 Oct, 16:30 • Atraso +6h 15m</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface mt-1.5">
+<strong>Ubicación:</strong> Puente Internacional Rumichaca (Lado SENAE). Retención temporal por inspección aleatoria de fito-sanitarios y validación de permisos fitosanitarios AGROCALIDAD.
+          </p>
+<div class="mt-2.5 pt-2 flex items-center justify-between bg-surface-container-lowest px-2.5 py-1.5 rounded-lg">
+<span class="font-label-sm text-label-sm text-on-surface-variant">Inspector SENAE:</span>
+<span class="font-data-mono text-body-sm text-on-surface font-medium">M. Benavides (Mesa 3)</span>
+</div>
+</div>
+</div>
+<!-- 5. Descarga (Pendiente) -->
+<div class="relative opacity-60">
+<div class="absolute -left-6 top-0 w-6 h-6 rounded-full bg-surface-container-high text-on-surface-variant flex items-center justify-center">
+<span class="material-symbols-outlined text-[15px]">hourglass_empty</span>
+</div>
+<div class="pl-2">
+<div class="flex items-center justify-between">
+<span class="font-label-md text-label-md text-on-surface">5. Descarga en Destino</span>
+<span class="font-data-mono text-body-sm text-on-surface-variant">Prev. 29 Oct, 14:00</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-0.5">Patio de maniobras Ipiales [CO]. Receptor: Almacenes Andinos.</p>
+</div>
+</div>
+<!-- 6. Regreso (Pendiente) -->
+<div class="relative opacity-60">
+<div class="absolute -left-6 top-0 w-6 h-6 rounded-full bg-surface-container-high text-on-surface-variant flex items-center justify-center">
+<span class="material-symbols-outlined text-[15px]">cached</span>
+</div>
+<div class="pl-2">
+<div class="flex items-center justify-between">
+<span class="font-label-md text-label-md text-on-surface">6. Regreso en Lastre / Retorno</span>
+<span class="font-data-mono text-body-sm text-on-surface-variant">Prev. 29 Oct, 20:00</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-0.5">Ruta Ipiales → Tulcán → Quito sin carga de compensación.</p>
+</div>
+</div>
+<!-- 7. Descanso y liberación (Pendiente) -->
+<div class="relative opacity-60">
+<div class="absolute -left-6 top-0 w-6 h-6 rounded-full bg-surface-container-high text-on-surface-variant flex items-center justify-center">
+<span class="material-symbols-outlined text-[15px]">hotel</span>
+</div>
+<div class="pl-2">
+<div class="flex items-center justify-between">
+<span class="font-label-md text-label-md text-on-surface">7. Descanso &amp; Liberación</span>
+<span class="font-data-mono text-body-sm text-on-surface-variant">Prev. 30 Oct, 04:00</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-0.5">Pausa obligatoria por tacógrafo (8 horas de reposo de conductor).</p>
+</div>
+</div>
+<!-- 8. Liquidación (Pendiente) -->
+<div class="relative opacity-60">
+<div class="absolute -left-6 top-0 w-6 h-6 rounded-full bg-surface-container-high text-on-surface-variant flex items-center justify-center">
+<span class="material-symbols-outlined text-[15px]">receipt_long</span>
+</div>
+<div class="pl-2">
+<div class="flex items-center justify-between">
+<span class="font-label-md text-label-md text-on-surface">8. Cierre y Liquidación</span>
+<span class="font-data-mono text-body-sm text-on-surface-variant">Prev. 30 Oct, 10:00</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-0.5">Entrega física de POD firmado, precintos y vales de peaje.</p>
+</div>
+</div>
+</div>
+</div>
+<!-- Accesos Rápidos de Emergencia en Frontera (Footer de soporte) -->
+<div class="bg-surface-container-lowest p-3.5 rounded-xl shadow-sm space-y-2">
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider block">Soporte Aduanero &amp; Tránsito</span>
+<div class="grid grid-cols-2 gap-2">
+<a class="h-11 rounded-lg bg-surface-container flex items-center justify-center gap-1.5 text-on-surface active:bg-surface-container-high transition-colors" href="tel:+59362980123">
+<span class="material-symbols-outlined text-[18px] text-secondary">shield</span>
+<span class="font-label-md text-label-md">SENAE Rumichaca</span>
+</a>
+<a class="h-11 rounded-lg bg-surface-container flex items-center justify-center gap-1.5 text-on-surface active:bg-surface-container-high transition-colors" href="tel:1800263378">
+<span class="material-symbols-outlined text-[18px] text-error">emergency</span>
+<span class="font-label-md text-label-md">Torre de Control</span>
+</a>
+</div>
+</div>
+</div></main><nav class="fixed bottom-0 w-full z-50 pb-safe bg-surface/90 backdrop-blur-xl shadow-[0_-2px_12px_rgba(0,0,0,0.05)]" data-active-classes="text-secondary font-semibold"><div class="flex items-center justify-around h-16 px-space-xs"><a class="flex flex-col items-center justify-center min-w-[56px] h-12 text-on-surface-variant hover:text-on-surface transition-colors" data-path="inicio" href="#"><span class="material-symbols-outlined text-[22px]">grid_view</span><span class="font-label-sm text-label-sm mt-0.5">Inicio</span></a><a class="flex flex-col items-center justify-center min-w-[56px] h-12 text-on-surface-variant hover:text-on-surface transition-colors" data-path="disponibilidad" href="#"><span class="material-symbols-outlined text-[22px]">rv_hookup</span><span class="font-label-sm text-label-sm mt-0.5">Disponibilidad</span></a><a aria-current="page" class="flex flex-col items-center justify-center min-w-[56px] h-12 transition-colors text-secondary font-semibold" data-path="seguimiento-de-viaje" href="#"><span class="material-symbols-outlined text-[22px]">alt_route</span><span class="font-label-sm text-label-sm mt-0.5">Seguimiento</span></a><a class="flex flex-col items-center justify-center min-w-[56px] h-12 text-on-surface-variant hover:text-on-surface transition-colors" data-path="alertas" href="#"><span class="material-symbols-outlined text-[22px]">warning</span><span class="font-label-sm text-label-sm mt-0.5">Alertas</span></a><a class="flex flex-col items-center justify-center min-w-[56px] h-12 text-on-surface-variant hover:text-on-surface transition-colors" data-path="menu" href="#"><span class="material-symbols-outlined text-[22px]">menu</span><span class="font-label-sm text-label-sm mt-0.5">Menú</span></a></div></nav></body></html>

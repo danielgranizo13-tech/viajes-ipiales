@@ -1,0 +1,615 @@
+<!DOCTYPE html>
+
+<html lang="es"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_dashboard" name="shell-type"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { "colors": { "tertiary-fixed": "#95f8a7", "secondary-container": "#316bf3", "error-container": "#ffdad6", "primary": "#000000", "on-secondary-fixed-variant": "#003ea8", "error": "#ba1a1a", "on-secondary-container": "#fefcff", "inverse-primary": "#bac7e1", "on-primary-fixed": "#0e1c2f", "on-tertiary-container": "#339650", "tertiary-container": "#00210a", "on-surface": "#0b1c30", "secondary-fixed": "#dbe1ff", "primary-container": "#0e1c2f", "on-tertiary-fixed": "#00210a", "secondary": "#0051d5", "on-secondary": "#ffffff", "on-secondary-fixed": "#00174b", "surface-container-low": "#eff4ff", "surface-bright": "#f8f9ff", "on-surface-variant": "#44474c", "tertiary-fixed-dim": "#79db8d", "surface-tint": "#525f75", "inverse-on-surface": "#eaf1ff", "surface-variant": "#d3e4fe", "surface": "#f8f9ff", "outline": "#75777d", "on-error": "#ffffff", "on-tertiary": "#ffffff", "secondary-fixed-dim": "#b4c5ff", "background": "#f8f9ff", "on-primary-container": "#77849c", "surface-container-highest": "#d3e4fe", "surface-container": "#e5eeff", "on-error-container": "#93000a", "on-tertiary-fixed-variant": "#005323", "on-primary": "#ffffff", "primary-fixed": "#d6e3fe", "inverse-surface": "#213145", "surface-container-lowest": "#ffffff", "primary-fixed-dim": "#bac7e1", "on-primary-fixed-variant": "#3a475c", "surface-dim": "#cbdbf5", "outline-variant": "#c5c6cd", "on-background": "#0b1c30", "tertiary": "#000000", "surface-container-high": "#dce9ff" }, "borderRadius": { "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px" }, "spacing": { "space-lg": "1.5rem", "gutter-mobile": "0.75rem", "margin": "1.5rem", "space-xs": "0.25rem", "space-md": "1rem", "space-sm": "0.5rem", "space-xl": "2rem", "margin-mobile": "1rem", "gutter": "1rem" }, "fontFamily": { "code-lg": ["JetBrains Mono"], "body-sm": ["Inter"], "headline-xl-mobile": ["Inter"], "code-sm": ["JetBrains Mono"], "code-md": ["JetBrains Mono"], "headline-md": ["Inter"], "headline-lg": ["Inter"], "headline-xl": ["Inter"], "label-caps": ["Inter"], "title-sm": ["Inter"], "body-md": ["Inter"] }, "fontSize": { "code-lg": ["16px", { "lineHeight": "24px", "fontWeight": "600" }], "body-sm": ["12px", { "lineHeight": "16px", "fontWeight": "400" }], "headline-xl-mobile": ["24px", { "lineHeight": "32px", "letterSpacing": "-0.01em", "fontWeight": "700" }], "code-sm": ["11px", { "lineHeight": "16px", "fontWeight": "500" }], "code-md": ["13px", { "lineHeight": "18px", "fontWeight": "500" }], "headline-md": ["20px", { "lineHeight": "28px", "fontWeight": "600" }], "headline-lg": ["24px", { "lineHeight": "32px", "letterSpacing": "-0.01em", "fontWeight": "600" }], "headline-xl": ["32px", { "lineHeight": "40px", "letterSpacing": "-0.02em", "fontWeight": "700" }], "label-caps": ["11px", { "lineHeight": "16px", "letterSpacing": "0.05em", "fontWeight": "600" }], "title-sm": ["16px", { "lineHeight": "24px", "fontWeight": "600" }], "body-md": ["14px", { "lineHeight": "20px", "fontWeight": "400" }] } } } };</script></head><body class="bg-background font-body-md text-on-surface antialiased"><aside class="fixed left-0 top-0 h-full w-64 bg-primary-container text-on-primary z-50 flex flex-col justify-between shadow-[0_1px_8px_rgba(0,0,0,0.04)]"><div class="flex flex-col"><div class="px-margin pt-margin pb-space-md"><div class="flex items-center gap-space-sm"><div class="w-9 h-9 rounded-lg bg-secondary flex items-center justify-center text-on-secondary shadow-md"><span class="material-symbols-outlined text-[22px]">local_shipping</span></div><div><div class="font-title-sm text-title-sm text-surface-container-lowest tracking-tight">TransporteOps</div><div class="font-label-caps text-label-caps text-on-primary-container uppercase">Frontera CO · PE</div></div></div><div class="mt-space-md p-space-sm rounded-lg bg-surface-container-highest/10"><div class="flex items-center justify-between mb-1"><span class="font-label-caps text-label-caps text-on-primary-container uppercase">Corredor Binacional</span><span class="relative flex h-2 w-2"><span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-tertiary-fixed opacity-75"></span><span class="relative inline-flex rounded-full h-2 w-2 bg-tertiary-fixed"></span></span></div><div class="flex items-center gap-1 font-code-sm text-code-sm text-primary-fixed"><span class="material-symbols-outlined text-[14px]">alt_route</span><span>Ipiales (CO) ↔ Tumbes/Lima (PE)</span></div></div></div><nav class="px-space-sm space-y-1 flex-1" data-active-classes="bg-secondary text-on-secondary font-semibold"><a class="flex items-center px-space-md py-space-sm rounded-lg text-primary-fixed-dim hover:bg-surface-container-high/10 hover:text-surface-container-lowest transition-colors font-body-md text-body-md" data-path="inicio" href="#">Inicio</a><a class="flex items-center px-space-md py-space-sm rounded-lg text-primary-fixed-dim hover:bg-surface-container-high/10 hover:text-surface-container-lowest transition-colors font-body-md text-body-md" data-path="detalle-de-importaciones-y-cambio-manual-de-moneda" href="#">Detalle de Importaciones y Cambio Manual de Moneda</a><a class="flex items-center px-space-md py-space-sm rounded-lg text-primary-fixed-dim hover:bg-surface-container-high/10 hover:text-surface-container-lowest transition-colors font-body-md text-body-md" data-path="importacion-masiva" href="#">Importación Masiva (Excel / Lotes)</a><a class="flex items-center px-space-md py-space-sm rounded-lg text-primary-fixed-dim hover:bg-surface-container-high/10 hover:text-surface-container-lowest transition-colors font-body-md text-body-md" data-path="disponibilidad-de-flota" href="#">Disponibilidad de flota</a><a class="flex items-center px-space-md py-space-sm rounded-lg text-primary-fixed-dim hover:bg-surface-container-high/10 hover:text-surface-container-lowest transition-colors font-body-md text-body-md" data-path="planificacion-de-viajes" href="#">Planificación de viajes</a><a class="flex items-center px-space-md py-space-sm rounded-lg text-primary-fixed-dim hover:bg-surface-container-high/10 hover:text-surface-container-lowest transition-colors font-body-md text-body-md" data-path="seguimiento" href="#">Seguimiento</a><a class="flex items-center px-space-md py-space-sm rounded-lg text-primary-fixed-dim hover:bg-surface-container-high/10 hover:text-surface-container-lowest transition-colors font-body-md text-body-md" data-path="contabilidad-usd" href="#">Contabilidad (USD)</a><a class="flex items-center px-space-md py-space-sm rounded-lg text-primary-fixed-dim hover:bg-surface-container-high/10 hover:text-surface-container-lowest transition-colors font-body-md text-body-md" data-path="maestros-del-sistema" href="#">Maestros del sistema</a><a class="flex items-center px-space-md py-space-sm rounded-lg text-primary-fixed-dim hover:bg-surface-container-high/10 hover:text-surface-container-lowest transition-colors font-body-md text-body-md" data-path="reportes-e-indicadores" href="#">Reportes e indicadores</a><a class="flex items-center px-space-md py-space-sm rounded-lg text-primary-fixed-dim hover:bg-surface-container-high/10 hover:text-surface-container-lowest transition-colors font-body-md text-body-md" data-path="usuarios-y-auditoria" href="#">Usuarios y auditoría</a></nav></div><div class="p-space-md border-t border-surface-container-highest/10"><div class="flex items-center justify-between text-on-primary-container font-code-sm text-code-sm"><span>LATAM Ops v4.8</span><span class="material-symbols-outlined text-[16px]">sync_alt</span></div></div></aside><div class="pl-64"><header class="fixed top-0 left-64 right-0 h-16 bg-surface-container-lowest/95 backdrop-blur-xl z-40 flex items-center justify-between px-space-lg shadow-[0_1px_8px_rgba(0,0,0,0.04)]"><div class="flex items-center gap-space-md"><div class="flex items-center gap-space-xs font-body-sm text-body-sm text-on-surface-variant"><span class="material-symbols-outlined text-[18px] text-outline">route</span><span class="hover:text-on-surface cursor-pointer">Operaciones</span><span class="text-outline">/</span><span class="hover:text-on-surface cursor-pointer">Contabilidad &amp; Aduana</span><span class="text-outline">/</span><span class="font-title-sm text-title-sm text-on-surface font-semibold">TransporteOps Binacional</span></div></div><div class="flex items-center gap-space-md"><div class="hidden xl:flex items-center gap-space-xs px-space-sm py-1 bg-surface-container-low rounded-lg font-code-sm text-code-sm text-on-surface"><span class="material-symbols-outlined text-[16px] text-secondary">schedule</span><span class="font-semibold">Ipiales / Lima:</span><span>14:32:08 UTC-5</span></div><div class="flex items-center gap-1.5 px-space-sm py-1 bg-surface-container-low rounded-lg"><span class="h-2 w-2 rounded-full bg-on-tertiary-container"></span><span class="font-body-sm text-body-sm font-semibold text-on-surface">DIAN / SUNAT:</span><span class="font-body-sm text-body-sm text-on-tertiary-container font-medium">Conectado</span></div><div class="relative flex items-center bg-surface-container-low rounded-lg px-space-sm py-1"><label class="font-code-sm text-code-sm text-on-surface-variant mr-1" for="currency-select">MONEDA:</label><select class="bg-transparent font-code-sm text-code-sm font-semibold text-on-surface outline-none cursor-pointer pr-1" id="currency-select"><option value="USD">USD ($)</option><option value="COP">COP ($)</option><option value="PEN">PEN (S/)</option></select></div><div class="relative"><div class="flex items-center bg-surface-container-low rounded-lg px-space-sm py-1.5 w-60"><span class="material-symbols-outlined text-[18px] text-outline mr-1.5">search</span><input class="bg-transparent w-full text-on-surface placeholder:text-on-surface-variant font-code-sm text-code-sm outline-none" placeholder="Manifiesto o DUA / DTA..." type="text"/></div></div><button aria-label="Notificaciones" class="relative p-2 rounded-lg text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface transition-colors"><span class="material-symbols-outlined text-[22px]">notifications</span><span class="absolute top-1.5 right-1.5 w-2.5 h-2.5 rounded-full bg-error border-2 border-surface-container-lowest"></span></button><div class="flex items-center gap-space-sm pl-space-xs"><div class="text-right hidden sm:block"><div class="font-title-sm text-title-sm text-on-surface leading-tight">Carlos Mendoza</div><div class="font-body-sm text-body-sm text-on-surface-variant leading-tight">Administrador / Contador</div></div><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></div></header><main class="w-full pt-16 bg-background min-h-screen px-space-lg py-space-lg"><div class="flex flex-col w-full">
+<!-- Encabezado de Página & Acciones Principales -->
+<div class="flex flex-col xl:flex-row xl:items-start justify-between gap-space-lg mb-space-lg">
+<div class="space-y-space-xs max-w-4xl">
+<div class="flex items-center gap-space-sm">
+<span class="px-space-sm py-0.5 rounded bg-surface-container-high text-on-surface font-label-caps text-label-caps uppercase tracking-wider">Módulo Batch Aduanero</span>
+<span class="font-code-sm text-code-sm text-on-surface-variant">LOTE-REF: #BATCH-2026-CO-PE-089</span>
+</div>
+<h1 class="font-headline-xl text-headline-xl text-on-surface tracking-tight">Importación Masiva de Manifiestos y Despachos (Excel / CSV)</h1>
+<p class="font-body-md text-body-md text-on-surface-variant leading-relaxed">
+        Cargue de archivos batch, homologación y mapeo de rutas binacionales, resolución de duplicados y conciliación de sumas de control previas a la inserción contable y aduanera.
+      </p>
+</div>
+<div class="flex flex-wrap items-center gap-space-sm shrink-0">
+<button class="inline-flex items-center gap-space-xs px-space-md py-2.5 rounded-lg bg-surface-container-lowest text-on-surface hover:bg-surface-container-low transition-colors shadow-sm font-title-sm text-title-sm font-semibold">
+<span class="material-symbols-outlined text-[18px] text-secondary">file_download</span>
+<span>Plantilla (.xlsx)</span>
+</button>
+<button class="inline-flex items-center gap-space-xs px-space-md py-2.5 rounded-lg bg-surface-container-lowest text-on-surface hover:bg-surface-container-low transition-colors shadow-sm font-title-sm text-title-sm font-semibold">
+<span class="material-symbols-outlined text-[18px] text-outline">history</span>
+<span>Historial de Lotes</span>
+</button>
+<button class="inline-flex items-center gap-space-xs px-space-lg py-2.5 rounded-lg bg-secondary text-on-secondary hover:bg-secondary-container transition-all shadow-md font-title-sm text-title-sm font-semibold">
+<span class="material-symbols-outlined text-[18px]">verified</span>
+<span>Procesar y Confirmar Lote (48 Válidos)</span>
+</button>
+</div>
+</div>
+<!-- Panel Bento: Resumen Archivo Activo & Stepper de Control -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-space-md mb-space-lg">
+<!-- Ficha del Archivo Activo -->
+<div class="lg:col-span-5 bg-surface-container-lowest rounded-xl p-space-md shadow-sm flex flex-col justify-between">
+<div class="space-y-space-sm">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-space-sm">
+<div class="w-10 h-10 rounded-lg bg-secondary/10 text-secondary flex items-center justify-center">
+<span class="material-symbols-outlined text-[24px]">table_view</span>
+</div>
+<div>
+<div class="font-title-sm text-title-sm text-on-surface font-semibold truncate max-w-[280px]">
+                LOTE-2026-03-B24_Despachos_Frontera.xlsx
+              </div>
+<div class="font-code-sm text-code-sm text-on-surface-variant">2.4 MB · 56 filas detectadas</div>
+</div>
+</div>
+<span class="px-space-xs py-0.5 rounded bg-surface-container-high font-code-sm text-code-sm text-on-surface">Hoja: 'Despachos_Ipiales_Lima'</span>
+</div>
+<div class="bg-surface-container-low rounded-lg p-space-sm grid grid-cols-2 gap-space-xs font-code-sm text-code-sm">
+<div>
+<span class="text-on-surface-variant block">Auditoría de Cargue:</span>
+<span class="font-semibold text-on-surface">Carlos Mendoza (Administrador)</span>
+</div>
+<div>
+<span class="text-on-surface-variant block">Fecha/Hora Registro:</span>
+<span class="font-semibold text-on-surface">12/Mar/2026 09:30:14 COT</span>
+</div>
+</div>
+</div>
+<div class="pt-space-sm flex items-center justify-between text-on-surface-variant font-code-sm text-code-sm">
+<span class="flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px] text-on-tertiary-container">security</span>
+          Checksum MD5: 9f82c...b12a
+        </span>
+<button class="text-secondary hover:underline font-semibold">Reemplazar Archivo</button>
+</div>
+</div>
+<!-- Stepper Horizontal de Proceso -->
+<div class="lg:col-span-7 bg-surface-container-lowest rounded-xl p-space-md shadow-sm flex flex-col justify-between">
+<div class="flex items-center justify-between mb-space-sm">
+<span class="font-label-caps text-label-caps text-on-surface-variant uppercase">Pipeline de Inserción y Homologación</span>
+<span class="font-code-sm text-code-sm text-secondary font-semibold">Paso 3 de 4 en Curso</span>
+</div>
+<div class="grid grid-cols-4 gap-space-xs relative">
+<!-- Paso 1 -->
+<div class="flex flex-col space-y-1">
+<div class="flex items-center gap-1">
+<div class="w-6 h-6 rounded-full bg-on-tertiary-container text-surface-container-lowest flex items-center justify-center font-code-sm text-code-sm font-bold">✓</div>
+<div class="h-1 flex-1 bg-on-tertiary-container rounded"></div>
+</div>
+<span class="font-title-sm text-title-sm text-on-surface">Carga</span>
+<span class="font-code-sm text-code-sm text-on-surface-variant truncate">56 filas parseadas</span>
+</div>
+<!-- Paso 2 -->
+<div class="flex flex-col space-y-1">
+<div class="flex items-center gap-1">
+<div class="w-6 h-6 rounded-full bg-on-tertiary-container text-surface-container-lowest flex items-center justify-center font-code-sm text-code-sm font-bold">✓</div>
+<div class="h-1 flex-1 bg-on-tertiary-container rounded"></div>
+</div>
+<span class="font-title-sm text-title-sm text-on-surface">Rutas</span>
+<span class="font-code-sm text-code-sm text-on-surface-variant truncate">3 homologadas</span>
+</div>
+<!-- Paso 3 (Activo) -->
+<div class="flex flex-col space-y-1">
+<div class="flex items-center gap-1">
+<div class="w-6 h-6 rounded-full bg-secondary text-surface-container-lowest flex items-center justify-center font-code-sm text-code-sm font-bold">3</div>
+<div class="h-1 flex-1 bg-surface-container-high rounded"></div>
+</div>
+<span class="font-title-sm text-title-sm text-secondary font-bold">Validación</span>
+<span class="font-code-sm text-code-sm text-error font-medium truncate">8 incidentes</span>
+</div>
+<!-- Paso 4 -->
+<div class="flex flex-col space-y-1">
+<div class="flex items-center gap-1">
+<div class="w-6 h-6 rounded-full bg-surface-container-high text-on-surface-variant flex items-center justify-center font-code-sm text-code-sm font-bold">4</div>
+<div class="h-1 flex-1 bg-surface-container-high rounded"></div>
+</div>
+<span class="font-title-sm text-title-sm text-on-surface-variant">Balance</span>
+<span class="font-code-sm text-code-sm text-on-surface-variant truncate">Checksum preventivo</span>
+</div>
+</div>
+<div class="bg-surface-container-low rounded-lg p-space-xs mt-space-sm flex items-center justify-between">
+<div class="flex items-center gap-space-xs font-body-sm text-body-sm text-on-surface">
+<span class="material-symbols-outlined text-[18px] text-secondary">info</span>
+<span>Se requiere resolución de los duplicados para completar el lote al 100%.</span>
+</div>
+<span class="font-code-sm text-code-sm text-on-surface-variant">Reglas Dian v2.4 Activas</span>
+</div>
+</div>
+</div>
+<!-- Sumas de Control por Lote (Checksum y Balance Financiero Preventivo) -->
+<div class="mb-space-lg">
+<div class="flex items-center justify-between mb-space-sm">
+<div class="flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-[20px] text-secondary">account_balance_wallet</span>
+<h2 class="font-title-sm text-title-sm text-on-surface font-semibold tracking-tight">Sumas de Control por Lote (Checksum Financiero &amp; Cuadre Preventivo)</h2>
+</div>
+<span class="font-code-sm text-code-sm text-on-surface-variant">Moneda Base de Cuadre: <strong class="text-on-surface">USD ($)</strong></span>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-4 gap-space-md">
+<!-- Métrica 1: Registros Totales -->
+<div class="bg-surface-container-lowest rounded-xl p-space-md shadow-sm flex flex-col justify-between">
+<div class="flex items-center justify-between">
+<span class="font-label-caps text-label-caps text-on-surface-variant uppercase">Integridad de Registros</span>
+<span class="material-symbols-outlined text-[20px] text-outline">dns</span>
+</div>
+<div class="my-space-sm">
+<div class="font-code-lg text-code-lg text-on-surface font-bold text-[28px] leading-tight">56 <span class="font-body-md text-body-md text-on-surface-variant font-normal">leídos</span></div>
+<div class="flex items-center gap-space-xs mt-1 font-code-sm text-code-sm">
+<span class="text-on-tertiary-container font-semibold">48 Válidos</span>
+<span class="text-outline">·</span>
+<span class="text-secondary font-semibold">5 Duplicados</span>
+<span class="text-outline">·</span>
+<span class="text-error font-semibold">3 Errores</span>
+</div>
+</div>
+<div class="w-full bg-surface-container-high h-1.5 rounded-full overflow-hidden flex">
+<div class="bg-on-tertiary-container h-full" style="width: 85.7%"></div>
+<div class="bg-secondary h-full" style="width: 8.9%"></div>
+<div class="bg-error h-full" style="width: 5.4%"></div>
+</div>
+</div>
+<!-- Métrica 2: Control Fletes -->
+<div class="bg-surface-container-lowest rounded-xl p-space-md shadow-sm flex flex-col justify-between">
+<div class="flex items-center justify-between">
+<span class="font-label-caps text-label-caps text-on-surface-variant uppercase">Suma de Fletes (FOB/Pactado)</span>
+<span class="px-space-xs py-0.5 rounded bg-tertiary-fixed text-on-tertiary-fixed font-code-sm text-code-sm font-semibold flex items-center gap-0.5">
+<span class="material-symbols-outlined text-[14px]">check</span> Conciliado Exacto
+          </span>
+</div>
+<div class="my-space-sm">
+<div class="font-code-lg text-code-lg text-on-surface font-bold text-[26px] leading-tight">$284,500.00</div>
+<div class="font-code-sm text-code-sm text-on-surface-variant mt-1 flex justify-between">
+<span>En Excel: $284,500.00</span>
+<span class="text-on-tertiary-container font-semibold">Dif: $0.00</span>
+</div>
+</div>
+<div class="bg-surface-container-low px-space-sm py-1 rounded text-right font-code-sm text-code-sm text-on-surface-variant">
+          Calculado Sistema: <span class="text-on-surface font-semibold">$284,500.00 USD</span>
+</div>
+</div>
+<!-- Métrica 3: Gastos Declarados -->
+<div class="bg-surface-container-lowest rounded-xl p-space-md shadow-sm flex flex-col justify-between">
+<div class="flex items-center justify-between">
+<span class="font-label-caps text-label-caps text-on-surface-variant uppercase">Gastos Declarados / Peajes</span>
+<span class="px-space-xs py-0.5 rounded bg-tertiary-fixed text-on-tertiary-fixed font-code-sm text-code-sm font-semibold flex items-center gap-0.5">
+<span class="material-symbols-outlined text-[14px]">check</span> Conciliado Exacto
+          </span>
+</div>
+<div class="my-space-sm">
+<div class="font-code-lg text-code-lg text-on-surface font-bold text-[26px] leading-tight">$42,150.00</div>
+<div class="font-code-sm text-code-sm text-on-surface-variant mt-1 flex justify-between">
+<span>En Excel: $42,150.00</span>
+<span class="text-on-tertiary-container font-semibold">Dif: $0.00</span>
+</div>
+</div>
+<div class="bg-surface-container-low px-space-sm py-1 rounded text-right font-code-sm text-code-sm text-on-surface-variant">
+          Calculado Sistema: <span class="text-on-surface font-semibold">$42,150.00 USD</span>
+</div>
+</div>
+<!-- Métrica 4: Peso Bruto -->
+<div class="bg-surface-container-lowest rounded-xl p-space-md shadow-sm flex flex-col justify-between">
+<div class="flex items-center justify-between">
+<span class="font-label-caps text-label-caps text-on-surface-variant uppercase">Carga Total Declarada</span>
+<span class="material-symbols-outlined text-[20px] text-secondary">scale</span>
+</div>
+<div class="my-space-sm">
+<div class="font-code-lg text-code-lg text-on-surface font-bold text-[26px] leading-tight">1,120.40 <span class="text-body-md font-normal text-on-surface-variant">Ton</span></div>
+<div class="font-code-sm text-code-sm text-on-surface-variant mt-1">
+            28 Tractomulas · Capacidad promedio 40T
+          </div>
+</div>
+<div class="bg-surface-container-low px-space-sm py-1 rounded flex items-center justify-between font-code-sm text-code-sm">
+<span class="text-on-tertiary-container font-semibold">Coincide con Manifiestos</span>
+<span class="text-on-surface font-semibold">SUNAT / DIAN OK</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Pestaña de Mapeo y Equivalencias de Rutas (Homologación Automática con IA / Reglas) -->
+<div class="bg-surface-container-lowest rounded-xl p-space-md shadow-sm mb-space-lg">
+<div class="flex flex-col md:flex-row md:items-center justify-between gap-space-sm mb-space-md">
+<div>
+<div class="flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-[20px] text-secondary">alt_route</span>
+<h2 class="font-title-sm text-title-sm text-on-surface font-semibold">Homologación y Equivalencias de Rutas Binacionales</h2>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+          Mapeo de designaciones libres encontradas en el archivo hacia los códigos maestros autorizados en el tratado CAN.
+        </p>
+</div>
+<div class="flex items-center gap-space-xs font-code-sm text-code-sm bg-surface-container-low px-space-sm py-1 rounded-lg">
+<span class="h-2 w-2 rounded-full bg-on-tertiary-container"></span>
+<span class="text-on-surface font-medium">Motor de Inferencia: <strong class="text-secondary">Activo (99.1% Precisión)</strong></span>
+</div>
+</div>
+<div class="grid grid-cols-1 lg:grid-cols-3 gap-space-md">
+<!-- Regla 1 -->
+<div class="bg-surface-container-low rounded-lg p-space-md space-y-space-sm flex flex-col justify-between">
+<div>
+<div class="flex items-center justify-between mb-1">
+<span class="font-label-caps text-label-caps text-on-surface-variant uppercase">Texto en Excel</span>
+<span class="px-space-xs py-0.5 rounded bg-tertiary-fixed text-on-tertiary-fixed font-code-sm text-code-sm font-semibold">100% Confianza</span>
+</div>
+<div class="font-code-md text-code-md text-on-surface font-bold bg-surface-container-lowest px-space-sm py-1.5 rounded mb-space-sm flex items-center justify-between">
+<span>'Ipiales -&gt; Lima'</span>
+<span class="text-on-surface-variant text-[11px] font-normal">38 viajes</span>
+</div>
+<div class="flex items-center gap-1 text-secondary mb-1">
+<span class="material-symbols-outlined text-[16px]">arrow_downward</span>
+<span class="font-label-caps text-label-caps uppercase">Ruta Maestra Asignada</span>
+</div>
+<div class="font-body-md text-body-md text-on-surface bg-surface-container-lowest p-space-sm rounded">
+<div class="font-code-sm text-code-sm font-bold text-secondary">R-COL-PER-01</div>
+<div class="text-body-sm text-body-sm text-on-surface-variant">Ipiales Rumichaca - CEBAF Tumbes - Lima Callao</div>
+</div>
+</div>
+<div class="flex items-center justify-between text-on-tertiary-container font-code-sm text-code-sm pt-space-xs">
+<span class="flex items-center gap-1"><span class="material-symbols-outlined text-[14px]">check_circle</span> Auto-confirmado</span>
+<button class="text-on-surface-variant hover:text-on-surface text-[12px] underline">Cambiar</button>
+</div>
+</div>
+<!-- Regla 2 -->
+<div class="bg-surface-container-low rounded-lg p-space-md space-y-space-sm flex flex-col justify-between">
+<div>
+<div class="flex items-center justify-between mb-1">
+<span class="font-label-caps text-label-caps text-on-surface-variant uppercase">Texto en Excel</span>
+<span class="px-space-xs py-0.5 rounded bg-tertiary-fixed text-on-tertiary-fixed font-code-sm text-code-sm font-semibold">98% Confianza</span>
+</div>
+<div class="font-code-md text-code-md text-on-surface font-bold bg-surface-container-lowest px-space-sm py-1.5 rounded mb-space-sm flex items-center justify-between">
+<span>'Cali a Chiclayo'</span>
+<span class="text-on-surface-variant text-[11px] font-normal">11 viajes</span>
+</div>
+<div class="flex items-center gap-1 text-secondary mb-1">
+<span class="material-symbols-outlined text-[16px]">arrow_downward</span>
+<span class="font-label-caps text-label-caps uppercase">Ruta Maestra Asignada</span>
+</div>
+<div class="font-body-md text-body-md text-on-surface bg-surface-container-lowest p-space-sm rounded">
+<div class="font-code-sm text-code-sm font-bold text-secondary">R-COL-PER-04</div>
+<div class="text-body-sm text-body-sm text-on-surface-variant">Cali - Huaquillas/Aguas Verdes - Chiclayo</div>
+</div>
+</div>
+<div class="flex items-center justify-between text-on-tertiary-container font-code-sm text-code-sm pt-space-xs">
+<span class="flex items-center gap-1"><span class="material-symbols-outlined text-[14px]">check_circle</span> Auto-confirmado</span>
+<button class="text-on-surface-variant hover:text-on-surface text-[12px] underline">Cambiar</button>
+</div>
+</div>
+<!-- Regla 3 -->
+<div class="bg-surface-container-low rounded-lg p-space-md space-y-space-sm flex flex-col justify-between">
+<div>
+<div class="flex items-center justify-between mb-1">
+<span class="font-label-caps text-label-caps text-on-surface-variant uppercase">Texto en Excel</span>
+<span class="px-space-xs py-0.5 rounded bg-secondary-fixed text-on-secondary-fixed font-code-sm text-code-sm font-semibold">Revisión Requerida</span>
+</div>
+<div class="font-code-md text-code-md text-on-surface font-bold bg-surface-container-lowest px-space-sm py-1.5 rounded mb-space-sm flex items-center justify-between">
+<span>'Bogota - Arequipa'</span>
+<span class="text-on-surface-variant text-[11px] font-normal">7 viajes</span>
+</div>
+<div class="flex items-center gap-1 text-secondary mb-1">
+<span class="material-symbols-outlined text-[16px]">arrow_downward</span>
+<span class="font-label-caps text-label-caps uppercase">Homologación Manual</span>
+</div>
+<div class="bg-surface-container-lowest p-space-xs rounded">
+<select class="w-full bg-surface-container-low rounded p-2 font-code-sm text-code-sm text-on-surface outline-none">
+<option selected="">R-COL-PER-09 (Bogotá D.C. - Rumichaca - Arequipa Express)</option>
+<option>R-COL-PER-10 (Bogotá D.C. - Desaguadero Alterno)</option>
+<option>R-COL-PER-99 (Definir como Ruta Especial no registrada)</option>
+</select>
+</div>
+</div>
+<div class="flex items-center justify-between text-secondary font-code-sm text-code-sm pt-space-xs">
+<span class="flex items-center gap-1"><span class="material-symbols-outlined text-[14px]">lock_open</span> Seleccionar &amp; Guardar</span>
+<button class="px-space-sm py-1 rounded bg-secondary text-on-secondary font-semibold">Aprobar</button>
+</div>
+</div>
+</div>
+</div>
+<!-- Matriz de Validación de Filas (Errores, Duplicados y Válidos) -->
+<div class="bg-surface-container-lowest rounded-xl shadow-sm mb-space-lg overflow-hidden">
+<!-- Barra de Filtros y Control de Tabla -->
+<div class="p-space-md bg-surface-container-low flex flex-col md:flex-row md:items-center justify-between gap-space-md">
+<div class="flex flex-wrap items-center gap-space-xs">
+<button class="px-space-md py-1.5 rounded-lg bg-surface-container-lowest text-on-surface font-title-sm text-title-sm font-semibold shadow-sm">
+          Todos (56)
+        </button>
+<button class="px-space-md py-1.5 rounded-lg bg-error-container text-on-error-container font-title-sm text-title-sm font-semibold flex items-center gap-1 shadow-sm">
+<span class="w-2 h-2 rounded-full bg-error"></span>
+          Con Errores (3)
+        </button>
+<button class="px-space-md py-1.5 rounded-lg bg-secondary-fixed text-on-secondary-fixed font-title-sm text-title-sm font-semibold flex items-center gap-1 shadow-sm">
+<span class="w-2 h-2 rounded-full bg-secondary"></span>
+          Duplicados (5)
+        </button>
+<button class="px-space-md py-1.5 rounded-lg bg-tertiary-fixed text-on-tertiary-fixed font-title-sm text-title-sm font-semibold flex items-center gap-1 shadow-sm">
+<span class="w-2 h-2 rounded-full bg-on-tertiary-container"></span>
+          Válidos (48)
+        </button>
+</div>
+<div class="flex items-center gap-space-sm">
+<div class="flex items-center bg-surface-container-lowest rounded-lg px-space-sm py-1.5 w-72 shadow-sm">
+<span class="material-symbols-outlined text-[18px] text-outline mr-2">filter_alt</span>
+<input class="w-full bg-transparent font-code-sm text-code-sm outline-none text-on-surface placeholder:text-on-surface-variant" placeholder="Filtrar por Manifiesto, DUA o Cliente..." type="text"/>
+</div>
+<button class="p-2 rounded-lg bg-surface-container-lowest text-on-surface-variant hover:text-on-surface shadow-sm" title="Columnas visibles">
+<span class="material-symbols-outlined text-[20px]">view_column</span>
+</button>
+</div>
+</div>
+<!-- Tabla de Registros -->
+<div class="overflow-x-auto">
+<table class="w-full text-left border-collapse">
+<thead>
+<tr class="bg-primary-container text-surface-container-lowest font-label-caps text-label-caps uppercase tracking-wider">
+<th class="p-space-md w-12 text-center">#</th>
+<th class="p-space-md">Manifiesto / DUA</th>
+<th class="p-space-md">Ruta / Trayecto</th>
+<th class="p-space-md">Cliente / Remitente</th>
+<th class="p-space-md text-right">Flete Declarado</th>
+<th class="p-space-md text-right">Peso (Ton)</th>
+<th class="p-space-md">Estado y Diagnóstico</th>
+<th class="p-space-md text-right">Acción Requerida</th>
+</tr>
+</thead>
+<tbody class="divide-y divide-surface-container-high font-body-md text-body-md text-on-surface">
+<!-- Fila 1: Error Sintáctico en Monto -->
+<tr class="bg-error-container/20 hover:bg-error-container/30 transition-colors">
+<td class="p-space-md text-center font-code-sm text-code-sm text-error font-bold">14</td>
+<td class="p-space-md">
+<div class="font-code-md text-code-md font-bold text-on-surface">MCI-CO-9921</div>
+<div class="font-code-sm text-code-sm text-on-surface-variant">DUA: 04221-2026-EXP</div>
+</td>
+<td class="p-space-md">
+<span class="font-code-sm text-code-sm text-on-surface font-semibold">Ipiales -&gt; Lima</span>
+<span class="block font-body-sm text-body-sm text-on-surface-variant">R-COL-PER-01</span>
+</td>
+<td class="p-space-md font-body-sm text-body-sm">
+<span class="font-semibold text-on-surface">Agroexportadora del Sur S.A.S.</span>
+<span class="block font-code-sm text-code-sm text-on-surface-variant">NIT: 900.823.119-1</span>
+</td>
+<td class="p-space-md text-right">
+<div class="inline-block px-2 py-0.5 rounded bg-error-container text-error font-code-md text-code-md font-bold">
+                $5,200.OO
+              </div>
+<div class="font-code-sm text-code-sm text-error">Letras 'O' en vez de ceros</div>
+</td>
+<td class="p-space-md text-right font-code-sm text-code-sm">24.50</td>
+<td class="p-space-md">
+<span class="inline-flex items-center gap-1 px-space-sm py-1 rounded-md bg-error text-on-error font-label-caps text-label-caps uppercase font-bold">
+<span class="material-symbols-outlined text-[14px]">error</span> Error Sintáctico en Monto
+              </span>
+</td>
+<td class="p-space-md text-right">
+<div class="flex items-center justify-end gap-space-xs">
+<button class="px-space-sm py-1.5 rounded bg-secondary text-on-secondary hover:bg-secondary-container transition-colors font-code-sm text-code-sm font-semibold flex items-center gap-1 shadow-sm">
+<span class="material-symbols-outlined text-[14px]">edit</span> Corregir en línea ($5,200.00)
+                </button>
+<button class="px-space-xs py-1.5 rounded bg-surface-container-high text-on-surface-variant hover:text-on-surface text-[12px]" title="Omitir fila">
+                  Omitir
+                </button>
+</div>
+</td>
+</tr>
+<!-- Fila 2: Duplicado Detectado -->
+<tr class="bg-secondary-fixed/30 hover:bg-secondary-fixed/40 transition-colors">
+<td class="p-space-md text-center font-code-sm text-code-sm text-secondary font-bold">22</td>
+<td class="p-space-md">
+<div class="font-code-md text-code-md font-bold text-on-surface">MCI-CO-PE-2026-904</div>
+<div class="font-code-sm text-code-sm text-on-surface-variant">DUA: 02190-2026-IMP</div>
+</td>
+<td class="p-space-md">
+<span class="font-code-sm text-code-sm text-on-surface font-semibold">Cali a Chiclayo</span>
+<span class="block font-body-sm text-body-sm text-on-surface-variant">R-COL-PER-04</span>
+</td>
+<td class="p-space-md font-body-sm text-body-sm">
+<span class="font-semibold text-on-surface">Comercial Andina del Pacífico</span>
+<span class="block font-code-sm text-code-sm text-on-surface-variant">RUC: 20554918231</span>
+</td>
+<td class="p-space-md text-right font-code-md text-code-md font-semibold text-on-surface">
+              $4,800.00
+            </td>
+<td class="p-space-md text-right font-code-sm text-code-sm">28.00</td>
+<td class="p-space-md">
+<span class="inline-flex items-center gap-1 px-space-sm py-1 rounded-md bg-secondary text-on-secondary font-label-caps text-label-caps uppercase font-bold">
+<span class="material-symbols-outlined text-[14px]">warning</span> Duplicado Detectado
+              </span>
+<div class="font-code-sm text-code-sm text-on-secondary-fixed-variant mt-1">
+                Coincide con <strong class="text-on-surface">VJ-2026-0011</strong> (09/Mar)
+              </div>
+</td>
+<td class="p-space-md text-right">
+<div class="flex flex-col items-end gap-1">
+<div class="flex items-center gap-2 font-code-sm text-code-sm bg-surface-container-lowest px-2 py-1 rounded shadow-sm">
+<label class="flex items-center gap-1 cursor-pointer">
+<input checked="" class="text-secondary" name="dup_22" type="radio"/> Saltar
+                  </label>
+<label class="flex items-center gap-1 cursor-pointer">
+<input class="text-secondary" name="dup_22" type="radio"/> Sobrescribir
+                  </label>
+<label class="flex items-center gap-1 cursor-pointer">
+<input class="text-secondary" name="dup_22" type="radio"/> Versión B
+                  </label>
+</div>
+</div>
+</td>
+</tr>
+<!-- Fila 3: Error Aduanero SUNAT -->
+<tr class="bg-error-container/20 hover:bg-error-container/30 transition-colors">
+<td class="p-space-md text-center font-code-sm text-code-sm text-error font-bold">31</td>
+<td class="p-space-md">
+<div class="font-code-md text-code-md font-bold text-on-surface">MCI-CO-PE-2026-918</div>
+<div class="font-code-sm text-code-sm text-error font-bold">DUA: 01824-2026-PEND</div>
+</td>
+<td class="p-space-md">
+<span class="font-code-sm text-code-sm text-on-surface font-semibold">Ipiales -&gt; Lima</span>
+<span class="block font-body-sm text-body-sm text-on-surface-variant">R-COL-PER-01</span>
+</td>
+<td class="p-space-md font-body-sm text-body-sm">
+<span class="font-semibold text-error">Consignatario Sin RUC</span>
+<span class="block font-code-sm text-code-sm text-on-surface-variant">Razón: Logística Tumbes SAC</span>
+</td>
+<td class="p-space-md text-right font-code-md text-code-md font-semibold text-on-surface">
+              $6,100.00
+            </td>
+<td class="p-space-md text-right font-code-sm text-code-sm">31.20</td>
+<td class="p-space-md">
+<span class="inline-flex items-center gap-1 px-space-sm py-1 rounded-md bg-error text-on-error font-label-caps text-label-caps uppercase font-bold">
+<span class="material-symbols-outlined text-[14px]">gavel</span> Falta RUC Consignatario PE
+              </span>
+<div class="font-body-sm text-body-sm text-on-surface-variant mt-0.5">Requerido por SUNAT en frontera</div>
+</td>
+<td class="p-space-md text-right">
+<button class="px-space-sm py-1.5 rounded bg-surface-container-lowest text-on-surface hover:bg-surface-container-low transition-colors font-code-sm text-code-sm font-semibold shadow-sm inline-flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px] text-secondary">search</span> Asignar RUC Maestro
+              </button>
+</td>
+</tr>
+<!-- Fila 4: Válido OK -->
+<tr class="hover:bg-surface-container-low/50 transition-colors">
+<td class="p-space-md text-center font-code-sm text-code-sm text-on-surface-variant">01</td>
+<td class="p-space-md">
+<div class="font-code-md text-code-md font-bold text-on-surface">MCI-CO-PE-2026-940</div>
+<div class="font-code-sm text-code-sm text-on-surface-variant">DUA: 04510-2026-IMP</div>
+</td>
+<td class="p-space-md">
+<span class="font-code-sm text-code-sm text-on-surface font-semibold">Ipiales -&gt; Lima</span>
+<span class="block font-body-sm text-body-sm text-on-tertiary-container">Homologado: R-COL-PER-01</span>
+</td>
+<td class="p-space-md font-body-sm text-body-sm">
+<span class="font-semibold text-on-surface">Industrial Textil del Norte SAC</span>
+<span class="block font-code-sm text-code-sm text-on-surface-variant">RUC: 20498112001</span>
+</td>
+<td class="p-space-md text-right font-code-md text-code-md font-bold text-on-surface">
+              $5,400.00
+            </td>
+<td class="p-space-md text-right font-code-sm text-code-sm font-semibold">22.10</td>
+<td class="p-space-md">
+<span class="inline-flex items-center gap-1 px-space-sm py-0.5 rounded-full bg-tertiary-fixed text-on-tertiary-fixed font-code-sm text-code-sm font-semibold">
+<span class="material-symbols-outlined text-[12px]">check</span> Listo para importar
+              </span>
+</td>
+<td class="p-space-md text-right">
+<span class="material-symbols-outlined text-outline text-[18px]">verified_user</span>
+</td>
+</tr>
+<!-- Fila 5: Válido OK -->
+<tr class="hover:bg-surface-container-low/50 transition-colors">
+<td class="p-space-md text-center font-code-sm text-code-sm text-on-surface-variant">02</td>
+<td class="p-space-md">
+<div class="font-code-md text-code-md font-bold text-on-surface">MCI-CO-PE-2026-941</div>
+<div class="font-code-sm text-code-sm text-on-surface-variant">DUA: 04511-2026-IMP</div>
+</td>
+<td class="p-space-md">
+<span class="font-code-sm text-code-sm text-on-surface font-semibold">Ipiales -&gt; Lima</span>
+<span class="block font-body-sm text-body-sm text-on-tertiary-container">Homologado: R-COL-PER-01</span>
+</td>
+<td class="p-space-md font-body-sm text-body-sm">
+<span class="font-semibold text-on-surface">Químicos Panamericanos Ltda.</span>
+<span class="block font-code-sm text-code-sm text-on-surface-variant">NIT: 830.129.400-3</span>
+</td>
+<td class="p-space-md text-right font-code-md text-code-md font-bold text-on-surface">
+              $6,850.00
+            </td>
+<td class="p-space-md text-right font-code-sm text-code-sm font-semibold">29.40</td>
+<td class="p-space-md">
+<span class="inline-flex items-center gap-1 px-space-sm py-0.5 rounded-full bg-tertiary-fixed text-on-tertiary-fixed font-code-sm text-code-sm font-semibold">
+<span class="material-symbols-outlined text-[12px]">check</span> Listo para importar
+              </span>
+</td>
+<td class="p-space-md text-right">
+<span class="material-symbols-outlined text-outline text-[18px]">verified_user</span>
+</td>
+</tr>
+<!-- Fila 6: Válido OK -->
+<tr class="hover:bg-surface-container-low/50 transition-colors">
+<td class="p-space-md text-center font-code-sm text-code-sm text-on-surface-variant">03</td>
+<td class="p-space-md">
+<div class="font-code-md text-code-md font-bold text-on-surface">MCI-CO-PE-2026-942</div>
+<div class="font-code-sm text-code-sm text-on-surface-variant">DUA: 04512-2026-EXP</div>
+</td>
+<td class="p-space-md">
+<span class="font-code-sm text-code-sm text-on-surface font-semibold">Cali a Chiclayo</span>
+<span class="block font-body-sm text-body-sm text-on-tertiary-container">Homologado: R-COL-PER-04</span>
+</td>
+<td class="p-space-md font-body-sm text-body-sm">
+<span class="font-semibold text-on-surface">Café Buenavista Export Corp</span>
+<span class="block font-code-sm text-code-sm text-on-surface-variant">NIT: 890.312.001-9</span>
+</td>
+<td class="p-space-md text-right font-code-md text-code-md font-bold text-on-surface">
+              $4,900.00
+            </td>
+<td class="p-space-md text-right font-code-sm text-code-sm font-semibold">18.50</td>
+<td class="p-space-md">
+<span class="inline-flex items-center gap-1 px-space-sm py-0.5 rounded-full bg-tertiary-fixed text-on-tertiary-fixed font-code-sm text-code-sm font-semibold">
+<span class="material-symbols-outlined text-[12px]">check</span> Listo para importar
+              </span>
+</td>
+<td class="p-space-md text-right">
+<span class="material-symbols-outlined text-outline text-[18px]">verified_user</span>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+<!-- Paginador de la Tabla -->
+<div class="p-space-md bg-surface-container-low flex items-center justify-between font-code-sm text-code-sm text-on-surface-variant">
+<span>Mostrando 6 de 56 despachos parseados</span>
+<div class="flex items-center gap-space-xs">
+<button class="px-space-sm py-1 rounded bg-surface-container-lowest text-on-surface shadow-sm" disabled="">Anterior</button>
+<button class="px-space-sm py-1 rounded bg-secondary text-on-secondary font-bold shadow-sm">1</button>
+<button class="px-space-sm py-1 rounded bg-surface-container-lowest text-on-surface shadow-sm">2</button>
+<button class="px-space-sm py-1 rounded bg-surface-container-lowest text-on-surface shadow-sm">3</button>
+<button class="px-space-sm py-1 rounded bg-surface-container-lowest text-on-surface shadow-sm">Siguiente</button>
+</div>
+</div>
+</div>
+<!-- Barra de Acción Inferior Fija / Footer de Auditoría & Cierre de Lote -->
+<div class="bg-surface-container-lowest rounded-xl p-space-md shadow-lg sticky bottom-space-md z-30 flex flex-col xl:flex-row xl:items-center justify-between gap-space-md">
+<!-- Alerta Informativa de Resolución -->
+<div class="flex items-center gap-space-sm">
+<div class="w-10 h-10 rounded-lg bg-error-container text-error flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-[24px]">notification_important</span>
+</div>
+<div>
+<div class="font-title-sm text-title-sm text-on-surface font-semibold">
+          3 filas requieren resolución antes de procesar el lote completo
+        </div>
+<div class="font-body-sm text-body-sm text-on-surface-variant">
+          Alternativamente puede seleccionar <strong class="text-on-surface">"Importar solo las 48 válidas"</strong> y enviar las 8 restantes a una cola de excepciones.
+        </div>
+</div>
+</div>
+<!-- Bloque de Botones de Confirmación & Criptografía -->
+<div class="flex flex-wrap items-center gap-space-sm shrink-0">
+<button class="px-space-md py-2 rounded-lg bg-surface-container-low text-error hover:bg-error-container hover:text-on-error-container transition-colors font-title-sm text-title-sm font-semibold">
+        Descartar Lote
+      </button>
+<button class="px-space-md py-2 rounded-lg bg-surface-container-low text-on-surface hover:bg-surface-container-high transition-colors font-title-sm text-title-sm font-semibold flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px] text-outline">download</span>
+        Exportar Reporte de Errores (.xlsx)
+      </button>
+<button class="px-space-md py-2 rounded-lg bg-surface-container-lowest text-secondary shadow-md hover:bg-surface-container-low transition-colors font-title-sm text-title-sm font-semibold">
+        Importar solo las 48 válidas
+      </button>
+<button class="px-space-lg py-2 rounded-lg bg-secondary text-on-secondary hover:bg-secondary-container shadow-md transition-all font-title-sm text-title-sm font-semibold flex items-center gap-2">
+<span class="material-symbols-outlined text-[18px]">rule</span>
+<span>Corregir y Procesar Todo (56)</span>
+</button>
+</div>
+</div>
+<!-- Sello de Inmutabilidad Fiscal DIAN / SUNAT -->
+<div class="mt-space-sm mb-space-md flex flex-col sm:flex-row items-center justify-between text-on-surface-variant font-code-sm text-code-sm px-space-xs">
+<div class="flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-[16px] text-on-tertiary-container">lock</span>
+<span>Firma Digital SHA-256: <strong class="text-on-surface">e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855</strong></span>
+</div>
+<div class="flex items-center gap-space-sm mt-1 sm:mt-0">
+<span>Resolución DIAN N° 000142 / SUNAT RS-234-2025</span>
+<span class="text-outline">·</span>
+<span>Terminal Ipiales - Tumbes</span>
+</div>
+</div>
+</div></main></div></body></html>

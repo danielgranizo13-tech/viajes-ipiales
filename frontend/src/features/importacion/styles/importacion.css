@@ -1,0 +1,94 @@
+.import-options {
+  margin-top: 20px;
+  border: 1px solid #dfe6f1;
+  border-radius: 10px;
+  padding: 16px;
+}
+.import-options summary {
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+}
+.import-options[open] summary {
+  margin-bottom: 18px;
+}
+.import-issue {
+  color: #b42318 !important;
+  max-width: 320px;
+  white-space: normal;
+}
+.data-table input[type="checkbox"] {
+  width: 18px;
+  height: 18px;
+  min-height: 18px;
+  accent-color: #2563eb;
+}
+.import-options select {
+  max-width: 100%;
+}
+.import-batch-meta {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
+  margin: 0;
+  padding: 20px;
+}
+.import-batch-meta dt {
+  color: #64748b;
+  font-size: 12px;
+  margin-bottom: 6px;
+}
+.import-batch-meta dd {
+  margin: 0;
+  font-size: 14px;
+  overflow-wrap: anywhere;
+}
+.import-history-note {
+  margin: 0 20px 20px;
+  padding: 16px;
+  background: #eff4ff;
+  border-left: 3px solid #2563eb;
+  border-radius: 6px;
+  font-size: 13px;
+  line-height: 1.6;
+}
+.import-detail-tabs {
+  display: flex;
+  gap: 8px;
+  border-bottom: 1px solid #dbe3ee;
+}
+.import-detail-tabs button {
+  padding: 14px 18px;
+  background: transparent;
+  border: 0;
+  border-bottom: 2px solid transparent;
+  color: #64748b;
+  cursor: pointer;
+}
+.import-detail-tabs button[aria-selected="true"] {
+  border-color: #2563eb;
+  color: #2563eb;
+  font-weight: 600;
+}
+.import-detail-page .data-table small {
+  display: block;
+  margin-top: 5px;
+  color: #64748b;
+}
+.import-detail-page .panel > .form-grid,
+.import-detail-page .panel > p.muted {
+  padding: 20px;
+}
+.import-detail-page .data-table td {
+  max-width: 340px;
+  overflow-wrap: anywhere;
+}
+@media (max-width: 760px) {
+  .import-batch-meta {
+    grid-template-columns: 1fr;
+  }
+  .import-detail-tabs button {
+    padding: 12px 8px;
+    font-size: 12px;
+  }
+}

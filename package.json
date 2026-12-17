@@ -1,0 +1,33 @@
+{
+  "name": "ruta-transporte",
+  "version": "1.0.0",
+  "private": true,
+  "workspaces": [
+    "shared",
+    "backend",
+    "frontend"
+  ],
+  "overrides": {
+    "exceljs": {
+      "uuid": "^11.1.1"
+    },
+    "deepmerge-ts": "$deepmerge-ts",
+    "@prisma/config": {
+      "deepmerge-ts": "$deepmerge-ts"
+    }
+  },
+  "devDependencies": {
+    "deepmerge-ts": "8.0.0",
+    "prettier": "^3.10.1",
+    "prisma": "6.19.3"
+  },
+  "scripts": {
+    "dev": "npm run build -w shared && npm run dev -w backend",
+    "dev:web": "npm run build -w shared && npm run dev -w frontend",
+    "build": "npm run build -w shared && npm run build -w backend && npm run build -w frontend",
+    "start": "npm run start -w backend",
+    "test": "npm run build -w shared && npm run test -w backend && npm run test -w frontend",
+    "db:generate": "npm run db:generate -w backend",
+    "db:migrate": "npm run db:migrate -w backend"
+  }
+}

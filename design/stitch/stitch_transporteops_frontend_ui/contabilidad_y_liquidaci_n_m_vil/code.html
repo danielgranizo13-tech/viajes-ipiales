@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+
+<html lang="es"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" name="viewport"/><meta content="mobile_tab" name="shell-type"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@500&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{width:100vw;margin:0;padding:0;}body{overscroll-behavior:none;}.pb-safe{padding-bottom:env(safe-area-inset-bottom,0px);}.pt-safe{padding-top:env(safe-area-inset-top,0px);}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { colors: { "on-primary-fixed-variant": "#3a475c", "surface-dim": "#cbdbf5", "error": "#ba1a1a", "on-secondary-fixed-variant": "#003ea8", "surface": "#f8f9ff", "on-error-container": "#93000a", "tertiary": "#000000", "on-secondary-fixed": "#00174b", "surface-container-low": "#eff4ff", "secondary": "#0051d5", "outline": "#75777d", "surface-tint": "#525f75", "on-primary": "#ffffff", "background": "#f8f9ff", "tertiary-container": "#00164e", "surface-container-high": "#dce9ff", "surface-container": "#e5eeff", "primary-fixed-dim": "#bac7e1", "secondary-fixed": "#dbe1ff", "primary-container": "#0e1c2f", "on-surface-variant": "#44474c", "secondary-fixed-dim": "#b4c5ff", "on-error": "#ffffff", "error-container": "#ffdad6", "on-tertiary-fixed": "#00164e", "on-background": "#0b1c30", "on-primary-fixed": "#0e1c2f", "tertiary-fixed-dim": "#b6c4ff", "tertiary-fixed": "#dce1ff", "outline-variant": "#c5c6cd", "on-secondary-container": "#fefcff", "on-secondary": "#ffffff", "surface-container-highest": "#d3e4fe", "on-tertiary-fixed-variant": "#264191", "on-tertiary": "#ffffff", "secondary-container": "#316bf3", "surface-variant": "#d3e4fe", "inverse-surface": "#213145", "inverse-primary": "#bac7e1", "on-primary-container": "#77849c", "primary-fixed": "#d6e3fe", "primary": "#000000", "surface-bright": "#f8f9ff", "inverse-on-surface": "#eaf1ff", "on-surface": "#0b1c30", "on-tertiary-container": "#6780d3", "surface-container-lowest": "#ffffff" }, borderRadius: { "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px" }, spacing: { "gutter-desktop": "1.5rem", "space-xl": "2rem", "margin": "1rem", "space-md": "1rem", "margin-desktop": "2rem", "gutter": "1rem", "space-xs": "0.25rem", "space-sm": "0.5rem", "space-2xl": "3rem", "space-lg": "1.5rem" }, fontFamily: { "headline-xl-mobile": ["Inter"], "label-lg": ["Inter"], "title-md": ["Inter"], "label-sm": ["Inter"], "headline-xl": ["Inter"], "data-mono": ["JetBrains Mono"], "headline-lg": ["Inter"], "body-lg": ["Inter"], "headline-lg-mobile": ["Inter"], "body-md": ["Inter"], "body-sm": ["Inter"], "label-md": ["Inter"], "title-sm": ["Inter"] }, fontSize: { "headline-xl-mobile": ["28px", { lineHeight: "36px", letterSpacing: "-0.01em", fontWeight: "700" }], "label-lg": ["14px", { lineHeight: "20px", fontWeight: "500" }], "title-md": ["18px", { lineHeight: "24px", fontWeight: "600" }], "label-sm": ["11px", { lineHeight: "14px", letterSpacing: "0.04em", fontWeight: "700" }], "headline-xl": ["36px", { lineHeight: "44px", letterSpacing: "-0.02em", fontWeight: "700" }], "data-mono": ["13px", { lineHeight: "18px", fontWeight: "500" }], "headline-lg": ["24px", { lineHeight: "32px", letterSpacing: "-0.01em", fontWeight: "600" }], "body-lg": ["16px", { lineHeight: "24px", fontWeight: "400" }], "headline-lg-mobile": ["20px", { lineHeight: "28px", fontWeight: "600" }], "body-md": ["14px", { lineHeight: "20px", fontWeight: "400" }], "body-sm": ["12px", { lineHeight: "16px", fontWeight: "400" }], "label-md": ["12px", { lineHeight: "16px", letterSpacing: "0.02em", fontWeight: "600" }], "title-sm": ["16px", { lineHeight: "22px", fontWeight: "600" }] } } } };</script><style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head><body class="bg-surface font-body-md text-on-surface flex flex-col min-h-screen"><header class="fixed top-0 w-full z-50 bg-surface/85 backdrop-blur-xl shadow-[0_1px_8px_rgba(0,0,0,0.04)] pt-safe"><div class="h-16 px-margin flex items-center justify-between"><div class="flex items-center gap-space-sm"><div class="flex flex-col"><span class="font-headline-lg-mobile text-headline-lg-mobile tracking-tight text-on-surface">TransporteOps</span><div class="flex items-center gap-1.5 mt-0.5"><span class="w-2 h-2 rounded-full bg-secondary animate-pulse"></span><span class="font-label-sm text-label-sm text-secondary uppercase">EC-PE EN LÍNEA</span></div></div></div><div class="flex items-center gap-space-xs"><button aria-label="Notificaciones" class="w-11 h-11 min-h-[44px] min-w-[44px] flex items-center justify-center rounded-lg text-on-surface-variant hover:text-on-surface transition-colors"><span class="material-symbols-outlined text-[22px]">notifications</span></button><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center shrink-0 ml-1"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></div></header><main class="flex flex-col relative w-full pt-16 bg-surface pb-28 min-h-screen"><div class="flex flex-col w-full px-margin space-y-space-md">
+<!-- Selector de Vista Segmentado -->
+<div class="w-full bg-surface-container-high p-1 rounded-xl flex items-center justify-between shadow-sm">
+<button class="flex-1 py-2 rounded-lg font-label-md text-label-md text-on-surface-variant text-center transition-colors" type="button">
+      Lista de Viajes
+    </button>
+<button class="flex-1 py-2 bg-surface-container-lowest text-secondary font-label-md text-label-md rounded-lg shadow-sm text-center font-semibold" type="button">
+      Detalle Liquidación
+    </button>
+</div>
+<!-- Cabecera de Viaje & Telemetría Operativa -->
+<div class="w-full bg-surface-container-lowest rounded-xl p-space-md shadow-sm space-y-space-sm">
+<div class="flex items-center justify-between gap-space-xs">
+<div class="flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-secondary text-[20px]" style="font-variation-settings: 'FILL' 1;">local_shipping</span>
+<span class="font-data-mono text-data-mono font-bold tracking-tight text-on-surface">#VIA-2025-0892</span>
+</div>
+<div class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-secondary-fixed text-on-secondary-fixed">
+<span class="w-2 h-2 rounded-full bg-secondary animate-pulse"></span>
+<span class="font-label-sm text-label-sm uppercase tracking-wide">Listo para Liquidar</span>
+</div>
+</div>
+<!-- Trayecto & Actor Logístico -->
+<div class="bg-surface-container-low p-space-sm rounded-lg space-y-1.5">
+<div class="flex items-center gap-2 text-on-surface">
+<span class="font-title-sm text-title-sm">Quito [EC]</span>
+<span class="material-symbols-outlined text-secondary text-[16px]">arrow_forward</span>
+<span class="font-title-sm text-title-sm">Ipiales [CO]</span>
+</div>
+<div class="flex flex-wrap items-center gap-y-1 gap-x-3 text-on-surface-variant font-body-sm text-body-sm">
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-[15px]">badge</span>
+<span class="font-data-mono text-data-mono">Kenworth PBX-1234</span>
+</div>
+<div class="w-1 h-1 rounded-full bg-outline-variant"></div>
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-[15px]">person</span>
+<span>Manuel Soria</span>
+</div>
+</div>
+</div>
+</div>
+<!-- 1. Tarjeta Resumen Financiero -->
+<div class="w-full bg-surface-container-lowest rounded-xl p-space-md shadow-sm space-y-space-md">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-2">
+<div class="w-8 h-8 rounded-lg bg-surface-container-high flex items-center justify-center text-secondary">
+<span class="material-symbols-outlined text-[20px]">account_balance_wallet</span>
+</div>
+<div>
+<h2 class="font-title-sm text-title-sm text-on-surface">Resumen Financiero</h2>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Valores liquidados en dólares (USD)</p>
+</div>
+</div>
+<span class="font-label-sm text-label-sm px-2 py-0.5 rounded bg-surface-container-high text-on-surface-variant font-data-mono">T/C: 1.00</span>
+</div>
+<div class="grid grid-cols-2 gap-space-xs bg-surface-container-low p-space-sm rounded-lg">
+<div class="p-2 space-y-0.5">
+<span class="font-label-sm text-label-sm text-on-surface-variant block uppercase">Flete Bruto</span>
+<span class="font-data-mono text-title-sm font-semibold text-on-surface">$2,450.00</span>
+</div>
+<div class="p-2 space-y-0.5">
+<span class="font-label-sm text-label-sm text-on-surface-variant block uppercase">Anticipos &amp; Deducc.</span>
+<span class="font-data-mono text-title-sm font-semibold text-error">-$1,055.00</span>
+</div>
+</div>
+<!-- Saldo Neto Destacado -->
+<div class="bg-surface-container p-space-md rounded-xl flex items-center justify-between">
+<div class="space-y-0.5">
+<span class="font-label-md text-label-md text-secondary font-bold uppercase tracking-wider block">Saldo Neto a Liquidar</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Monto líquido a depositar</span>
+</div>
+<div class="text-right">
+<span class="font-headline-xl-mobile text-headline-xl-mobile font-bold text-secondary tracking-tight block">$1,395.00</span>
+<span class="font-data-mono text-label-sm text-on-surface-variant font-bold">USD</span>
+</div>
+</div>
+</div>
+<!-- 2. Tarjeta Detalle de la Fórmula de Liquidación -->
+<div class="w-full bg-surface-container-lowest rounded-xl p-space-md shadow-sm space-y-space-md">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-2">
+<div class="w-8 h-8 rounded-lg bg-surface-container-high flex items-center justify-center text-primary-container">
+<span class="material-symbols-outlined text-[20px]">calculate</span>
+</div>
+<h3 class="font-title-sm text-title-sm text-on-surface">Fórmula de Conciliación</h3>
+</div>
+<span class="font-label-sm text-label-sm text-secondary bg-surface-container px-2 py-0.5 rounded">Auditado</span>
+</div>
+<div class="space-y-2.5">
+<!-- Item: Flete -->
+<div class="flex items-center justify-between p-2.5 rounded-lg bg-surface-container-low">
+<div class="flex items-center gap-2.5 min-w-0">
+<div class="w-6 h-6 rounded-full bg-secondary-fixed flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-secondary text-[16px]">add</span>
+</div>
+<div class="truncate">
+<span class="font-label-lg text-label-lg text-on-surface block truncate">Flete pactado</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Tarifa base Guía Despacho</span>
+</div>
+</div>
+<span class="font-data-mono text-label-lg font-bold text-on-surface ml-2 shrink-0">$2,450.00</span>
+</div>
+<!-- Item: Anticipo -->
+<div class="flex items-center justify-between p-2.5 rounded-lg bg-surface-container-low">
+<div class="flex items-center gap-2.5 min-w-0">
+<div class="w-6 h-6 rounded-full bg-error-container flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-error text-[16px]">remove</span>
+</div>
+<div class="truncate">
+<span class="font-label-lg text-label-lg text-on-surface block truncate">Anticipo en efectivo</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Recibo caja #4412</span>
+</div>
+</div>
+<span class="font-data-mono text-label-lg font-bold text-error ml-2 shrink-0">-$500.00</span>
+</div>
+<!-- Item: Combustible -->
+<div class="flex items-center justify-between p-2.5 rounded-lg bg-surface-container-low">
+<div class="flex items-center gap-2.5 min-w-0">
+<div class="w-6 h-6 rounded-full bg-error-container flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-error text-[16px]">remove</span>
+</div>
+<div class="truncate">
+<span class="font-label-lg text-label-lg text-on-surface block truncate">Combustible ruta (120 gal)</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Est. Tulcán - Fact. #9941</span>
+</div>
+</div>
+<span class="font-data-mono text-label-lg font-bold text-error ml-2 shrink-0">-$275.00</span>
+</div>
+<!-- Item: Peajes -->
+<div class="flex items-center justify-between p-2.5 rounded-lg bg-surface-container-low">
+<div class="flex items-center gap-2.5 min-w-0">
+<div class="w-6 h-6 rounded-full bg-error-container flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-error text-[16px]">remove</span>
+</div>
+<div class="truncate">
+<span class="font-label-lg text-label-lg text-on-surface block truncate">Peajes aduana Rumichaca</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Paso fronterizo Ecuador - Colombia</span>
+</div>
+</div>
+<span class="font-data-mono text-label-lg font-bold text-error ml-2 shrink-0">-$80.00</span>
+</div>
+<!-- Item: Viáticos -->
+<div class="flex items-center justify-between p-2.5 rounded-lg bg-surface-container-low">
+<div class="flex items-center gap-2.5 min-w-0">
+<div class="w-6 h-6 rounded-full bg-error-container flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-error text-[16px]">remove</span>
+</div>
+<div class="truncate">
+<span class="font-label-lg text-label-lg text-on-surface block truncate">Viáticos autorizados</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Alimentación y estadía chofer</span>
+</div>
+</div>
+<span class="font-data-mono text-label-lg font-bold text-error ml-2 shrink-0">-$200.00</span>
+</div>
+</div>
+<!-- Ecuación Formal -->
+<div class="p-space-sm bg-surface-container-high rounded-lg">
+<div class="flex items-center gap-1.5 mb-1 text-on-surface-variant">
+<span class="material-symbols-outlined text-[16px]">functions</span>
+<span class="font-label-sm text-label-sm font-semibold uppercase">Expresión de Cierre</span>
+</div>
+<p class="font-data-mono text-body-sm text-on-surface break-words leading-relaxed font-semibold">
+        Saldo = Flete ($2,450) - Anticipo ($500) - Combustible ($275) - Peajes ($80) - Viáticos ($200) = <span class="text-secondary">$1,395.00 USD</span>
+</p>
+</div>
+</div>
+<!-- 3. Checklist de Documentos Obligatorios -->
+<div class="w-full bg-surface-container-lowest rounded-xl p-space-md shadow-sm space-y-space-md">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-2">
+<div class="w-8 h-8 rounded-lg bg-surface-container-high flex items-center justify-center text-secondary">
+<span class="material-symbols-outlined text-[20px]">assignment_turned_in</span>
+</div>
+<div>
+<h3 class="font-title-sm text-title-sm text-on-surface">Validación de Cierre</h3>
+<p class="font-body-sm text-body-sm text-secondary font-medium">5 de 5 documentos verificados</p>
+</div>
+</div>
+<span class="material-symbols-outlined text-secondary text-[24px]" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+</div>
+<div class="space-y-2">
+<!-- Doc 1: Manifiesto CAN -->
+<div class="flex items-center justify-between p-2.5 rounded-lg bg-surface-container-low gap-2">
+<div class="flex items-center gap-2 min-w-0">
+<span class="material-symbols-outlined text-secondary text-[18px]" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+<div class="truncate">
+<span class="font-label-md text-label-md text-on-surface block truncate">Manifiesto CAN</span>
+<span class="font-data-mono text-body-sm text-on-surface-variant">MCI-EC-2025-419</span>
+</div>
+</div>
+<div class="flex items-center gap-1.5 shrink-0">
+<span class="px-2 py-0.5 rounded text-[11px] font-bold bg-secondary-fixed text-on-secondary-fixed font-data-mono">OK</span>
+<button aria-label="Ver comprobante Manifiesto CAN" class="w-10 h-10 min-h-[44px] min-w-[44px] flex items-center justify-center rounded-lg bg-surface-container hover:bg-surface-container-high text-on-surface-variant transition-colors" type="button">
+<span class="material-symbols-outlined text-[18px]">visibility</span>
+</button>
+</div>
+</div>
+<!-- Doc 2: CPIC -->
+<div class="flex items-center justify-between p-2.5 rounded-lg bg-surface-container-low gap-2">
+<div class="flex items-center gap-2 min-w-0">
+<span class="material-symbols-outlined text-secondary text-[18px]" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+<div class="truncate">
+<span class="font-label-md text-label-md text-on-surface block truncate">Carta de Porte (CPIC)</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">CPIC-0091-B</span>
+</div>
+</div>
+<div class="flex items-center gap-1.5 shrink-0">
+<span class="px-2 py-0.5 rounded text-[11px] font-bold bg-secondary-fixed text-on-secondary-fixed font-data-mono">OK</span>
+<button aria-label="Ver comprobante CPIC" class="w-10 h-10 min-h-[44px] min-w-[44px] flex items-center justify-center rounded-lg bg-surface-container hover:bg-surface-container-high text-on-surface-variant transition-colors" type="button">
+<span class="material-symbols-outlined text-[18px]">visibility</span>
+</button>
+</div>
+</div>
+<!-- Doc 3: POD -->
+<div class="flex items-center justify-between p-2.5 rounded-lg bg-surface-container-low gap-2">
+<div class="flex items-center gap-2 min-w-0">
+<span class="material-symbols-outlined text-secondary text-[18px]" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+<div class="truncate">
+<span class="font-label-md text-label-md text-on-surface block truncate">POD Sellado por Cliente</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Recepción conforme bodega Ipiales</span>
+</div>
+</div>
+<div class="flex items-center gap-1.5 shrink-0">
+<span class="px-2 py-0.5 rounded text-[11px] font-bold bg-secondary-fixed text-on-secondary-fixed font-data-mono">OK</span>
+<button aria-label="Ver comprobante POD" class="w-10 h-10 min-h-[44px] min-w-[44px] flex items-center justify-center rounded-lg bg-surface-container hover:bg-surface-container-high text-on-surface-variant transition-colors" type="button">
+<span class="material-symbols-outlined text-[18px]">visibility</span>
+</button>
+</div>
+</div>
+<!-- Doc 4: Factura Transportista -->
+<div class="flex items-center justify-between p-2.5 rounded-lg bg-surface-container-low gap-2">
+<div class="flex items-center gap-2 min-w-0">
+<span class="material-symbols-outlined text-secondary text-[18px]" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+<div class="truncate">
+<span class="font-label-md text-label-md text-on-surface block truncate">Factura Transportista</span>
+<span class="font-data-mono text-body-sm text-on-surface-variant">Fact. Elect. #001-020-00441</span>
+</div>
+</div>
+<div class="flex items-center gap-1.5 shrink-0">
+<span class="px-2 py-0.5 rounded text-[11px] font-bold bg-secondary-fixed text-on-secondary-fixed font-data-mono">OK</span>
+<button aria-label="Ver comprobante Factura" class="w-10 h-10 min-h-[44px] min-w-[44px] flex items-center justify-center rounded-lg bg-surface-container hover:bg-surface-container-high text-on-surface-variant transition-colors" type="button">
+<span class="material-symbols-outlined text-[18px]">visibility</span>
+</button>
+</div>
+</div>
+<!-- Doc 5: Vales -->
+<div class="flex items-center justify-between p-2.5 rounded-lg bg-surface-container-low gap-2">
+<div class="flex items-center gap-2 min-w-0">
+<span class="material-symbols-outlined text-secondary text-[18px]" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+<div class="truncate">
+<span class="font-label-md text-label-md text-on-surface block truncate">Vales de Combustible &amp; Peajes</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Tickets físicos digitalizados (x4)</span>
+</div>
+</div>
+<div class="flex items-center gap-1.5 shrink-0">
+<span class="px-2 py-0.5 rounded text-[11px] font-bold bg-secondary-fixed text-on-secondary-fixed font-data-mono">OK</span>
+<button aria-label="Ver comprobante Vales" class="w-10 h-10 min-h-[44px] min-w-[44px] flex items-center justify-center rounded-lg bg-surface-container hover:bg-surface-container-high text-on-surface-variant transition-colors" type="button">
+<span class="material-symbols-outlined text-[18px]">visibility</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+<!-- 4. Notificación de Regla de Negocio -->
+<div class="w-full bg-surface-container-high rounded-xl p-space-md flex items-start gap-space-sm shadow-sm">
+<div class="w-7 h-7 rounded-full bg-secondary text-on-secondary flex items-center justify-center shrink-0 mt-0.5">
+<span class="material-symbols-outlined text-[18px]">verified</span>
+</div>
+<div class="space-y-0.5">
+<span class="font-label-md text-label-md text-on-surface font-semibold block">Listo para Proceder</span>
+<p class="font-body-md text-body-md text-on-surface-variant">
+        Todos los documentos e importes están conciliados. Puede proceder al cierre del viaje contable.
+      </p>
+</div>
+</div>
+<!-- 5. Acciones Táctiles de Cierre -->
+<div class="w-full space-y-space-sm pt-space-xs pb-safe">
+<!-- Botón Primario: Cerrar Viaje -->
+<button class="w-full min-h-[52px] bg-primary-container text-on-primary rounded-lg font-title-sm text-title-sm flex items-center justify-center gap-2 shadow-md active:opacity-90 transition-opacity" id="btn-cerrar-viaje" type="button">
+<span class="material-symbols-outlined text-[22px]">lock</span>
+<span>Cerrar Viaje Contablemente</span>
+</button>
+<!-- Botón Secundario: Orden Transferencia -->
+<button class="w-full min-h-[48px] bg-surface-container-lowest text-secondary rounded-lg font-label-lg text-label-lg flex items-center justify-center gap-2 shadow-sm active:bg-surface-container-high transition-colors" type="button">
+<span class="material-symbols-outlined text-[20px]">payments</span>
+<span>Generar Orden de Transferencia ($1,395.00)</span>
+</button>
+<!-- Botón Terciario: Resumen PDF -->
+<button class="w-full min-h-[44px] bg-surface-container text-on-surface-variant rounded-lg font-label-md text-label-md flex items-center justify-center gap-2 active:bg-surface-container-highest transition-colors" type="button">
+<span class="material-symbols-outlined text-[18px]">picture_as_pdf</span>
+<span>Descargar Resumen PDF</span>
+</button>
+</div>
+<!-- Toast Dinámico de Confirmación -->
+<div class="fixed bottom-20 left-4 right-4 bg-primary-container text-on-primary p-space-md rounded-xl shadow-xl flex items-center gap-space-sm transition-all duration-300 transform translate-y-24 opacity-0 pointer-events-none z-50" id="toast-success">
+<div class="w-8 h-8 rounded-full bg-secondary flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-on-secondary text-[20px]">check</span>
+</div>
+<div class="space-y-0.5">
+<span class="font-label-md text-label-md font-semibold block text-on-primary">Cierre Contable Registrado</span>
+<span class="font-body-sm text-body-sm text-on-primary-container">Viaje #VIA-2025-0892 archivado exitosamente.</span>
+</div>
+</div>
+</div>
+<script>
+  (function() {
+    const btnCerrar = document.getElementById('btn-cerrar-viaje');
+    const toast = document.getElementById('toast-success');
+
+    if (btnCerrar && toast) {
+      btnCerrar.addEventListener('click', function() {
+        btnCerrar.disabled = true;
+        btnCerrar.classList.add('opacity-70');
+        btnCerrar.innerHTML = `
+          <span class="material-symbols-outlined text-[20px] animate-spin">refresh</span>
+          <span>Procesando Cierre...</span>
+        `;
+
+        setTimeout(function() {
+          btnCerrar.innerHTML = `
+            <span class="material-symbols-outlined text-[22px]">check_circle</span>
+            <span>Viaje Contable Cerrado</span>
+          `;
+          btnCerrar.classList.remove('opacity-70');
+          btnCerrar.classList.replace('bg-primary-container', 'bg-secondary');
+
+          toast.classList.remove('translate-y-24', 'opacity-0', 'pointer-events-none');
+          toast.classList.add('translate-y-0', 'opacity-100');
+
+          setTimeout(function() {
+            toast.classList.add('translate-y-24', 'opacity-0', 'pointer-events-none');
+            toast.classList.remove('translate-y-0', 'opacity-100');
+          }, 3500);
+        }, 800);
+      });
+    }
+  })();
+</script></main><nav class="fixed bottom-0 w-full z-50 pb-safe bg-surface/90 backdrop-blur-xl shadow-[0_-2px_10px_rgba(0,0,0,0.04)]" data-active-classes="text-secondary font-label-md"><div class="flex justify-between items-center h-16 px-space-xs"><a class="flex flex-col items-center justify-center min-w-[44px] min-h-[44px] flex-1 py-1 text-on-surface-variant transition-colors" data-path="inicio" href="#"><span class="material-symbols-outlined text-[22px]">grid_view</span><span class="font-label-sm text-label-sm mt-0.5">Inicio</span></a><a class="flex flex-col items-center justify-center min-w-[44px] min-h-[44px] flex-1 py-1 text-on-surface-variant transition-colors" data-path="disponibilidad" href="#"><span class="material-symbols-outlined text-[22px]">local_shipping</span><span class="font-label-sm text-label-sm mt-0.5">Disponibilidad</span></a><a class="flex flex-col items-center justify-center min-w-[44px] min-h-[44px] flex-1 py-1 text-on-surface-variant transition-colors" data-path="viajes" href="#"><span class="material-symbols-outlined text-[22px]">swap_calls</span><span class="font-label-sm text-label-sm mt-0.5">Viajes</span></a><a aria-current="page" class="flex flex-col items-center justify-center min-w-[44px] min-h-[44px] flex-1 py-1 transition-colors text-secondary font-label-md" data-path="contabilidad" href="#"><span class="material-symbols-outlined text-[22px]">account_balance_wallet</span><span class="font-label-sm text-label-sm mt-0.5">Contabilidad</span></a><a class="flex flex-col items-center justify-center min-w-[44px] min-h-[44px] flex-1 py-1 text-on-surface-variant transition-colors" data-path="menu" href="#"><span class="material-symbols-outlined text-[22px]">menu</span><span class="font-label-sm text-label-sm mt-0.5">Menú</span></a></div></nav></body></html>

@@ -1,0 +1,434 @@
+<!DOCTYPE html>
+
+<html lang="es"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_dashboard" name="shell-type"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@500&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config={darkMode:"class",theme:{extend:{"colors":{"primary-container":"#0e1c2f","on-secondary-fixed":"#00174b","surface-variant":"#d3e4fe","secondary-fixed":"#dbe1ff","background":"#f8f9ff","on-tertiary-fixed":"#00164e","surface-container-low":"#eff4ff","on-surface-variant":"#44474c","on-tertiary":"#ffffff","surface-dim":"#cbdbf5","surface-tint":"#525f75","tertiary-container":"#00164e","tertiary":"#000000","on-primary-fixed-variant":"#3a475c","surface-container-lowest":"#ffffff","primary-fixed":"#d6e3fe","surface-container-high":"#dce9ff","outline-variant":"#c5c6cd","on-secondary-container":"#fefcff","on-background":"#0b1c30","secondary":"#0051d5","error-container":"#ffdad6","error":"#ba1a1a","surface-container":"#e5eeff","on-error-container":"#93000a","on-primary":"#ffffff","secondary-container":"#316bf3","inverse-primary":"#bac7e1","on-secondary":"#ffffff","on-primary-fixed":"#0e1c2f","inverse-surface":"#213145","on-surface":"#0b1c30","on-primary-container":"#77849c","inverse-on-surface":"#eaf1ff","surface":"#f8f9ff","surface-bright":"#f8f9ff","primary":"#000000","on-tertiary-container":"#6780d3","tertiary-fixed":"#dce1ff","surface-container-highest":"#d3e4fe","secondary-fixed-dim":"#b4c5ff","on-error":"#ffffff","outline":"#75777d","on-tertiary-fixed-variant":"#264191","on-secondary-fixed-variant":"#003ea8","tertiary-fixed-dim":"#b6c4ff","primary-fixed-dim":"#bac7e1"},"borderRadius":{"DEFAULT":"0.25rem","lg":"0.5rem","xl":"0.75rem","full":"9999px"},"spacing":{"space-2xl":"3rem","margin":"1rem","margin-desktop":"2rem","space-lg":"1.5rem","gutter":"1rem","space-xs":"0.25rem","space-sm":"0.5rem","space-xl":"2rem","space-md":"1rem","gutter-desktop":"1.5rem"},"fontFamily":{"headline-xl":["Inter"],"headline-xl-mobile":["Inter"],"headline-lg-mobile":["Inter"],"body-md":["Inter"],"body-lg":["Inter"],"label-sm":["Inter"],"title-md":["Inter"],"body-sm":["Inter"],"label-lg":["Inter"],"data-mono":["JetBrains Mono"],"title-sm":["Inter"],"headline-lg":["Inter"],"label-md":["Inter"]},"fontSize":{"headline-xl":["36px",{"lineHeight":"44px","letterSpacing":"-0.02em","fontWeight":"700"}],"headline-xl-mobile":["28px",{"lineHeight":"36px","letterSpacing":"-0.01em","fontWeight":"700"}],"headline-lg-mobile":["20px",{"lineHeight":"28px","fontWeight":"600"}],"body-md":["14px",{"lineHeight":"20px","fontWeight":"400"}],"body-lg":["16px",{"lineHeight":"24px","fontWeight":"400"}],"label-sm":["11px",{"lineHeight":"14px","letterSpacing":"0.04em","fontWeight":"700"}],"title-md":["18px",{"lineHeight":"24px","fontWeight":"600"}],"body-sm":["12px",{"lineHeight":"16px","fontWeight":"400"}],"label-lg":["14px",{"lineHeight":"20px","fontWeight":"500"}],"data-mono":["13px",{"lineHeight":"18px","fontWeight":"500"}],"title-sm":["16px",{"lineHeight":"22px","fontWeight":"600"}],"headline-lg":["24px",{"lineHeight":"32px","letterSpacing":"-0.01em","fontWeight":"600"}],"label-md":["12px",{"lineHeight":"16px","letterSpacing":"0.02em","fontWeight":"600"}]}}}}</script></head><body class="bg-surface font-body-md text-on-surface antialiased"><aside class="fixed left-0 top-0 h-full w-64 bg-surface-container-lowest shadow-[0_1px_8px_rgba(0,0,0,0.04)] z-40 flex flex-col justify-between"><div class="flex flex-col"><div class="h-16 px-space-md flex items-center gap-space-sm bg-surface-container-lowest"><div class="w-9 h-9 rounded-lg bg-secondary flex items-center justify-center text-on-secondary shadow-sm"><span class="material-symbols-outlined text-[20px]">local_shipping</span></div><div class="flex flex-col"><span class="font-title-sm text-title-sm text-on-surface tracking-tight leading-none">TransporteOps</span><span class="font-label-sm text-label-sm text-on-surface-variant font-data-mono uppercase tracking-wider mt-0.5">EC • PE Corredor</span></div></div><div class="px-space-md py-space-xs"><div class="bg-surface-container-low rounded-lg p-space-sm flex items-center justify-between"><div class="flex items-center gap-1.5"><span class="w-2 h-2 rounded-full bg-secondary"></span><span class="font-label-sm text-label-sm text-on-surface">Huaquillas • Tumbes</span></div><span class="font-label-sm text-label-sm text-secondary font-data-mono">ONLINE</span></div></div><nav class="flex flex-col gap-1 px-space-sm mt-space-sm overflow-y-auto" data-active-classes="bg-secondary text-on-secondary font-semibold shadow-sm"><a class="flex items-center gap-space-sm px-space-md py-2.5 rounded-lg text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-colors font-label-lg text-label-lg" data-path="inicio" href="#"><span class="material-symbols-outlined text-[20px]">home</span><span>Inicio</span></a><a class="flex items-center gap-space-sm px-space-md py-2.5 rounded-lg text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-colors font-label-lg text-label-lg" data-path="tablero-de-disponibilidad" href="#"><span class="material-symbols-outlined text-[20px]">grid_view</span><span>Tablero de disponibilidad</span></a><a class="flex items-center gap-space-sm px-space-md py-2.5 rounded-lg text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-colors font-label-lg text-label-lg" data-path="planificacion-de-viajes" href="#"><span class="material-symbols-outlined text-[20px]">route</span><span>Planificación de viajes</span></a><a class="flex items-center gap-space-sm px-space-md py-2.5 rounded-lg text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-colors font-label-lg text-label-lg" data-path="seguimiento-de-viajes" href="#"><span class="material-symbols-outlined text-[20px]">distance</span><span>Seguimiento de viajes</span></a><a class="flex items-center gap-space-sm px-space-md py-2.5 rounded-lg text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-colors font-label-lg text-label-lg" data-path="contabilidad" href="#"><span class="material-symbols-outlined text-[20px]">receipt_long</span><span>Contabilidad</span></a><a class="flex items-center gap-space-sm px-space-md py-2.5 rounded-lg text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-colors font-label-lg text-label-lg" data-path="maestros" href="#"><span class="material-symbols-outlined text-[20px]">database</span><span>Maestros</span></a><a class="flex items-center gap-space-sm px-space-md py-2.5 rounded-lg text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-colors font-label-lg text-label-lg" data-path="reportes" href="#"><span class="material-symbols-outlined text-[20px]">monitoring</span><span>Reportes</span></a><a class="flex items-center gap-space-sm px-space-md py-2.5 rounded-lg text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-colors font-label-lg text-label-lg" data-path="usuarios-y-auditoria" href="#"><span class="material-symbols-outlined text-[20px]">verified_user</span><span>Usuarios y auditoría</span></a></nav></div><div class="p-space-sm m-space-sm bg-surface-container-low rounded-lg flex items-center justify-between"><div class="flex flex-col"><span class="font-label-sm text-label-sm text-on-surface-variant">Soporte Operativo</span><span class="font-data-mono text-body-sm text-on-surface font-medium">+593 2 399 2200</span></div><span class="material-symbols-outlined text-secondary text-[20px]">support_agent</span></div></aside><div class="pl-64"><header class="fixed top-0 left-64 right-0 h-16 bg-surface-container-lowest/90 backdrop-blur-xl shadow-[0_1px_8px_rgba(0,0,0,0.04)] z-30 flex items-center justify-between px-space-margin-desktop"><div class="flex items-center gap-space-md flex-1 max-w-xl"><div class="relative w-full flex items-center"><span class="material-symbols-outlined absolute left-3 text-on-surface-variant text-[20px]">search</span><input class="w-full pl-10 pr-space-md py-2 rounded-lg bg-surface-container-low font-body-sm text-body-sm text-on-surface placeholder:text-on-surface-variant focus:outline-none focus:bg-surface-container-lowest" placeholder="Buscar manifiesto, placa (EC/PE), DNI/Cédula o contenedor..." type="text"/></div></div><div class="flex items-center gap-space-md"><div class="hidden xl:flex items-center gap-space-sm"><div class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-surface-container-low"><span class="w-2 h-2 rounded-full bg-secondary"></span><span class="font-label-sm text-label-sm text-on-surface font-data-mono">CEBAF Tumbes: NORMAL</span></div><div class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-surface-container-low"><span class="w-2 h-2 rounded-full bg-secondary"></span><span class="font-label-sm text-label-sm text-on-surface font-data-mono">SENAE Huaquillas: ACTIVO</span></div></div><div class="flex items-center gap-space-sm"><button class="w-9 h-9 rounded-lg bg-surface-container-low flex items-center justify-center text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-colors relative" title="Alertas operativas" type="button"><span class="material-symbols-outlined text-[20px]">notifications</span><span class="absolute top-1.5 right-1.5 w-2 h-2 bg-error rounded-full"></span></button><button class="w-9 h-9 rounded-lg bg-surface-container-low flex items-center justify-center text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-colors" title="Aduana e integraciones" type="button"><span class="material-symbols-outlined text-[20px]">cloud_sync</span></button></div><div class="flex items-center gap-space-sm pl-space-sm"><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div><div class="hidden sm:flex flex-col text-left"><span class="font-label-md text-label-md text-on-surface leading-tight">M. Andrade</span><span class="font-label-sm text-label-sm text-on-surface-variant font-data-mono">Despacho Int.</span></div></div></div></header><main class="w-full pt-16 bg-surface px-space-margin-desktop py-space-lg"><div class="flex flex-col w-full relative">
+<!-- Capa subyacente: Bitácora de Auditoría Forense SHA-256 en vivo -->
+<div class="w-full flex flex-col gap-space-md opacity-40 pointer-events-none select-none filter blur-[1px]">
+<div class="flex items-center justify-between bg-surface-container-low p-space-md rounded-xl">
+<div class="flex items-center gap-space-md">
+<span class="material-symbols-outlined text-secondary text-[28px]">account_tree</span>
+<div class="flex flex-col">
+<span class="font-headline-lg text-headline-lg text-on-surface">Bitácora Forense de Cripto-Sellado Binacional</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant font-data-mono">Nodo Central Huaquillas-Tumbes • Algoritmo SHA-256 / Merkle Tree CAN</span>
+</div>
+</div>
+<div class="flex items-center gap-space-sm font-data-mono text-label-md bg-surface-container-highest px-3 py-1.5 rounded-lg text-on-surface">
+<span class="w-2.5 h-2.5 rounded-full bg-secondary animate-ping"></span>
+        Sincronizando bloque #849205 en red SENAE-SUNAT
+      </div>
+</div>
+<!-- Muestra de transacciones de fondo -->
+<div class="bg-surface-container-lowest rounded-xl p-space-md shadow-sm space-y-3">
+<div class="flex justify-between items-center py-2 px-3 bg-surface-container-low rounded font-data-mono text-body-sm text-on-surface">
+<span>TX-849203-EC-PE-9040</span>
+<span class="truncate max-w-md text-on-surface-variant">4a5b6c7d8e9f00112233445566778899aabbccddeeff00112233445566778899</span>
+<span class="text-secondary font-label-md">CONSENSO OK</span>
+</div>
+<div class="flex justify-between items-center py-2 px-3 bg-surface-container rounded font-data-mono text-body-sm text-on-surface">
+<span>TX-849202-EC-PE-9039</span>
+<span class="truncate max-w-md text-on-surface-variant">ffeeddccbbaa99887766554433221100ffeeddccbbaa99887766554433221100</span>
+<span class="text-secondary font-label-md">CONSENSO OK</span>
+</div>
+<div class="flex justify-between items-center py-2 px-3 bg-surface-container-low rounded font-data-mono text-body-sm text-on-surface">
+<span>TX-849201-EC-PE-9038</span>
+<span class="truncate max-w-md text-on-surface-variant">11223344556677889900aabbccddeeff11223344556677889900aabbccddeeff</span>
+<span class="text-secondary font-label-md">CONSENSO OK</span>
+</div>
+</div>
+</div>
+<!-- MODAL PRINCIPAL: Inspección Técnica de Bloque & Certificado JSON (CAN Inmutable) -->
+<div class="absolute inset-x-0 -top-6 z-50 flex justify-center py-4">
+<div class="w-full max-w-7xl bg-surface-container-lowest rounded-xl shadow-2xl overflow-hidden flex flex-col">
+<!-- CABECERA DEL MODAL -->
+<div class="bg-primary text-on-primary p-space-lg flex flex-col gap-space-md">
+<div class="flex items-start justify-between">
+<div class="flex flex-col gap-1">
+<div class="flex flex-wrap items-center gap-space-sm">
+<span class="material-symbols-outlined text-secondary text-[26px]">verified</span>
+<h2 class="font-headline-lg text-headline-lg tracking-tight text-on-primary">
+                Inspección Técnica de Bloque &amp; Certificado JSON
+              </h2>
+<div class="flex items-center gap-1.5 ml-2">
+<span class="px-2.5 py-0.5 rounded-full bg-secondary text-on-secondary font-data-mono font-bold text-label-sm">
+                  Bloque #849204
+                </span>
+<span class="px-2.5 py-0.5 rounded-full bg-surface-container-high text-on-surface font-label-sm font-semibold">
+                  CAN Inmutable
+                </span>
+<span class="px-2.5 py-0.5 rounded-full bg-surface-container-low text-secondary font-data-mono text-label-sm flex items-center gap-1 font-bold">
+<span class="material-symbols-outlined text-[14px]">format_image_left</span>
+                  Sello Válido Merkle Root
+                </span>
+</div>
+</div>
+<p class="font-data-mono text-body-sm text-surface-dim flex items-center gap-2 mt-1">
+<span>ID Transacción: <strong class="text-on-primary">TX-849204-EC-PE-9041</strong></span>
+<span>•</span>
+<span>Sellado: 18/05/2025 10:14:22 UTC-5 (Quito)</span>
+<span>•</span>
+<span class="text-secondary font-medium">Canal SENAE: CEBAF Huaquillas</span>
+</p>
+</div>
+<!-- Acciones de Cabecera -->
+<div class="flex items-center gap-space-sm">
+<button class="h-10 px-4 rounded-lg bg-surface-container-high hover:bg-surface-container-highest text-on-surface transition-colors flex items-center gap-2 font-label-lg shadow-sm" type="button">
+<span class="material-symbols-outlined text-[18px]">download</span>
+<span>Dictamen Legal (PDF)</span>
+</button>
+<button class="h-10 px-4 rounded-lg bg-secondary hover:bg-secondary-container text-on-secondary transition-colors flex items-center gap-2 font-label-lg shadow-sm" type="button">
+<span class="material-symbols-outlined text-[18px]">workspace_premium</span>
+<span>Certificado de Conformidad CAN</span>
+</button>
+<button class="h-10 w-10 rounded-lg bg-primary-container hover:bg-surface-container-high text-on-surface-variant hover:text-on-surface transition-colors flex items-center justify-center ml-1" title="Cerrar modal" type="button">
+<span class="material-symbols-outlined text-[20px]">close</span>
+</button>
+</div>
+</div>
+<!-- Pestañas de Navegación del Modal -->
+<div class="flex items-center gap-2 pt-2">
+<button class="px-4 py-2 rounded-lg font-label-lg text-surface-dim hover:text-on-primary hover:bg-primary-container transition-all flex items-center gap-2" type="button">
+<span class="material-symbols-outlined text-[18px]">code</span>
+            1. Payload JSON Estructurado
+          </button>
+<button class="px-4 py-2 rounded-lg font-label-lg text-surface-dim hover:text-on-primary hover:bg-primary-container transition-all flex items-center gap-2" type="button">
+<span class="material-symbols-outlined text-[18px]">key</span>
+            2. Detalle Criptográfico &amp; Firma PKI
+          </button>
+<button class="px-4 py-2 rounded-lg font-label-lg text-surface-dim hover:text-on-primary hover:bg-primary-container transition-all flex items-center gap-2" type="button">
+<span class="material-symbols-outlined text-[18px]">schema</span>
+            3. Árbol Merkle &amp; Encadenamiento
+          </button>
+<!-- Pestaña Activa -->
+<div class="relative px-5 py-2.5 rounded-lg bg-surface-container-lowest text-on-surface font-title-sm flex items-center gap-2.5 shadow-md">
+<span class="material-symbols-outlined text-secondary text-[20px]">gavel</span>
+<span>4. Validez Jurídica CAN</span>
+<span class="px-2 py-0.5 rounded-full bg-secondary text-on-secondary font-data-mono font-bold text-label-sm uppercase tracking-wide">
+              Homologado
+            </span>
+<div class="absolute -bottom-2.5 left-1/2 -translate-x-1/2 w-4 h-4 bg-surface-container-lowest rotate-45"></div>
+</div>
+</div>
+</div>
+<!-- CONTENIDO PRINCIPAL: VALIDEZ JURÍDICA CAN -->
+<div class="p-space-lg bg-surface flex flex-col gap-space-lg overflow-y-auto max-h-[calc(85vh-200px)]">
+<!-- 1. RESUMEN DE CERTIFICACIÓN JURÍDICA BINACIONAL (Sello Oficial & Plena Prueba) -->
+<div class="bg-surface-container-lowest rounded-xl p-space-lg shadow-sm flex flex-col md:flex-row gap-space-lg items-center justify-between relative overflow-hidden">
+<div class="flex items-start gap-space-md">
+<!-- Emblema Institucional CAN -->
+<div class="w-16 h-16 rounded-xl bg-tertiary-container flex items-center justify-center text-on-tertiary shadow-md shrink-0">
+<span class="material-symbols-outlined text-[38px] text-surface-dim">balance</span>
+</div>
+<div class="flex flex-col gap-1.5 max-w-2xl">
+<div class="flex items-center gap-2">
+<span class="font-label-sm uppercase tracking-widest text-secondary font-data-mono font-bold">
+                  Acreditación de Plena Prueba Jurídica • Comunidad Andina
+                </span>
+<span class="material-symbols-outlined text-secondary text-[16px]">verified_user</span>
+</div>
+<h3 class="font-headline-lg text-headline-lg text-on-surface">
+                Válido y Eficaz en Ecuador (SENAE), Perú (SUNAT), Colombia (DIAN) y Bolivia (ANB)
+              </h3>
+<p class="font-body-md text-body-md text-on-surface-variant leading-relaxed">
+                Conforme a la <strong>Decisión 399</strong> y <strong>Decisión 837</strong> de la Comisión de la Comunidad Andina sobre Transporte Internacional de Mercancías por Carretera. Equiparado plenamente a documento público aduanero original.
+              </p>
+<div class="flex items-center gap-2 mt-2 pt-2 bg-surface-container-low px-3 py-2 rounded-lg">
+<span class="material-symbols-outlined text-secondary text-[18px]">lock</span>
+<span class="font-label-md text-label-md text-on-surface">
+<strong>Principio de No Repudio:</strong> La firma digital y sellado SHA-256 vincula de forma irrevocable y mancomunada al titular 
+                  <span class="font-data-mono text-secondary">Carlos Mendoza (USR-001)</span> y a la operadora <span class="font-data-mono text-on-surface font-bold">TransporteOps S.A.</span>
+</span>
+</div>
+</div>
+</div>
+<!-- Métricas de Respaldo Soberano -->
+<div class="flex flex-col gap-2 shrink-0 bg-surface-container-low p-4 rounded-xl min-w-[280px]">
+<div class="flex items-center justify-between text-body-sm font-label-md text-on-surface">
+<span>Jurisdicción de Tránsito:</span>
+<span class="font-data-mono text-secondary font-bold">Paso Huaquillas / CEBAF</span>
+</div>
+<div class="flex items-center justify-between text-body-sm font-label-md text-on-surface">
+<span>Estatus Probatorio:</span>
+<span class="inline-flex items-center gap-1 text-secondary font-bold font-data-mono">
+<span class="w-2 h-2 rounded-full bg-secondary"></span> ADMISIBLE 100%
+              </span>
+</div>
+<div class="flex items-center justify-between text-body-sm font-label-md text-on-surface">
+<span>Entidad Auditora CAN:</span>
+<span class="font-data-mono text-on-surface-variant">SGCAN-SG/REG-2025</span>
+</div>
+<div class="flex items-center justify-between text-body-sm font-label-md text-on-surface">
+<span>Nivel Criptográfico:</span>
+<span class="font-data-mono text-on-surface">SHA-256 + ECDSA P-256</span>
+</div>
+</div>
+</div>
+<!-- 2. MATRIZ DE ARTICULADO Y CONFORMIDAD NORMATIVA (4 PILARES) -->
+<div class="flex flex-col gap-space-sm">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-secondary text-[22px]">policy</span>
+<h4 class="font-title-md text-title-md text-on-surface">Matriz de Articulado y Conformidad Normativa Transfronteriza</h4>
+</div>
+<span class="font-label-sm text-label-sm font-data-mono text-on-surface-variant">Eficacia probatoria en los 4 Países Miembros CAN</span>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-space-md">
+<!-- Pilar A: Decisión 399 CAN -->
+<div class="bg-surface-container-lowest p-space-md rounded-xl shadow-sm flex flex-col justify-between hover:bg-surface-container-low transition-colors">
+<div class="flex flex-col gap-2">
+<div class="flex items-center justify-between">
+<span class="px-2.5 py-1 rounded bg-surface-container-high text-on-surface font-data-mono font-bold text-label-sm">
+                    DECISIÓN 399 • CAN
+                  </span>
+<span class="font-label-sm text-secondary font-semibold flex items-center gap-1 font-data-mono">
+<span class="material-symbols-outlined text-[14px]">check_circle</span> PLENO VIGOR
+                  </span>
+</div>
+<h5 class="font-title-sm text-title-sm text-on-surface">Régimen Comunitario de Tránsito Aduanero</h5>
+<div class="flex flex-col gap-2 mt-2">
+<div class="p-2.5 rounded-lg bg-surface-container-low flex flex-col gap-1">
+<span class="font-label-md text-label-md text-secondary font-bold">Art. 42 — Equivalencia Funcional</span>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+                      Los manifiestos electrónicos de carga (MIC/DTA) y registros telemáticos tienen idéntico valor legal, fuerza ejecutiva y eficacia que los soportes físicos originales en papel.
+                    </p>
+</div>
+<div class="p-2.5 rounded-lg bg-surface-container-low flex flex-col gap-1">
+<span class="font-label-md text-label-md text-secondary font-bold">Art. 56 — Inalterabilidad de Aforo</span>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+                      El sellado criptográfico del acta de revisión en frontera garantiza la intangibilidad e inmodificabilidad del aforo aduanero realizado en el puesto de control binacional Huaquillas-Tumbes.
+                    </p>
+</div>
+</div>
+</div>
+</div>
+<!-- Pilar B: Decisión 837 CAN -->
+<div class="bg-surface-container-lowest p-space-md rounded-xl shadow-sm flex flex-col justify-between hover:bg-surface-container-low transition-colors">
+<div class="flex flex-col gap-2">
+<div class="flex items-center justify-between">
+<span class="px-2.5 py-1 rounded bg-secondary text-on-secondary font-data-mono font-bold text-label-sm">
+                    DECISIÓN 837 • CAN
+                  </span>
+<span class="font-label-sm text-on-surface font-semibold flex items-center gap-1 font-data-mono">
+<span class="material-symbols-outlined text-[14px] text-secondary">verified</span> HOMOLOGADO BINACIONAL
+                  </span>
+</div>
+<h5 class="font-title-sm text-title-sm text-on-surface">Sustitución de Decisión 399 &amp; Seguridad Criptográfica</h5>
+<div class="flex flex-col gap-2 mt-2">
+<div class="p-2.5 rounded-lg bg-surface-container-low flex flex-col gap-1">
+<span class="font-label-md text-label-md text-secondary font-bold">Art. 18 — Reconocimiento Mutuo PKI</span>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+                      Validez transfronteriza automática y recíproca entre certificados emitidos por Banco Central del Ecuador (BCE) y la infraestructura PKI-SUNAT/RENIEC de Perú sin necesidad de apostilla.
+                    </p>
+</div>
+<div class="p-2.5 rounded-lg bg-surface-container-low flex flex-col gap-1">
+<span class="font-label-md text-label-md text-secondary font-bold">Art. 29 — Precintos &amp; Eventos de Patio</span>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+                      Trazabilidad obligatoria del precinto electrónico aduanero satelital; todo evento de apertura o sellado queda consolidado irrevocablemente en el bloque de inspección.
+                    </p>
+</div>
+</div>
+</div>
+</div>
+<!-- Pilar C: Legislación Ecuatoriana (COPCI) -->
+<div class="bg-surface-container-lowest p-space-md rounded-xl shadow-sm flex flex-col justify-between hover:bg-surface-container-low transition-colors">
+<div class="flex flex-col gap-2">
+<div class="flex items-center justify-between">
+<span class="px-2.5 py-1 rounded bg-surface-container-high text-on-surface font-data-mono font-bold text-label-sm">
+                    ECUADOR • COPCI &amp; LEY COMERCIO ELECTRÓNICO
+                  </span>
+<span class="font-label-sm text-secondary font-semibold font-data-mono">CERTIFICADO SENAE</span>
+</div>
+<h5 class="font-title-sm text-title-sm text-on-surface">Código Orgánico de la Producción, Comercio e Inversiones</h5>
+<div class="flex flex-col gap-2 mt-2">
+<div class="p-2.5 rounded-lg bg-surface-container-low flex flex-col gap-1">
+<span class="font-label-md text-label-md text-secondary font-bold">Art. 14 — Fuerza de Instrumento Público</span>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+                      Los mensajes de datos suscritos con firma electrónica calificada tendrán el mismo valor probatorio que un instrumento público legalmente reconocido ante notarías y jueces.
+                    </p>
+</div>
+<div class="p-2.5 rounded-lg bg-surface-container-low flex flex-col gap-1">
+<span class="font-label-md text-label-md text-secondary font-bold">Art. 19 — Presunción de Autenticidad</span>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+                      Se presume legalmente que la firma corresponde al titular acreditado mientras no se pruebe lo contrario mediante pericia criptográfica fehaciente.
+                    </p>
+</div>
+</div>
+</div>
+</div>
+<!-- Pilar D: Legislación Peruana (Ley N° 27269) -->
+<div class="bg-surface-container-lowest p-space-md rounded-xl shadow-sm flex flex-col justify-between hover:bg-surface-container-low transition-colors">
+<div class="flex flex-col gap-2">
+<div class="flex items-center justify-between">
+<span class="px-2.5 py-1 rounded bg-surface-container-high text-on-surface font-data-mono font-bold text-label-sm">
+                    PERÚ • LEY N° 27269 &amp; D.S. 052-2008-PCM
+                  </span>
+<span class="font-label-sm text-secondary font-semibold font-data-mono">CONFORME SUNAT</span>
+</div>
+<h5 class="font-title-sm text-title-sm text-on-surface">Ley de Firmas y Certificados Digitales</h5>
+<div class="flex flex-col gap-2 mt-2">
+<div class="p-2.5 rounded-lg bg-surface-container-low flex flex-col gap-1">
+<span class="font-label-md text-label-md text-secondary font-bold">Art. 3 — Eficacia Equivalente a Manuscrita</span>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+                      La firma digital generada bajo la Infraestructura Oficial de Firma Electrónica posee igual validez que la firma ológrafa manuscrita, gozando de pleno valor probatorio en sede SUNAT.
+                    </p>
+</div>
+<div class="p-2.5 rounded-lg bg-surface-container-low flex flex-col gap-1">
+<span class="font-label-md text-label-md text-secondary font-bold">D.S. N° 010-2009-EF — Teledespacho Aduanero</span>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+                      Habilita la plena interoperabilidad del despacho anticipado y levante de mercancías internacional en el Centro Binacional CEBAF Tumbes.
+                    </p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- 3. DICTAMEN PERICIAL FORENSE Y PANEL DE ACCIONES DE ADUANA -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-space-lg">
+<!-- Metadatos de No Repudio y Tabla Forense (8 Cols) -->
+<div class="lg:col-span-8 bg-surface-container-lowest rounded-xl p-space-md shadow-sm flex flex-col gap-space-sm">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-secondary text-[20px]">fingerprint</span>
+<h4 class="font-title-md text-title-md text-on-surface">Dictamen Pericial &amp; Metadatos de No Repudio</h4>
+</div>
+<span class="font-data-mono text-label-sm text-secondary bg-surface-container px-2 py-0.5 rounded font-bold">
+                AUDITORÍA FORENSE CAN: CONFORME
+              </span>
+</div>
+<!-- Ficha Técnica de la Firma -->
+<div class="bg-surface-container-low rounded-xl p-space-sm divide-y divide-surface-container">
+<div class="grid grid-cols-1 md:grid-cols-3 gap-2 py-2 px-2">
+<span class="font-label-md text-label-md text-on-surface-variant">Autoridad Certificadora (CA):</span>
+<span class="md:col-span-2 font-data-mono text-body-sm text-on-surface font-medium">
+                  Banco Central del Ecuador (BCE) / Acreditación Cruzada RENIEC-INDECOPI Perú
+                </span>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-2 py-2 px-2">
+<span class="font-label-md text-label-md text-on-surface-variant">Tipo de Certificado / Hardware:</span>
+<span class="md:col-span-2 font-data-mono text-body-sm text-on-surface">
+                  Firma Electrónica Avanzada • Token Criptográfico FIDO2 Hardware Nivel 3 (FIPS 140-2 Level 3)
+                </span>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-2 py-2 px-2">
+<span class="font-label-md text-label-md text-on-surface-variant">Sello de Tiempo (TSA Oficial):</span>
+<span class="md:col-span-2 font-data-mono text-body-sm text-on-surface">
+                  RFC 3161 auditado por Servidor de Hora Oficial Andino (NTP-CAN-BCE-01)
+                </span>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-2 py-2 px-2">
+<span class="font-label-md text-label-md text-on-surface-variant">Custodia Legal Obligatoria:</span>
+<span class="md:col-span-2 font-data-mono text-body-sm text-on-surface">
+                  10 años conforme a la normativa aduanera transfronteriza (Caducidad de reserva: Mayo 2035)
+                </span>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-2 py-2 px-2 bg-surface-container-highest/60 rounded">
+<span class="font-label-md text-label-md text-secondary font-bold">Hash Forense SHA-256 Bloque:</span>
+<div class="md:col-span-2 flex items-center justify-between">
+<span class="font-data-mono text-body-sm text-on-surface break-all font-bold">
+                    e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+                  </span>
+<button class="p-1 text-on-surface-variant hover:text-secondary" title="Copiar Hash" type="button">
+<span class="material-symbols-outlined text-[16px]">content_copy</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Resumen de Cadena de Custodia -->
+<div class="flex items-center gap-space-md p-3 bg-surface-container rounded-lg mt-1">
+<div class="w-10 h-10 rounded-lg bg-surface-container-lowest flex items-center justify-center text-secondary shrink-0">
+<span class="material-symbols-outlined text-[24px]">verified</span>
+</div>
+<div class="flex flex-col">
+<span class="font-label-md text-label-md text-on-surface font-semibold">Garantía Pericial de Inalterabilidad Tecnológica</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">
+                  La estructura de árbol Merkle asegura que no es viable la suplantación de firmas, la adulteración de fletes ni la modificación retroactiva de manifiestos sin invalidar inmediatamente toda la cadena de bloques binacional.
+                </span>
+</div>
+</div>
+</div>
+<!-- Panel Lateral de Acciones y Veredicto de Aduana (4 Cols) -->
+<div class="lg:col-span-4 flex flex-col gap-space-md">
+<!-- Veredicto Aduanero -->
+<div class="bg-surface-container-lowest rounded-xl p-space-md shadow-sm flex flex-col gap-3">
+<span class="font-title-sm text-title-sm text-on-surface">Veredicto de Aduanas Binacionales</span>
+<div class="flex flex-col gap-2">
+<div class="flex items-center justify-between p-2.5 rounded-lg bg-surface-container-low">
+<div class="flex items-center gap-2">
+<span class="w-2.5 h-2.5 rounded-full bg-secondary"></span>
+<span class="font-label-md text-label-md text-on-surface">Ecuapass (SENAE)</span>
+</div>
+<span class="font-data-mono text-label-sm text-secondary font-bold">RECONOCIDO</span>
+</div>
+<div class="flex items-center justify-between p-2.5 rounded-lg bg-surface-container-low">
+<div class="flex items-center gap-2">
+<span class="w-2.5 h-2.5 rounded-full bg-secondary"></span>
+<span class="font-label-md text-label-md text-on-surface">Teledespacho (SUNAT)</span>
+</div>
+<span class="font-data-mono text-label-sm text-secondary font-bold">ACREDITADO</span>
+</div>
+<div class="flex items-center justify-between p-2.5 rounded-lg bg-surface-container-low">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-secondary text-[16px]">link</span>
+<span class="font-label-md text-label-md text-on-surface">Cadena de Custodia</span>
+</div>
+<span class="font-data-mono text-label-sm text-on-surface font-semibold">1,428 TXs sin fallo</span>
+</div>
+</div>
+<div class="p-3 bg-surface-container rounded-lg text-center">
+<span class="font-label-sm text-label-sm text-on-surface-variant font-data-mono">AUTORIZACIÓN DE DESPACHO N°</span>
+<p class="font-data-mono text-title-sm text-on-surface font-bold mt-0.5">CAN-EXP-2025-09884-HQ</p>
+</div>
+</div>
+<!-- Acciones Legales Rápidas -->
+<div class="bg-surface-container-lowest rounded-xl p-space-md shadow-sm flex flex-col gap-2.5">
+<span class="font-label-md text-label-md text-on-surface-variant font-data-mono uppercase tracking-wider">Acciones Legales Rápidas</span>
+<button class="w-full h-11 px-3 rounded-lg bg-surface-container-low hover:bg-surface-container text-on-surface text-left flex items-center justify-between transition-colors font-label-lg" type="button">
+<span class="flex items-center gap-2">
+<span class="material-symbols-outlined text-[18px] text-secondary">history_edu</span>
+<span>Acta Notarial de Prueba Digital</span>
+</span>
+<span class="material-symbols-outlined text-[18px] text-on-surface-variant">arrow_forward</span>
+</button>
+<button class="w-full h-11 px-3 rounded-lg bg-surface-container-low hover:bg-surface-container text-on-surface text-left flex items-center justify-between transition-colors font-label-lg" type="button">
+<span class="flex items-center gap-2">
+<span class="material-symbols-outlined text-[18px] text-secondary">hub</span>
+<span>Consultar Registro Central CAN (Lima)</span>
+</span>
+<span class="material-symbols-outlined text-[18px] text-on-surface-variant">open_in_new</span>
+</button>
+<button class="w-full h-11 px-3 rounded-lg bg-surface-container-low hover:bg-surface-container text-on-surface text-left flex items-center justify-between transition-colors font-label-lg" type="button">
+<span class="flex items-center gap-2">
+<span class="material-symbols-outlined text-[18px] text-secondary">folder_zip</span>
+<span>Expediente Forense (.zip PKCS#7)</span>
+</span>
+<span class="material-symbols-outlined text-[18px] text-on-surface-variant">download</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+<!-- FOOTER DEL MODAL -->
+<div class="bg-surface-container-lowest p-space-md flex flex-col sm:flex-row items-center justify-between gap-space-md">
+<div class="flex items-center gap-space-sm text-on-surface-variant">
+<span class="material-symbols-outlined text-secondary text-[20px]">support_agent</span>
+<div class="flex flex-col sm:flex-row sm:items-center sm:gap-2">
+<span class="font-body-sm text-body-sm font-medium">Asesoría Jurídica Binacional CAN TransporteOps</span>
+<span class="hidden sm:inline">•</span>
+<span class="font-data-mono text-body-sm font-bold text-on-surface">Teléfono CEBAF Huaquillas: +593 2 399 2200</span>
+</div>
+</div>
+<div class="flex items-center gap-space-sm w-full sm:w-auto justify-end">
+<button class="h-11 px-5 rounded-lg bg-secondary hover:bg-secondary-container text-on-secondary font-label-lg transition-colors flex items-center gap-2 shadow-sm" type="button">
+<span class="material-symbols-outlined text-[20px]">qr_code_scanner</span>
+<span>Imprimir Certificado con Código QR Notarial</span>
+</button>
+<button class="h-11 px-5 rounded-lg bg-surface-container-high hover:bg-surface-container-highest text-on-surface font-label-lg transition-colors flex items-center gap-1.5" type="button">
+<span class="material-symbols-outlined text-[18px]">close</span>
+<span>Cerrar Inspección</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+</div></main></div><div class="hidden fixed inset-0 z-50 bg-inverse-surface/50 backdrop-blur-sm flex items-center justify-center p-space-md" id="global-modal-overlay"><div class="w-full max-w-2xl bg-surface-container-lowest rounded-xl shadow-2xl p-space-lg"><div class="flex items-center justify-between pb-space-sm"><h3 class="font-title-md text-title-md text-on-surface">Detalle Operativo</h3><button class="text-on-surface-variant hover:text-on-surface p-1" type="button"><span class="material-symbols-outlined">close</span></button></div><div class="py-space-md font-body-md text-body-md text-on-surface-variant" id="modal-dynamic-content">Cargando detalles de inspección y aduana binacional...</div></div></div></body></html>

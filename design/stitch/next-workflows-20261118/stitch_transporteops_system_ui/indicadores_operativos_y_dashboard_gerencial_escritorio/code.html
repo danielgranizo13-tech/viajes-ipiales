@@ -1,0 +1,733 @@
+<!DOCTYPE html>
+
+<html lang="es"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_dashboard" name="shell-type"/><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@400;500;600&amp;display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config={darkMode:"class",theme:{extend:{colors:{"on-error-container":"#93000a","on-secondary-fixed":"#00174b","on-primary":"#ffffff","surface-container-high":"#dce9ff","primary-fixed":"#d6e3fe","secondary-fixed-dim":"#b4c5ff","on-tertiary-fixed-variant":"#005323","surface-dim":"#cbdbf5","on-surface-variant":"#44474c","surface-container-highest":"#d3e4fe","tertiary-container":"#00210a","on-secondary-fixed-variant":"#003ea8","secondary":"#0051d5","on-background":"#0b1c30","on-secondary-container":"#fefcff","tertiary":"#000000","inverse-on-surface":"#eaf1ff","on-error":"#ffffff","surface-variant":"#d3e4fe","on-tertiary-container":"#339650","on-primary-container":"#77849c","secondary-fixed":"#dbe1ff","surface-tint":"#525f75","on-secondary":"#ffffff","inverse-primary":"#bac7e1","error":"#ba1a1a","surface-container-low":"#eff4ff","secondary-container":"#316bf3","error-container":"#ffdad6","on-tertiary":"#ffffff","tertiary-fixed-dim":"#79db8d","primary-container":"#0e1c2f","surface-container-lowest":"#ffffff","inverse-surface":"#213145","on-primary-fixed-variant":"#3a475c","on-tertiary-fixed":"#00210a","surface-container":"#e5eeff","primary-fixed-dim":"#bac7e1","outline":"#75777d","tertiary-fixed":"#95f8a7","on-primary-fixed":"#0e1c2f","background":"#f8f9ff","surface":"#f8f9ff","surface-bright":"#f8f9ff","on-surface":"#0b1c30","primary":"#000000","outline-variant":"#c5c6cd"},borderRadius:{DEFAULT:"0.25rem",lg:"0.5rem",xl:"0.75rem",full:"9999px"},spacing:{"space-sm":"0.5rem","gutter-mobile":"0.75rem",margin:"1.5rem",gutter:"1rem","space-xl":"2rem","space-lg":"1.5rem","space-xs":"0.25rem","margin-mobile":"1rem","space-md":"1rem"},fontFamily:{"code-lg":["JetBrains Mono"],"title-sm":["Inter"],"headline-xl":["Inter"],"headline-md":["Inter"],"label-caps":["Inter"],"body-md":["Inter"],"code-sm":["JetBrains Mono"],"body-sm":["Inter"],"headline-lg":["Inter"],"headline-xl-mobile":["Inter"],"code-md":["JetBrains Mono"]},fontSize:{"code-lg":["16px",{lineHeight:"24px",fontWeight:"600"}],"title-sm":["16px",{lineHeight:"24px",fontWeight:"600"}],"headline-xl":["32px",{lineHeight:"40px",letterSpacing:"-0.02em",fontWeight:"700"}],"headline-md":["20px",{lineHeight:"28px",fontWeight:"600"}],"label-caps":["11px",{lineHeight:"16px",letterSpacing:"0.05em",fontWeight:"600"}],"body-md":["14px",{lineHeight:"20px",fontWeight:"400"}],"code-sm":["11px",{lineHeight:"16px",fontWeight:"500"}],"body-sm":["12px",{lineHeight:"16px",fontWeight:"400"}],"headline-lg":["24px",{lineHeight:"32px",letterSpacing:"-0.01em",fontWeight:"600"}],"headline-xl-mobile":["24px",{lineHeight:"32px",letterSpacing:"-0.01em",fontWeight:"700"}],"code-md":["13px",{lineHeight:"18px",fontWeight:"500"}]}}}}</script></head><body class="bg-surface font-body-md text-on-surface antialiased"><aside class="fixed left-0 top-0 h-full w-64 bg-surface-container-low shadow-[0_1px_8px_rgba(0,0,0,0.04)] z-50 flex flex-col justify-between overflow-y-auto"><div class="p-space-md"><div class="flex items-center gap-space-sm px-space-sm py-space-xs mb-space-lg"><div class="w-9 h-9 rounded-lg bg-primary-container flex items-center justify-center text-on-primary font-headline-lg font-bold"><span class="material-symbols-outlined text-[20px] text-secondary-fixed">local_shipping</span></div><div class="flex flex-col"><span class="font-title-sm text-title-sm tracking-tight text-on-surface uppercase font-bold">TransporteOps</span><span class="font-label-caps text-label-caps text-secondary font-semibold uppercase tracking-wider">Binacional Col - Per</span></div></div><nav class="flex flex-col gap-space-xs" data-active-classes="bg-secondary-container text-on-secondary-container font-semibold shadow-[0_1px_4px_rgba(0,0,0,0.08)]"><div class="px-space-sm pt-space-xs pb-space-xs"><span class="font-label-caps text-label-caps uppercase tracking-wider text-on-surface-variant font-bold">Operaciones y Carga</span></div><div class="flex flex-col gap-space-xs mb-space-md"><a class="flex items-center gap-space-sm px-space-sm py-space-xs rounded-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-all font-body-sm text-body-sm" data-path="inicio" href="#"><span class="material-symbols-outlined text-[18px]">home</span><span>Inicio</span></a><a class="flex items-center gap-space-sm px-space-sm py-space-xs rounded-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-all font-body-sm text-body-sm" data-path="disponibilidad-de-flota" href="#"><span class="material-symbols-outlined text-[18px]">rv_hookup</span><span>Disponibilidad de flota</span></a><a class="flex items-center gap-space-sm px-space-sm py-space-xs rounded-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-all font-body-sm text-body-sm" data-path="planificacion-de-viajes" href="#"><span class="material-symbols-outlined text-[18px]">route</span><span>Planificación de viajes</span></a><a class="flex items-center gap-space-sm px-space-sm py-space-xs rounded-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-all font-body-sm text-body-sm" data-path="seguimiento" href="#"><span class="material-symbols-outlined text-[18px]">fmd_good</span><span>Seguimiento</span></a></div><div class="px-space-sm pt-space-xs pb-space-xs"><span class="font-label-caps text-label-caps uppercase tracking-wider text-on-surface-variant font-bold">Financiero y Aduana</span></div><div class="flex flex-col gap-space-xs mb-space-md"><a class="flex items-center gap-space-sm px-space-sm py-space-xs rounded-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-all font-body-sm text-body-sm" data-path="contabilidad-usd" href="#"><span class="material-symbols-outlined text-[18px]">attach_money</span><span>Contabilidad USD</span></a><a class="flex items-center gap-space-sm px-space-sm py-space-xs rounded-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-all font-body-sm text-body-sm" data-path="liquidacion-por-viaje" href="#"><span class="material-symbols-outlined text-[18px]">receipt_long</span><span>Liquidación por viaje</span></a><a class="flex items-center gap-space-sm px-space-sm py-space-xs rounded-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-all font-body-sm text-body-sm" data-path="importacion-masiva" href="#"><span class="material-symbols-outlined text-[18px]">upload_file</span><span>Importación Masiva</span></a></div><div class="px-space-sm pt-space-xs pb-space-xs"><span class="font-label-caps text-label-caps uppercase tracking-wider text-on-surface-variant font-bold">Control y Maestros</span></div><div class="flex flex-col gap-space-xs"><a class="flex items-center gap-space-sm px-space-sm py-space-xs rounded-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-all font-body-sm text-body-sm" data-path="tarifas-y-requisitos" href="#"><span class="material-symbols-outlined text-[18px]">policy</span><span>Tarifas y Requisitos</span></a><a aria-current="page" class="flex items-center gap-space-sm px-space-sm py-space-xs rounded-lg transition-all bg-secondary-container text-on-secondary-container font-semibold shadow-[0_1px_4px_rgba(0,0,0,0.08)]" data-path="reportes-e-indicadores" href="#"><span class="material-symbols-outlined text-[18px]">bar_chart</span><span>Reportes e Indicadores</span></a><a class="flex items-center gap-space-sm px-space-sm py-space-xs rounded-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-all font-body-sm text-body-sm" data-path="maestros-del-sistema" href="#"><span class="material-symbols-outlined text-[18px]">database</span><span>Maestros del sistema</span></a><a class="flex items-center gap-space-sm px-space-sm py-space-xs rounded-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-all font-body-sm text-body-sm" data-path="usuarios-y-auditoria" href="#"><span class="material-symbols-outlined text-[18px]">shield_person</span><span>Usuarios y auditoría</span></a></div></nav></div><div class="p-space-md border-t-0 bg-surface-container/60 rounded-xl m-space-sm"><div class="flex items-center justify-between mb-space-xs"><span class="font-label-caps text-label-caps uppercase text-on-surface-variant font-semibold">Canal Satelital</span><span class="flex h-2 w-2 relative"><span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-on-tertiary-container opacity-75"></span><span class="relative inline-flex rounded-full h-2 w-2 bg-on-tertiary-container"></span></span></div><div class="font-code-sm text-code-sm text-on-surface">GPS Fleet Sync: ONLINE</div><div class="font-code-sm text-code-sm text-on-surface-variant">Latam Gateway v4.8</div></div></aside><div class="pl-64"><header class="fixed top-0 left-64 right-0 h-16 bg-surface/85 backdrop-blur-xl shadow-[0_1px_8px_rgba(0,0,0,0.04)] z-40 flex items-center justify-between px-space-lg"><div class="flex items-center gap-space-md"><div class="flex items-center gap-space-xs px-space-sm py-space-xs bg-surface-container rounded-lg"><span class="material-symbols-outlined text-[16px] text-secondary">sync_alt</span><span class="font-label-caps text-label-caps uppercase font-bold text-on-surface tracking-wider">Corredor Bogotá - Lima</span><span class="inline-block w-1.5 h-1.5 rounded-full bg-on-tertiary-container ml-space-xs"></span><span class="font-label-caps text-label-caps uppercase text-on-tertiary-container font-semibold">Aduanas Operativas</span></div><div class="hidden xl:flex items-center gap-space-md font-code-sm text-code-sm text-on-surface-variant bg-surface-container-lowest px-space-sm py-space-xs rounded-lg shadow-[0_1px_4px_rgba(0,0,0,0.02)]"><span>TRM DIAN: <strong class="font-code-sm text-code-sm text-on-surface">3,945.50 COP</strong></span><span class="text-outline-variant">|</span><span>SUNAT: <strong class="font-code-sm text-code-sm text-on-surface">3.76 PEN</strong></span></div></div><div class="flex items-center gap-space-md"><div class="flex items-center bg-surface-container-low p-0.5 rounded-lg"><button class="px-space-sm py-0.5 rounded font-label-caps text-label-caps uppercase font-bold bg-secondary-container text-on-secondary-container shadow-[0_1px_2px_rgba(0,0,0,0.05)]" type="button">USD</button><button class="px-space-sm py-0.5 rounded font-label-caps text-label-caps uppercase font-medium text-on-surface-variant hover:text-on-surface transition-colors" type="button">COP</button><button class="px-space-sm py-0.5 rounded font-label-caps text-label-caps uppercase font-medium text-on-surface-variant hover:text-on-surface transition-colors" type="button">PEN</button></div><button class="relative p-space-xs rounded-lg text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-colors" type="button"><span class="material-symbols-outlined text-[20px]">notifications</span><span class="absolute top-1 right-1 w-2 h-2 rounded-full bg-error"></span></button><div class="flex items-center gap-space-sm pl-space-xs"><div class="text-right hidden sm:block"><div class="font-title-sm text-title-sm text-on-surface leading-tight font-semibold">Carlos Mendoza</div><div class="font-label-caps text-label-caps text-on-surface-variant">Gerencia / Director de Operaciones</div></div><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></div></header><main class="w-full pt-16 bg-surface px-space-lg min-h-screen"><div class="flex flex-col w-full pb-space-xl">
+<!-- Executive Context Header & Global Meta -->
+<div class="flex flex-col gap-space-sm mb-space-lg">
+<!-- Breadcrumb & Integrity Badge -->
+<div class="flex items-center justify-between flex-wrap gap-space-sm">
+<div class="flex items-center gap-space-xs font-code-sm text-code-sm tracking-wide text-on-surface-variant">
+<span class="text-secondary font-bold">OPERACIONES BINACIONALES</span>
+<span class="text-outline-variant">/</span>
+<span>REPORTES E INDICADORES</span>
+<span class="text-outline-variant">/</span>
+<span class="text-on-surface font-semibold">TABLERO DE CONTROL GERENCIAL</span>
+</div>
+<div class="flex items-center gap-space-xs px-space-sm py-1 bg-surface-container-high rounded-full shadow-sm">
+<span class="inline-block w-2 h-2 rounded-full bg-on-tertiary-container"></span>
+<span class="font-code-sm text-code-sm text-on-surface font-medium">Validación Criptográfica &amp; Telemetría Activa</span>
+<span class="material-symbols-outlined text-[15px] text-secondary">verified_user</span>
+</div>
+</div>
+<!-- Title & Detailed Subtitle -->
+<div class="flex flex-col lg:flex-row lg:items-end justify-between gap-space-md">
+<div class="max-w-4xl">
+<h1 class="font-headline-xl text-headline-xl text-on-surface tracking-tight font-bold">
+          Indicadores Operativos y Ciclos de Rotación Binacional
+        </h1>
+<p class="font-body-md text-body-md text-on-surface-variant mt-1 leading-relaxed">
+          Métricas calculadas exclusivamente con base en eventos y sellos reales registrados (cruce Rumichaca, aforo CEBAF Tumbes, descarga en destino). Vista ejecutiva consolidada para Gerencia y Dirección General.
+        </p>
+</div>
+<!-- Mode Switcher -->
+<div class="flex items-center bg-surface-container-low p-1 rounded-lg shadow-sm self-start lg:self-end">
+<button class="px-space-md py-1.5 rounded font-label-caps text-label-caps uppercase font-bold bg-secondary text-on-secondary shadow-sm transition-all flex items-center gap-1.5" type="button">
+<span class="material-symbols-outlined text-[16px]">analytics</span>
+<span>Vista Gerencial Agregada</span>
+</button>
+<button class="px-space-md py-1.5 rounded font-label-caps text-label-caps uppercase font-semibold text-on-surface-variant hover:text-on-surface hover:bg-surface-container transition-all flex items-center gap-1.5" type="button">
+<span class="material-symbols-outlined text-[16px]">local_shipping</span>
+<span>Detalle por Unidad / Chofer</span>
+</button>
+</div>
+</div>
+<!-- Control Bar Filters & Export Trigger -->
+<div class="flex flex-wrap items-center justify-between gap-space-md pt-space-sm bg-surface-container-lowest p-space-md rounded-xl shadow-sm mt-space-xs">
+<div class="flex flex-wrap items-center gap-space-sm">
+<!-- Date Selector -->
+<div class="flex items-center bg-surface-container-low px-space-sm py-1.5 rounded-md text-on-surface font-body-sm text-body-sm">
+<span class="material-symbols-outlined text-[18px] text-secondary mr-2">calendar_today</span>
+<span class="font-code-sm text-code-sm text-on-surface-variant mr-1">Rango:</span>
+<select class="bg-transparent font-title-sm text-title-sm text-on-surface font-semibold focus:outline-none cursor-pointer">
+<option selected="">Últimos 30 días [12 Feb - 12 Mar 2026]</option>
+<option>Mes Actual (Mzo 2026)</option>
+<option>Trimestre Q1 2026</option>
+<option>Histórico Anual 2025</option>
+</select>
+</div>
+<!-- Corridor Filter -->
+<div class="flex items-center bg-surface-container-low px-space-sm py-1.5 rounded-md text-on-surface font-body-sm text-body-sm">
+<span class="material-symbols-outlined text-[18px] text-secondary mr-2">alt_route</span>
+<span class="font-code-sm text-code-sm text-on-surface-variant mr-1">Corredor:</span>
+<select class="bg-transparent font-title-sm text-title-sm text-on-surface font-semibold focus:outline-none cursor-pointer">
+<option selected="">Todos los corredores binacionales</option>
+<option>Ipiales (COL) ➔ Lima (PER)</option>
+<option>Cali (COL) ➔ Chiclayo (PER)</option>
+<option>Bogotá (COL) ➔ Lima (PER)</option>
+<option>Tumbes (PER) ➔ Medellín (COL)</option>
+</select>
+</div>
+<div class="h-6 w-px bg-surface-container-high hidden md:block"></div>
+<div class="flex items-center gap-1 text-on-surface-variant font-code-sm text-code-sm">
+<span class="material-symbols-outlined text-[16px] text-on-tertiary-container">done_all</span>
+<span>64 Viajes Verificados</span>
+</div>
+</div>
+<div class="flex items-center gap-space-sm">
+<button class="px-space-md py-2 bg-surface-container-low hover:bg-surface-container text-on-surface font-label-caps text-label-caps uppercase font-bold rounded-md shadow-sm transition-all flex items-center gap-2" type="button">
+<span class="material-symbols-outlined text-[18px] text-secondary">fact_check</span>
+<span>Auditar Trazabilidad de Eventos</span>
+</button>
+<button class="px-space-md py-2 bg-secondary text-on-secondary hover:bg-on-secondary-fixed-variant font-label-caps text-label-caps uppercase font-bold rounded-md shadow-sm transition-all flex items-center gap-2" type="button">
+<span class="material-symbols-outlined text-[18px]">file_download</span>
+<span>Exportar Informe Gerencial (PDF / XLS)</span>
+</button>
+</div>
+</div>
+</div>
+<!-- KPI Executive Metrics (4 Column Array) -->
+<div class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-4 gap-space-md mb-space-lg">
+<!-- Card 1: Turnaround -->
+<div class="bg-surface-container-lowest p-space-lg rounded-xl shadow-sm relative overflow-hidden flex flex-col justify-between">
+<div class="flex items-start justify-between">
+<div>
+<span class="font-label-caps text-label-caps uppercase text-on-surface-variant font-bold tracking-wider">Ciclo Puerta a Puerta</span>
+<div class="flex items-baseline gap-2 mt-1">
+<span class="font-headline-xl text-headline-xl font-bold text-on-surface">7.8</span>
+<span class="font-title-sm text-title-sm text-on-surface-variant font-medium">Días</span>
+</div>
+</div>
+<div class="flex flex-col items-end">
+<span class="inline-flex items-center gap-1 px-2 py-0.5 rounded font-code-sm text-code-sm font-semibold bg-tertiary-fixed text-on-tertiary-fixed">
+<span class="material-symbols-outlined text-[14px]">trending_down</span> -0.6d MoM
+          </span>
+<span class="font-code-sm text-code-sm text-on-surface-variant mt-1">Meta: ≤ 8.0 Días</span>
+</div>
+</div>
+<div class="mt-space-md pt-space-sm bg-surface-container-low/50 -mx-space-lg -mb-space-lg p-space-md">
+<p class="font-body-sm text-body-sm text-on-surface leading-snug">
+          Base: <strong class="font-semibold text-secondary">64 viajes cerrados</strong>.<br/>
+<span class="font-code-sm text-code-sm text-on-surface-variant">Tránsito: 4.2d | Aduanas: 1.9d | Patio: 1.7d</span>
+</p>
+</div>
+</div>
+<!-- Card 2: Border Bottlenecks -->
+<div class="bg-surface-container-lowest p-space-lg rounded-xl shadow-sm relative overflow-hidden flex flex-col justify-between">
+<div class="flex items-start justify-between">
+<div>
+<span class="font-label-caps text-label-caps uppercase text-on-surface-variant font-bold tracking-wider">Paso Fronterizo Global</span>
+<div class="flex items-baseline gap-2 mt-1">
+<span class="font-headline-xl text-headline-xl font-bold text-on-surface">26.4</span>
+<span class="font-title-sm text-title-sm text-on-surface-variant font-medium">Horas</span>
+</div>
+</div>
+<div class="flex flex-col items-end">
+<span class="inline-flex items-center gap-1 px-2 py-0.5 rounded font-code-sm text-code-sm font-semibold bg-error-container text-on-error-container">
+<span class="material-symbols-outlined text-[14px]">arrow_upward</span> +2.1h SUNAT
+          </span>
+<span class="font-code-sm text-code-sm text-on-surface-variant mt-1">Meta: ≤ 24.0h</span>
+</div>
+</div>
+<div class="mt-space-md pt-space-sm bg-surface-container-low/50 -mx-space-lg -mb-space-lg p-space-md">
+<p class="font-body-sm text-body-sm text-on-surface leading-snug">
+          Aforo canal rojo Tumbes afectó 14 despachos.<br/>
+<span class="font-code-sm text-code-sm text-on-surface-variant">Rumichaca: 6.8h | Tránsito EC: 11.2h | CEBAF: 8.4h</span>
+</p>
+</div>
+</div>
+<!-- Card 3: OTD Rate -->
+<div class="bg-surface-container-lowest p-space-lg rounded-xl shadow-sm relative overflow-hidden flex flex-col justify-between">
+<div class="flex items-start justify-between">
+<div>
+<span class="font-label-caps text-label-caps uppercase text-on-surface-variant font-bold tracking-wider">OTD Binacional (On-Time)</span>
+<div class="flex items-baseline gap-2 mt-1">
+<span class="font-headline-xl text-headline-xl font-bold text-on-surface">94.2%</span>
+</div>
+</div>
+<div class="flex flex-col items-end">
+<span class="inline-flex items-center gap-1 px-2 py-0.5 rounded font-code-sm text-code-sm font-semibold bg-tertiary-fixed text-on-tertiary-fixed">
+<span class="material-symbols-outlined text-[14px]">arrow_upward</span> +1.8%
+          </span>
+<span class="font-code-sm text-code-sm text-on-surface-variant mt-1">Objetivo: 95.0%</span>
+</div>
+</div>
+<div class="mt-space-md pt-space-sm bg-surface-container-low/50 -mx-space-lg -mb-space-lg p-space-md">
+<p class="font-body-sm text-body-sm text-on-surface leading-snug">
+          Cumplimiento en citas de entrega.<br/>
+<span class="font-code-sm text-code-sm text-on-surface-variant">60 de 64 entregas en rango contractual exacto</span>
+</p>
+</div>
+</div>
+<!-- Card 4: Financial & Volume -->
+<div class="bg-surface-container-lowest p-space-lg rounded-xl shadow-sm relative overflow-hidden flex flex-col justify-between">
+<div class="flex items-start justify-between">
+<div>
+<span class="font-label-caps text-label-caps uppercase text-on-surface-variant font-bold tracking-wider">Facturación MTD / Flete</span>
+<div class="flex items-baseline gap-1 mt-1">
+<span class="font-headline-xl text-headline-xl font-bold text-on-surface">$345.6k</span>
+<span class="font-code-sm text-code-sm text-on-surface-variant font-medium">USD</span>
+</div>
+</div>
+<div class="flex flex-col items-end">
+<span class="inline-flex items-center gap-1 px-2 py-0.5 rounded font-code-sm text-code-sm font-semibold bg-secondary-fixed text-on-secondary-fixed">
+            $5,400 USD / vje
+          </span>
+<span class="font-code-sm text-code-sm text-on-surface-variant mt-1">Margen Neto: 24.6%</span>
+</div>
+</div>
+<div class="mt-space-md pt-space-sm bg-surface-container-low/50 -mx-space-lg -mb-space-lg p-space-md">
+<p class="font-body-sm text-body-sm text-on-surface leading-snug">
+          Capacidad de bodega transportada:<br/>
+<span class="font-code-sm text-code-sm text-secondary font-bold">1,792 Toneladas Métricas Consolidadas</span>
+</p>
+</div>
+</div>
+</div>
+<!-- Operational Flow & Cycle Breakdown (Bento Grid 8x4) -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-space-md mb-space-lg">
+<!-- Milestone Progression Timeline (8 cols) -->
+<div class="lg:col-span-8 bg-surface-container-lowest p-space-lg rounded-xl shadow-sm flex flex-col justify-between">
+<div>
+<div class="flex items-center justify-between mb-space-xs">
+<div class="flex items-center gap-2">
+<span class="w-2.5 h-2.5 rounded-full bg-secondary"></span>
+<h2 class="font-headline-md text-headline-md font-bold text-on-surface">
+              Desglose de Ciclo por Hitos Verificados: Ipiales (COL) ➔ Callao (PER)
+            </h2>
+</div>
+<span class="font-code-sm text-code-sm bg-surface-container-low px-2 py-0.5 rounded text-on-surface-variant font-semibold">
+            1,840 KM · Muestreo 32 Despachos
+          </span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant mb-space-lg">
+          Tiempos reales medidos por transpondedores satelitales y sellos fiscales DIAN / Aduana del Ecuador (SENAE) / SUNAT.
+        </p>
+<!-- Step-by-Step Chronological Blocks -->
+<div class="grid grid-cols-1 md:grid-cols-6 gap-2 relative">
+<!-- Step 1 -->
+<div class="bg-surface-container-low p-space-sm rounded-lg flex flex-col justify-between">
+<div>
+<div class="flex items-center justify-between mb-1">
+<span class="font-code-sm text-code-sm font-bold text-secondary">H-01</span>
+<span class="material-symbols-outlined text-[16px] text-on-surface-variant">pallet</span>
+</div>
+<div class="font-title-sm text-title-sm text-on-surface font-semibold leading-tight mb-1">Carga &amp; Precintado</div>
+<div class="font-code-sm text-code-sm text-on-surface-variant">Patio Ipiales</div>
+</div>
+<div class="mt-space-md pt-2 border-t-0">
+<span class="font-code-lg text-code-lg font-bold text-on-surface">8.5h</span>
+<span class="block font-label-caps text-label-caps text-on-surface-variant">MCI / CUFE</span>
+</div>
+</div>
+<!-- Step 2 -->
+<div class="bg-surface-container-low p-space-sm rounded-lg flex flex-col justify-between">
+<div>
+<div class="flex items-center justify-between mb-1">
+<span class="font-code-sm text-code-sm font-bold text-secondary">H-02</span>
+<span class="material-symbols-outlined text-[16px] text-on-secondary-fixed-variant">border_clear</span>
+</div>
+<div class="font-title-sm text-title-sm text-on-surface font-semibold leading-tight mb-1">Rumichaca Out</div>
+<div class="font-code-sm text-code-sm text-on-surface-variant">Sello DIAN CO</div>
+</div>
+<div class="mt-space-md pt-2">
+<span class="font-code-lg text-code-lg font-bold text-on-surface">6.8h</span>
+<span class="block font-label-caps text-label-caps text-on-surface-variant">Frontera 1</span>
+</div>
+</div>
+<!-- Step 3 -->
+<div class="bg-surface-container-low p-space-sm rounded-lg flex flex-col justify-between">
+<div>
+<div class="flex items-center justify-between mb-1">
+<span class="font-code-sm text-code-sm font-bold text-secondary">H-03</span>
+<span class="material-symbols-outlined text-[16px] text-on-surface-variant">navigation</span>
+</div>
+<div class="font-title-sm text-title-sm text-on-surface font-semibold leading-tight mb-1">Tránsito Ecuador</div>
+<div class="font-code-sm text-code-sm text-on-surface-variant">Panamericana Int.</div>
+</div>
+<div class="mt-space-md pt-2">
+<span class="font-code-lg text-code-lg font-bold text-on-surface">11.2h</span>
+<span class="block font-label-caps text-label-caps text-on-surface-variant">GPS Satelital</span>
+</div>
+</div>
+<!-- Step 4 -->
+<div class="bg-surface-container-high p-space-sm rounded-lg flex flex-col justify-between shadow-sm">
+<div>
+<div class="flex items-center justify-between mb-1">
+<span class="font-code-sm text-code-sm font-bold text-error">H-04</span>
+<span class="material-symbols-outlined text-[16px] text-error">shield</span>
+</div>
+<div class="font-title-sm text-title-sm text-on-surface font-bold leading-tight mb-1">CEBAF Tumbes</div>
+<div class="font-code-sm text-code-sm text-on-surface-variant">Aforo SUNAT PE</div>
+</div>
+<div class="mt-space-md pt-2">
+<span class="font-code-lg text-code-lg font-bold text-error">8.4h</span>
+<span class="block font-label-caps text-label-caps text-error font-bold">Cuello Principal</span>
+</div>
+</div>
+<!-- Step 5 -->
+<div class="bg-surface-container-low p-space-sm rounded-lg flex flex-col justify-between">
+<div>
+<div class="flex items-center justify-between mb-1">
+<span class="font-code-sm text-code-sm font-bold text-secondary">H-05</span>
+<span class="material-symbols-outlined text-[16px] text-on-surface-variant">rv_hookup</span>
+</div>
+<div class="font-title-sm text-title-sm text-on-surface font-semibold leading-tight mb-1">Carretera Norte</div>
+<div class="font-code-sm text-code-sm text-on-surface-variant">Tumbes ➔ Callao</div>
+</div>
+<div class="mt-space-md pt-2">
+<span class="font-code-lg text-code-lg font-bold text-on-surface">38.6h</span>
+<span class="block font-label-caps text-label-caps text-on-surface-variant">Tránsito Vivo</span>
+</div>
+</div>
+<!-- Step 6 -->
+<div class="bg-surface-container-low p-space-sm rounded-lg flex flex-col justify-between">
+<div>
+<div class="flex items-center justify-between mb-1">
+<span class="font-code-sm text-code-sm font-bold text-on-tertiary-container">H-06</span>
+<span class="material-symbols-outlined text-[16px] text-on-tertiary-container">assignment_turned_in</span>
+</div>
+<div class="font-title-sm text-title-sm text-on-surface font-semibold leading-tight mb-1">Descarga Final</div>
+<div class="font-code-sm text-code-sm text-on-surface-variant">Muelle Callao</div>
+</div>
+<div class="mt-space-md pt-2">
+<span class="font-code-lg text-code-lg font-bold text-on-surface">12.5h</span>
+<span class="block font-label-caps text-label-caps text-on-surface-variant">Cumplido Sellado</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Customs Dispersion Drilldown Card -->
+<div class="mt-space-lg p-space-md bg-surface-container-low rounded-xl flex items-center justify-between flex-wrap gap-space-md">
+<div class="flex items-center gap-space-sm">
+<span class="material-symbols-outlined text-[24px] text-secondary">traffic</span>
+<div>
+<span class="font-title-sm text-title-sm text-on-surface font-bold">Dispersión SUNAT en CEBAF Tumbes según Canal Asignado</span>
+<p class="font-body-sm text-body-sm text-on-surface-variant">La selectividad aduanera impacta directamente el cumplimiento de rotación de flota.</p>
+</div>
+</div>
+<div class="flex items-center gap-space-md">
+<div class="flex items-center gap-2">
+<span class="w-3 h-3 rounded-full bg-on-tertiary-container"></span>
+<span class="font-code-sm text-code-sm text-on-surface">Verde: <strong>2.1h</strong></span>
+</div>
+<div class="flex items-center gap-2">
+<span class="w-3 h-3 rounded-full bg-secondary"></span>
+<span class="font-code-sm text-code-sm text-on-surface">Naranja: <strong>5.2h</strong></span>
+</div>
+<div class="flex items-center gap-2">
+<span class="w-3 h-3 rounded-full bg-error"></span>
+<span class="font-code-sm text-code-sm text-error font-bold">Rojo (Físico): <strong>14.8h</strong></span>
+</div>
+</div>
+</div>
+</div>
+<!-- Bottleneck Breakdown Visualizer (4 cols) -->
+<div class="lg:col-span-4 bg-surface-container-lowest p-space-lg rounded-xl shadow-sm flex flex-col justify-between">
+<div>
+<div class="flex items-center justify-between mb-space-sm">
+<h2 class="font-headline-md text-headline-md font-bold text-on-surface">
+            Distribución del Tiempo Total
+          </h2>
+<span class="font-label-caps text-label-caps uppercase text-on-surface-variant font-bold">Promedio 86.0 Horas</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant mb-space-md">
+          Partición de horas entre movimiento productivo y cuellos de espera.
+        </p>
+<!-- Donut & Legend Container -->
+<div class="flex flex-col items-center justify-center my-space-sm">
+<div class="relative w-44 h-44 flex items-center justify-center">
+<!-- Inline SVG Pie/Donut Chart -->
+<svg class="w-full h-full transform -rotate-90" viewbox="0 0 36 36">
+<!-- Background Ring -->
+<circle class="text-surface-container" cx="18" cy="18" fill="none" r="15.9155" stroke="currentColor" stroke-width="4"></circle>
+<!-- Segment 1: Carretera (54%) -->
+<circle class="text-secondary" cx="18" cy="18" fill="none" r="15.9155" stroke="currentColor" stroke-dasharray="54 46" stroke-dashoffset="0" stroke-width="4"></circle>
+<!-- Segment 2: CEBAF Tumbes (19%) -->
+<circle class="text-error" cx="18" cy="18" fill="none" r="15.9155" stroke="currentColor" stroke-dasharray="19 81" stroke-dashoffset="-54" stroke-width="4"></circle>
+<!-- Segment 3: Rumichaca (15%) -->
+<circle class="text-primary-container" cx="18" cy="18" fill="none" r="15.9155" stroke="currentColor" stroke-dasharray="15 85" stroke-dashoffset="-73" stroke-width="4"></circle>
+<!-- Segment 4: Muelles/Descarga (12%) -->
+<circle class="text-secondary-fixed-dim" cx="18" cy="18" fill="none" r="15.9155" stroke="currentColor" stroke-dasharray="12 88" stroke-dashoffset="-88" stroke-width="4"></circle>
+</svg>
+<div class="absolute flex flex-col items-center text-center">
+<span class="font-headline-lg text-headline-lg font-bold text-on-surface">54%</span>
+<span class="font-label-caps text-label-caps uppercase text-on-surface-variant">Carretera</span>
+</div>
+</div>
+</div>
+<!-- Legend Key Values -->
+<div class="flex flex-col gap-space-xs mt-space-sm">
+<div class="flex items-center justify-between p-2 rounded-md bg-surface-container-low font-body-sm text-body-sm">
+<div class="flex items-center gap-2">
+<span class="w-3 h-3 rounded-full bg-secondary"></span>
+<span class="text-on-surface font-medium">Tránsito Activo en Carretera</span>
+</div>
+<span class="font-code-sm text-code-sm font-bold text-on-surface">54% (46.4h)</span>
+</div>
+<div class="flex items-center justify-between p-2 rounded-md bg-surface-container-low font-body-sm text-body-sm">
+<div class="flex items-center gap-2">
+<span class="w-3 h-3 rounded-full bg-error"></span>
+<span class="text-on-surface font-medium">CEBAF Tumbes (Aforo Físico)</span>
+</div>
+<span class="font-code-sm text-code-sm font-bold text-error">19% (16.3h)</span>
+</div>
+<div class="flex items-center justify-between p-2 rounded-md bg-surface-container-low font-body-sm text-body-sm">
+<div class="flex items-center gap-2">
+<span class="w-3 h-3 rounded-full bg-primary-container"></span>
+<span class="text-on-surface font-medium">Rumichaca Aduana (DIAN / Pol)</span>
+</div>
+<span class="font-code-sm text-code-sm font-bold text-on-surface">15% (12.9h)</span>
+</div>
+<div class="flex items-center justify-between p-2 rounded-md bg-surface-container-low font-body-sm text-body-sm">
+<div class="flex items-center gap-2">
+<span class="w-3 h-3 rounded-full bg-secondary-fixed-dim"></span>
+<span class="text-on-surface font-medium">Espera Muelles Destino</span>
+</div>
+<span class="font-code-sm text-code-sm font-bold text-on-surface">12% (10.4h)</span>
+</div>
+</div>
+</div>
+<div class="mt-space-md pt-space-xs">
+<span class="font-code-sm text-code-sm text-on-surface-variant flex items-center gap-1">
+<span class="material-symbols-outlined text-[15px] text-secondary">info</span>
+          34% del ciclo completo transcurre en recintos de fiscalización.
+        </span>
+</div>
+</div>
+</div>
+<!-- Performance Table per Corridor -->
+<div class="bg-surface-container-lowest rounded-xl shadow-sm overflow-hidden mb-space-lg">
+<div class="p-space-lg flex items-center justify-between flex-wrap gap-space-sm bg-surface-container-lowest">
+<div>
+<h2 class="font-headline-md text-headline-md font-bold text-on-surface">
+          Matriz Comparativa de Desempeño por Corredor Binacional
+        </h2>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-0.5">
+          Consolidación de indicadores clave de rotación, volúmenes de flete y rendimiento financiero por tramo autorizado.
+        </p>
+</div>
+<div class="flex items-center gap-space-sm">
+<span class="font-code-sm text-code-sm text-on-surface-variant">Moneda base: <strong>USD Oficial</strong></span>
+<button class="p-1.5 rounded-lg bg-surface-container text-on-surface hover:bg-surface-container-high transition-colors" type="button">
+<span class="material-symbols-outlined text-[18px]">filter_list</span>
+</button>
+</div>
+</div>
+<!-- Tabular Canvas -->
+<div class="overflow-x-auto">
+<table class="w-full text-left border-collapse">
+<thead>
+<tr class="bg-primary-container text-on-primary">
+<th class="py-3 px-space-md font-label-caps text-label-caps uppercase tracking-wider font-semibold">Corredor / Tramo Autorizado</th>
+<th class="py-3 px-space-md font-label-caps text-label-caps uppercase tracking-wider font-semibold text-center">Viajes</th>
+<th class="py-3 px-space-md font-label-caps text-label-caps uppercase tracking-wider font-semibold text-right">Tonelaje</th>
+<th class="py-3 px-space-md font-label-caps text-label-caps uppercase tracking-wider font-semibold text-right">Ciclo Promedio Real</th>
+<th class="py-3 px-space-md font-label-caps text-label-caps uppercase tracking-wider font-semibold text-right">Tiempo en Fronteras</th>
+<th class="py-3 px-space-md font-label-caps text-label-caps uppercase tracking-wider font-semibold text-right">Cumplimiento OTD</th>
+<th class="py-3 px-space-md font-label-caps text-label-caps uppercase tracking-wider font-semibold text-right">Facturación Total</th>
+<th class="py-3 px-space-md font-label-caps text-label-caps uppercase tracking-wider font-semibold text-center">Estado Operativo</th>
+</tr>
+</thead>
+<tbody class="divide-y-0 text-on-surface font-body-sm text-body-sm">
+<!-- Row 1 -->
+<tr class="hover:bg-surface-container-low transition-colors">
+<td class="py-3 px-space-md">
+<div class="flex items-center gap-space-xs">
+<span class="font-code-sm text-code-sm px-2 py-0.5 rounded bg-surface-container font-bold text-secondary">R-COL-PER-01</span>
+<div>
+<span class="font-title-sm text-title-sm font-semibold text-on-surface block">Ipiales (COL) ➔ Lima (PER)</span>
+<span class="font-code-sm text-code-sm text-on-surface-variant">Panamericana Sur / Cruce CEBAF</span>
+</div>
+</div>
+</td>
+<td class="py-3 px-space-md text-center font-code-md text-code-md font-medium">32</td>
+<td class="py-3 px-space-md text-right font-code-md text-code-md font-medium">896 Ton</td>
+<td class="py-3 px-space-md text-right font-code-md text-code-md font-semibold text-on-surface">7.4 Días</td>
+<td class="py-3 px-space-md text-right font-code-md text-code-md font-semibold text-on-tertiary-container">24.2 hrs</td>
+<td class="py-3 px-space-md text-right">
+<div class="flex items-center justify-end gap-1.5">
+<span class="font-code-md text-code-md font-bold text-on-surface">96.8%</span>
+<span class="inline-block w-2 h-2 rounded-full bg-on-tertiary-container"></span>
+</div>
+</td>
+<td class="py-3 px-space-md text-right font-code-md text-code-md font-bold text-on-surface">$172,800 USD</td>
+<td class="py-3 px-space-md text-center">
+<span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full font-label-caps text-label-caps uppercase font-bold bg-tertiary-fixed text-on-tertiary-fixed">
+<span class="material-symbols-outlined text-[13px]">check_circle</span>
+                Excelente
+              </span>
+</td>
+</tr>
+<!-- Row 2 -->
+<tr class="hover:bg-surface-container-low transition-colors bg-surface-container-lowest">
+<td class="py-3 px-space-md">
+<div class="flex items-center gap-space-xs">
+<span class="font-code-sm text-code-sm px-2 py-0.5 rounded bg-surface-container font-bold text-secondary">R-COL-PER-02</span>
+<div>
+<span class="font-title-sm text-title-sm font-semibold text-on-surface block">Cali (COL) ➔ Chiclayo (PER)</span>
+<span class="font-code-sm text-code-sm text-on-surface-variant">Conexión Agroindustrial Norte</span>
+</div>
+</div>
+</td>
+<td class="py-3 px-space-md text-center font-code-md text-code-md font-medium">16</td>
+<td class="py-3 px-space-md text-right font-code-md text-code-md font-medium">448 Ton</td>
+<td class="py-3 px-space-md text-right font-code-md text-code-md font-semibold text-on-surface">6.8 Días</td>
+<td class="py-3 px-space-md text-right font-code-md text-code-md font-semibold text-secondary">28.5 hrs</td>
+<td class="py-3 px-space-md text-right">
+<div class="flex items-center justify-end gap-1.5">
+<span class="font-code-md text-code-md font-bold text-on-surface">93.7%</span>
+<span class="inline-block w-2 h-2 rounded-full bg-secondary"></span>
+</div>
+</td>
+<td class="py-3 px-space-md text-right font-code-md text-code-md font-bold text-on-surface">$74,400 USD</td>
+<td class="py-3 px-space-md text-center">
+<span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full font-label-caps text-label-caps uppercase font-bold bg-secondary-fixed text-on-secondary-fixed">
+<span class="material-symbols-outlined text-[13px]">check</span>
+                Normal
+              </span>
+</td>
+</tr>
+<!-- Row 3 -->
+<tr class="hover:bg-surface-container-low transition-colors bg-error-container/10">
+<td class="py-3 px-space-md">
+<div class="flex items-center gap-space-xs">
+<span class="font-code-sm text-code-sm px-2 py-0.5 rounded bg-surface-container font-bold text-secondary">R-COL-PER-03</span>
+<div>
+<span class="font-title-sm text-title-sm font-semibold text-on-surface block">Bogotá (COL) ➔ Lima (PER)</span>
+<span class="font-code-sm text-code-sm text-on-surface-variant">Troncal Central Gran Distancia</span>
+</div>
+</div>
+</td>
+<td class="py-3 px-space-md text-center font-code-md text-code-md font-medium">10</td>
+<td class="py-3 px-space-md text-right font-code-md text-code-md font-medium">280 Ton</td>
+<td class="py-3 px-space-md text-right font-code-md text-code-md font-bold text-error">9.8 Días</td>
+<td class="py-3 px-space-md text-right font-code-md text-code-md font-bold text-error">31.0 hrs</td>
+<td class="py-3 px-space-md text-right">
+<div class="flex items-center justify-end gap-1.5">
+<span class="font-code-md text-code-md font-bold text-error">90.0%</span>
+<span class="inline-block w-2 h-2 rounded-full bg-error"></span>
+</div>
+</td>
+<td class="py-3 px-space-md text-right font-code-md text-code-md font-bold text-on-surface">$62,000 USD</td>
+<td class="py-3 px-space-md text-center">
+<span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full font-label-caps text-label-caps uppercase font-bold bg-error-container text-on-error-container">
+<span class="material-symbols-outlined text-[13px]">warning</span>
+                Atención Demoras
+              </span>
+</td>
+</tr>
+<!-- Row 4 -->
+<tr class="hover:bg-surface-container-low transition-colors">
+<td class="py-3 px-space-md">
+<div class="flex items-center gap-space-xs">
+<span class="font-code-sm text-code-sm px-2 py-0.5 rounded bg-surface-container font-bold text-secondary">R-PER-COL-04</span>
+<div>
+<span class="font-title-sm text-title-sm font-semibold text-on-surface block">Tumbes (PER) ➔ Medellín (COL)</span>
+<span class="font-code-sm text-code-sm text-on-surface-variant">Retorno Carga Seca Especial</span>
+</div>
+</div>
+</td>
+<td class="py-3 px-space-md text-center font-code-md text-code-md font-medium">6</td>
+<td class="py-3 px-space-md text-right font-code-md text-code-md font-medium">168 Ton</td>
+<td class="py-3 px-space-md text-right font-code-md text-code-md font-semibold text-on-tertiary-container">6.1 Días</td>
+<td class="py-3 px-space-md text-right font-code-md text-code-md font-semibold text-on-tertiary-container">18.4 hrs</td>
+<td class="py-3 px-space-md text-right">
+<div class="flex items-center justify-end gap-1.5">
+<span class="font-code-md text-code-md font-bold text-on-tertiary-container">98.0%</span>
+<span class="inline-block w-2 h-2 rounded-full bg-on-tertiary-container"></span>
+</div>
+</td>
+<td class="py-3 px-space-md text-right font-code-md text-code-md font-bold text-on-surface">$36,000 USD</td>
+<td class="py-3 px-space-md text-center">
+<span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full font-label-caps text-label-caps uppercase font-bold bg-tertiary-fixed text-on-tertiary-fixed">
+<span class="material-symbols-outlined text-[13px]">bolt</span>
+                Óptimo
+              </span>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+<!-- Table Footer Summary Ribbon -->
+<div class="bg-surface-container-low px-space-lg py-3 flex items-center justify-between flex-wrap gap-space-sm">
+<span class="font-label-caps text-label-caps uppercase font-bold text-on-surface-variant">
+        Totales Período: 64 Viajes Registrados
+      </span>
+<div class="flex items-center gap-space-lg">
+<span class="font-code-sm text-code-sm text-on-surface font-semibold">Total Carga: 1,792 TM</span>
+<span class="font-code-sm text-code-sm text-on-surface font-semibold">OTD Ponderado: 94.2%</span>
+<span class="font-code-md text-code-md text-secondary font-bold">Total Facturado: $345,600 USD</span>
+</div>
+</div>
+</div>
+<!-- Operational Incidents & Audit Layer (Split Grid) -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-space-md items-start">
+<!-- Causales de Demora Auditadas (8 cols) -->
+<div class="lg:col-span-8 bg-surface-container-lowest p-space-lg rounded-xl shadow-sm">
+<div class="flex items-center justify-between mb-space-sm">
+<div>
+<h2 class="font-headline-md text-headline-md font-bold text-on-surface">
+            Panel de Incidencias Operativas &amp; Auditoría de Retrasos
+          </h2>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+            Eventos reales que generaron desviaciones superiores a 3 horas en la ventana pactada.
+          </p>
+</div>
+<span class="font-code-sm text-code-sm bg-surface-container px-2.5 py-1 rounded text-error font-bold">
+          28 Incidentes Registrados
+        </span>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-space-sm mt-space-md">
+<!-- Incidencia 1 -->
+<div class="p-space-md bg-surface-container-low rounded-lg flex flex-col justify-between">
+<div class="flex items-start justify-between">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-error text-[20px]">manage_search</span>
+<span class="font-title-sm text-title-sm text-on-surface font-bold">Inspección SUNAT Canal Rojo</span>
+</div>
+<span class="font-code-sm text-code-sm px-2 py-0.5 rounded bg-error-container text-on-error-container font-bold">
+              14 Casos
+            </span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-2">
+            Revisión física exhaustiva no programada en CEBAF Tumbes con descarga parcial de bultos.
+          </p>
+<div class="mt-space-sm flex items-center justify-between">
+<span class="font-code-sm text-code-sm text-on-surface-variant">Impacto medio:</span>
+<span class="font-code-sm text-code-sm font-bold text-error">+9.2 hrs de demora</span>
+</div>
+</div>
+<!-- Incidencia 2 -->
+<div class="p-space-md bg-surface-container-low rounded-lg flex flex-col justify-between">
+<div class="flex items-start justify-between">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-on-secondary-fixed-variant text-[20px]">receipt</span>
+<span class="font-title-sm text-title-sm text-on-surface font-bold">Emisión Manifiesto MCI / CUFE</span>
+</div>
+<span class="font-code-sm text-code-sm px-2 py-0.5 rounded bg-surface-container-high text-on-surface font-bold">
+              5 Casos
+            </span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-2">
+            Inconsistencias en transmisión electrónica de carta porte internacional ante la aduana DIAN.
+          </p>
+<div class="mt-space-sm flex items-center justify-between">
+<span class="font-code-sm text-code-sm text-on-surface-variant">Impacto medio:</span>
+<span class="font-code-sm text-code-sm font-bold text-on-surface">+3.5 hrs de demora</span>
+</div>
+</div>
+<!-- Incidencia 3 -->
+<div class="p-space-md bg-surface-container-low rounded-lg flex flex-col justify-between">
+<div class="flex items-start justify-between">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-on-error-container text-[20px]">traffic</span>
+<span class="font-title-sm text-title-sm text-on-surface font-bold">Bloqueos Viales Panamericana</span>
+</div>
+<span class="font-code-sm text-code-sm px-2 py-0.5 rounded bg-error-container text-on-error-container font-bold">
+              3 Casos
+            </span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-2">
+            Cierres temporales por mantenimiento de calzada en tramo Piura - Chiclayo y lluvias estacionales.
+          </p>
+<div class="mt-space-sm flex items-center justify-between">
+<span class="font-code-sm text-code-sm text-on-surface-variant">Impacto medio:</span>
+<span class="font-code-sm text-code-sm font-bold text-error">+14.0 hrs de demora</span>
+</div>
+</div>
+<!-- Incidencia 4 -->
+<div class="p-space-md bg-surface-container-low rounded-lg flex flex-col justify-between">
+<div class="flex items-start justify-between">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-secondary text-[20px]">warehouse</span>
+<span class="font-title-sm text-title-sm text-on-surface font-bold">Retraso en Patio Consignatario</span>
+</div>
+<span class="font-code-sm text-code-sm px-2 py-0.5 rounded bg-surface-container-high text-on-surface font-bold">
+              6 Casos
+            </span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-2">
+            Falta de muelle asignado y personal de cuadrilla en terminales de almacenamiento extraportuarios Callao.
+          </p>
+<div class="mt-space-sm flex items-center justify-between">
+<span class="font-code-sm text-code-sm text-on-surface-variant">Impacto medio:</span>
+<span class="font-code-sm text-code-sm font-bold text-on-surface">+6.0 hrs de demora</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Integrity & Cryptographic Audit Panel (4 cols) -->
+<div class="lg:col-span-4 bg-surface-container-lowest p-space-lg rounded-xl shadow-sm flex flex-col justify-between">
+<div>
+<div class="flex items-center gap-2 mb-space-sm">
+<span class="material-symbols-outlined text-[24px] text-secondary">security</span>
+<h2 class="font-headline-md text-headline-md font-bold text-on-surface">
+            Garantía de Integridad
+          </h2>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">
+          Este tablero procesa telemetría directa y marcas temporales auditadas de forma inmutable. Ningún indicador es editable manualmente.
+        </p>
+<div class="mt-space-md p-space-md bg-surface-container-low rounded-xl">
+<div class="flex items-center justify-between mb-2">
+<span class="font-code-sm text-code-sm uppercase text-on-surface-variant font-bold">Timestamps Certificados</span>
+<span class="font-code-sm text-code-sm font-bold text-secondary">1,280 Puntos</span>
+</div>
+<div class="w-full bg-surface-container h-2 rounded-full overflow-hidden">
+<div class="bg-secondary h-full rounded-full" style="width: 100%"></div>
+</div>
+<div class="flex items-center justify-between mt-2 font-code-sm text-code-sm text-on-surface-variant">
+<span>Telemetría GPS: 100%</span>
+<span>Sellos Aduana: 100%</span>
+</div>
+</div>
+<div class="mt-space-md space-y-2">
+<div class="flex items-start gap-2 text-on-surface">
+<span class="material-symbols-outlined text-[18px] text-on-tertiary-container mt-0.5">verified</span>
+<span class="font-body-sm text-body-sm">
+<strong class="font-semibold">Firmas Digitales CUFE / DIAN:</strong> 64 declaraciones de aduana cotejadas en línea.
+            </span>
+</div>
+<div class="flex items-start gap-2 text-on-surface">
+<span class="material-symbols-outlined text-[18px] text-on-tertiary-container mt-0.5">verified</span>
+<span class="font-body-sm text-body-sm">
+<strong class="font-semibold">Sellos Electrónicos SUNAT:</strong> Marcaje automático al cruce de sensores en CEBAF.
+            </span>
+</div>
+<div class="flex items-start gap-2 text-on-surface">
+<span class="material-symbols-outlined text-[18px] text-on-tertiary-container mt-0.5">verified</span>
+<span class="font-body-sm text-body-sm">
+<strong class="font-semibold">Validación Geocercas:</strong> Detección desvíos de ruta internacional &lt; 0.2%.
+            </span>
+</div>
+</div>
+</div>
+<!-- Live Terminal Hash Trigger -->
+<div class="mt-space-lg pt-space-sm bg-surface-container-high/40 p-space-md rounded-lg">
+<div class="flex items-center justify-between">
+<span class="font-code-sm text-code-sm text-on-surface-variant">SHA256 Audit Batch</span>
+<span class="font-code-sm text-code-sm font-bold text-secondary">8f4a...e12d</span>
+</div>
+<div class="mt-2 flex items-center justify-between">
+<span class="font-label-caps text-label-caps uppercase text-on-surface-variant">Generado: 12 Mar 2026, 08:30 UTC</span>
+<button class="text-secondary hover:text-on-secondary-fixed-variant font-code-sm text-code-sm font-semibold flex items-center gap-1" type="button">
+<span>Ver Log</span>
+<span class="material-symbols-outlined text-[14px]">open_in_new</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+<!-- Operational Footer Bar -->
+<div class="mt-space-xl pt-space-md flex flex-wrap items-center justify-between gap-space-md text-on-surface-variant font-code-sm text-code-sm">
+<div class="flex items-center gap-space-sm">
+<span class="material-symbols-outlined text-[18px] text-secondary">terminal</span>
+<span>TransporteOps Engine v4.8.2 · Despacho Binacional COL-PER</span>
+</div>
+<div class="flex items-center gap-space-md">
+<span>Próximo corte analítico: <strong>13 Mar 2026, 00:00 COT</strong></span>
+<span class="text-outline-variant">|</span>
+<span>Soporte 24/7 Control Torre: <strong>+57 (1) 745-8900</strong></span>
+</div>
+</div>
+</div></main></div></body></html>

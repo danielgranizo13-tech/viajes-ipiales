@@ -1,0 +1,30 @@
+{
+  "name": "@transporte/shared",
+  "version": "1.0.0",
+  "private": true,
+  "main": "dist/permisos.js",
+  "types": "dist/permisos.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/permisos.d.ts",
+      "default": "./dist/permisos.js"
+    },
+    "./permisos": {
+      "types": "./dist/permisos.d.ts",
+      "default": "./dist/permisos.js"
+    },
+    "./route-report": {
+      "types": "./dist/route-report.d.ts",
+      "default": "./dist/route-report.js"
+    }
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.json"
+  },
+  "devDependencies": {
+    "typescript": "^5.9.0"
+  }
+}

@@ -1,0 +1,444 @@
+<!DOCTYPE html>
+
+<html lang="es"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_dashboard" name="shell-type"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config={darkMode:"class",theme:{extend:{"colors":{"tertiary-fixed":"#dce1ff","inverse-surface":"#213145","on-primary-fixed-variant":"#3a475c","primary":"#000000","on-tertiary":"#ffffff","background":"#f8f9ff","surface-container-high":"#dce9ff","on-background":"#0b1c30","outline":"#75777d","surface-container-low":"#eff4ff","secondary-container":"#316bf3","surface-bright":"#f8f9ff","on-tertiary-fixed-variant":"#264191","surface-tint":"#525f75","surface":"#f8f9ff","secondary-fixed":"#dbe1ff","on-surface-variant":"#44474c","on-tertiary-fixed":"#00164e","on-primary-container":"#77849c","outline-variant":"#c5c6cd","surface-dim":"#cbdbf5","error-container":"#ffdad6","on-secondary-container":"#fefcff","tertiary":"#000000","on-secondary-fixed":"#00174b","surface-container":"#e5eeff","surface-variant":"#d3e4fe","inverse-primary":"#bac7e1","primary-fixed-dim":"#bac7e1","on-surface":"#0b1c30","tertiary-fixed-dim":"#b6c4ff","secondary-fixed-dim":"#b4c5ff","primary-container":"#0e1c2f","surface-container-lowest":"#ffffff","on-primary":"#ffffff","on-error-container":"#93000a","on-secondary-fixed-variant":"#003ea8","inverse-on-surface":"#eaf1ff","secondary":"#0051d5","on-secondary":"#ffffff","on-primary-fixed":"#0e1c2f","tertiary-container":"#00164e","surface-container-highest":"#d3e4fe","on-error":"#ffffff","on-tertiary-container":"#6780d3","error":"#ba1a1a","primary-fixed":"#d6e3fe"},"borderRadius":{"DEFAULT":"0.25rem","lg":"0.5rem","xl":"0.75rem","full":"9999px"},"spacing":{"space-2xl":"3rem","space-xs":"0.25rem","space-xl":"2rem","space-md":"1rem","gutter":"1rem","space-lg":"1.5rem","margin-desktop":"2rem","space-sm":"0.5rem","margin":"1rem","gutter-desktop":"1.5rem"},"fontFamily":{"headline-xl-mobile":["Inter"],"body-lg":["Inter"],"headline-lg-mobile":["Inter"],"label-md":["Inter"],"title-md":["Inter"],"body-sm":["Inter"],"title-sm":["Inter"],"data-mono":["JetBrains Mono"],"headline-lg":["Inter"],"body-md":["Inter"],"label-sm":["Inter"],"label-lg":["Inter"],"headline-xl":["Inter"]},"fontSize":{"headline-xl-mobile":["28px",{"lineHeight":"36px","letterSpacing":"-0.01em","fontWeight":"700"}],"body-lg":["16px",{"lineHeight":"24px","fontWeight":"400"}],"headline-lg-mobile":["20px",{"lineHeight":"28px","fontWeight":"600"}],"label-md":["12px",{"lineHeight":"16px","letterSpacing":"0.02em","fontWeight":"600"}],"title-md":["18px",{"lineHeight":"24px","fontWeight":"600"}],"body-sm":["12px",{"lineHeight":"16px","fontWeight":"400"}],"title-sm":["16px",{"lineHeight":"22px","fontWeight":"600"}],"data-mono":["13px",{"lineHeight":"18px","fontWeight":"500"}],"headline-lg":["24px",{"lineHeight":"32px","letterSpacing":"-0.01em","fontWeight":"600"}],"body-md":["14px",{"lineHeight":"20px","fontWeight":"400"}],"label-sm":["11px",{"lineHeight":"14px","letterSpacing":"0.04em","fontWeight":"700"}],"label-lg":["14px",{"lineHeight":"20px","fontWeight":"500"}],"headline-xl":["36px",{"lineHeight":"44px","letterSpacing":"-0.02em","fontWeight":"700"}]}}}}</script></head><body class="bg-surface font-body-md text-on-surface"><aside class="fixed left-0 top-0 h-full w-72 bg-surface-container-lowest shadow-[0_1px_8px_rgba(0,0,0,0.04)] z-50 flex flex-col justify-between"><div class="flex flex-col"><div class="h-16 px-space-lg flex items-center gap-space-sm bg-surface-container-low"><div class="w-9 h-9 rounded-lg bg-primary-container flex items-center justify-center"><span class="material-symbols-outlined text-secondary-fixed text-[20px]">local_shipping</span></div><div class="flex flex-col"><span class="font-title-sm text-title-sm text-on-surface leading-tight">TransporteOps</span><span class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider">Binational EC-PE</span></div></div><div class="px-space-md py-space-sm"><span class="font-label-sm text-label-sm text-on-surface-variant uppercase px-space-sm tracking-wider">Operaciones Fronterizas</span></div><nav class="flex flex-col gap-1 px-space-md" data-active-classes="bg-secondary text-on-secondary font-title-sm shadow-sm"><a class="flex items-center gap-space-sm px-space-md py-space-sm rounded-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors font-body-md text-body-md" data-path="inicio" href="#"><span class="material-symbols-outlined text-[20px]">grid_view</span><span>Inicio</span></a><a class="flex items-center gap-space-sm px-space-md py-space-sm rounded-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors font-body-md text-body-md" data-path="tablero-de-disponibilidad" href="#"><span class="material-symbols-outlined text-[20px]">rv_hookup</span><span>Tablero de disponibilidad</span></a><a class="flex items-center gap-space-sm px-space-md py-space-sm rounded-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors font-body-md text-body-md" data-path="planificacion-de-viajes" href="#"><span class="material-symbols-outlined text-[20px]">alt_route</span><span>Planificación de viajes</span></a><a class="flex items-center gap-space-sm px-space-md py-space-sm rounded-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors font-body-md text-body-md" data-path="seguimiento-de-viajes" href="#"><span class="material-symbols-outlined text-[20px]">fmd_good</span><span>Seguimiento de viajes</span></a><a class="flex items-center gap-space-sm px-space-md py-space-sm rounded-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors font-body-md text-body-md" data-path="verificacion-aduanera" href="#"><span class="material-symbols-outlined text-[20px]">verified_user</span><span>Inspección de Bloques</span></a><a class="flex items-center gap-space-sm px-space-md py-space-sm rounded-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors font-body-md text-body-md" data-path="contabilidad" href="#"><span class="material-symbols-outlined text-[20px]">receipt_long</span><span>Contabilidad</span></a><a class="flex items-center gap-space-sm px-space-md py-space-sm rounded-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors font-body-md text-body-md" data-path="maestros" href="#"><span class="material-symbols-outlined text-[20px]">warehouse</span><span>Maestros</span></a><a class="flex items-center gap-space-sm px-space-md py-space-sm rounded-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors font-body-md text-body-md" data-path="reportes" href="#"><span class="material-symbols-outlined text-[20px]">query_stats</span><span>Reportes</span></a><a class="flex items-center gap-space-sm px-space-md py-space-sm rounded-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors font-body-md text-body-md" data-path="usuarios-y-auditoria" href="#"><span class="material-symbols-outlined text-[20px]">admin_panel_settings</span><span>Usuarios y auditoría</span></a></nav></div><div class="p-space-md bg-surface-container-low m-space-md rounded-xl flex items-center justify-between"><div class="flex flex-col"><span class="font-label-sm text-label-sm text-on-surface-variant">Soporte Operativo</span><span class="font-data-mono text-data-mono text-on-surface">CAN-TUM-01</span></div><span class="material-symbols-outlined text-on-surface-variant text-[20px]">contact_support</span></div></aside><div class="pl-72"><header class="fixed top-0 left-72 right-0 h-16 bg-surface/90 backdrop-blur-xl shadow-[0_1px_8px_rgba(0,0,0,0.04)] z-40 px-space-lg flex items-center justify-between"><div class="flex items-center gap-space-lg"><div class="flex items-center gap-space-sm"><span class="material-symbols-outlined text-on-surface-variant text-[20px]">hub</span><span class="font-title-sm text-title-sm text-on-surface">Corredor Binacional Sur</span></div><div class="h-6 w-[1px] bg-outline-variant"></div><div class="flex items-center gap-space-md"><div class="flex items-center gap-space-xs"><span class="w-2.5 h-2.5 rounded-full bg-secondary"></span><span class="font-label-md text-label-md text-on-surface-variant">CEBAF Tumbes (PE):</span><span class="font-data-mono text-data-mono text-on-surface">OPERATIVO</span></div><div class="flex items-center gap-space-xs"><span class="w-2.5 h-2.5 rounded-full bg-secondary"></span><span class="font-label-md text-label-md text-on-surface-variant">SENAE Huaquillas (EC):</span><span class="font-data-mono text-data-mono text-on-surface">DESPACHO FLUIDO</span></div></div></div><div class="flex items-center gap-space-md"><div class="flex items-center gap-space-sm bg-surface-container-low px-space-md py-space-xs rounded-lg"><span class="material-symbols-outlined text-secondary text-[20px]">vpn_key</span><span class="font-data-mono text-data-mono text-on-surface">CAN-SYNCED</span></div><div class="flex items-center gap-space-sm pl-space-sm"><div class="flex flex-col text-right"><span class="font-title-sm text-title-sm text-on-surface leading-tight">Carlos Zambrano</span><span class="font-label-sm text-label-sm text-on-surface-variant">Despachador Aduanero Senior</span></div><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></div></header><main class="w-full pt-16 bg-surface min-h-screen relative"><div class="flex flex-col w-full relative">
+<!-- Interactive Modal Backdrop Overlay -->
+<div class="fixed inset-0 z-50 flex items-center justify-center p-space-md sm:p-space-lg bg-on-surface/60 backdrop-blur-sm transition-all duration-300" id="modal-container">
+<!-- Modal Window Canvas (High-Density Utilitarian Forensic Inspector) -->
+<div class="relative flex flex-col w-full max-w-6xl max-h-[942px] bg-surface-container-lowest rounded-xl shadow-xl overflow-hidden select-text">
+<!-- Top Operational Metadata Strip & Primary Modal Header -->
+<div class="flex flex-col bg-surface-container-low px-space-lg py-space-md gap-space-xs">
+<div class="flex flex-wrap items-center justify-between gap-space-md">
+<div class="flex items-center gap-space-sm flex-wrap min-w-0">
+<span class="inline-flex items-center justify-center w-8 h-8 rounded-lg bg-secondary text-on-secondary">
+<span class="material-symbols-outlined text-[20px]">enhanced_encryption</span>
+</span>
+<div class="flex flex-col min-w-0">
+<div class="flex items-center gap-space-sm flex-wrap">
+<span class="font-title-md text-title-md text-on-surface tracking-tight">Inspección Técnica de Bloque &amp; Certificado JSON</span>
+<span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-secondary-fixed text-on-secondary-fixed font-data-mono text-label-sm">
+<span class="material-symbols-outlined text-[13px]">lock</span>
+                  Bloque #849204 · CAN Inmutable
+                </span>
+</div>
+<div class="flex items-center gap-space-md flex-wrap font-data-mono text-body-sm text-on-surface-variant pt-0.5">
+<span class="flex items-center gap-1">
+<span class="material-symbols-outlined text-[15px] text-secondary">tag</span>
+                  TX: <strong class="text-on-surface font-semibold">TX-849204-EC-PE-9041</strong>
+</span>
+<span class="flex items-center gap-1">
+<span class="material-symbols-outlined text-[15px] text-on-surface-variant">schedule</span>
+                  Sellado: 18/05/2025 10:14:22 UTC-5
+                </span>
+<span class="flex items-center gap-1">
+<span class="material-symbols-outlined text-[15px] text-secondary">alt_route</span>
+                  Canal SENAE: CEBAF Huaquillas
+                </span>
+</div>
+</div>
+</div>
+<!-- Quick Action Buttons & Close Anchor -->
+<div class="flex items-center gap-space-sm ml-auto">
+<button class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-surface-container-lowest text-on-surface font-label-md text-label-md shadow-sm hover:bg-surface-container-high transition-colors" id="btn-download-cert">
+<span class="material-symbols-outlined text-[18px] text-secondary">download</span>
+<span>X.509 (.cer)</span>
+</button>
+<button class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-surface-container-lowest text-on-surface font-label-md text-label-md shadow-sm hover:bg-surface-container-high transition-colors" id="btn-verify-ocsp">
+<span class="material-symbols-outlined text-[18px] text-secondary animate-pulse">radar</span>
+<span>OCSP en Vivo</span>
+</button>
+<div class="h-6 w-px bg-outline-variant mx-1 hidden sm:block"></div>
+<button aria-label="Cerrar modal" class="w-8 h-8 rounded-lg flex items-center justify-center text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" id="btn-modal-close">
+<span class="material-symbols-outlined text-[20px]">close</span>
+</button>
+</div>
+</div>
+<!-- Navigation Tabs Bar -->
+<div class="flex items-center gap-space-xs mt-space-sm overflow-x-auto">
+<button class="inline-flex items-center gap-1.5 px-3 py-2 rounded-lg text-on-surface-variant hover:bg-surface-container-high font-label-md text-label-md whitespace-nowrap transition-colors">
+<span class="material-symbols-outlined text-[16px]">data_object</span>
+<span>1. Payload JSON Estructurado</span>
+</button>
+<button class="inline-flex items-center gap-2 px-3.5 py-2 rounded-lg bg-secondary text-on-secondary font-title-sm text-title-sm shadow-sm whitespace-nowrap">
+<span class="material-symbols-outlined text-[18px]">verified</span>
+<span>2. Detalle Criptográfico &amp; Firma PKI</span>
+<span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-surface-container-lowest text-secondary font-label-sm text-label-sm shadow-sm">
+<span class="w-1.5 h-1.5 rounded-full bg-secondary"></span>
+              Firma Válida &amp; Vigente
+            </span>
+</button>
+<button class="inline-flex items-center gap-1.5 px-3 py-2 rounded-lg text-on-surface-variant hover:bg-surface-container-high font-label-md text-label-md whitespace-nowrap transition-colors">
+<span class="material-symbols-outlined text-[16px]">account_tree</span>
+<span>3. Árbol Merkle &amp; Encadenamiento</span>
+</button>
+<button class="inline-flex items-center gap-1.5 px-3 py-2 rounded-lg text-on-surface-variant hover:bg-surface-container-high font-label-md text-label-md whitespace-nowrap transition-colors">
+<span class="material-symbols-outlined text-[16px]">gavel</span>
+<span>4. Validez Jurídica CAN</span>
+</button>
+</div>
+</div>
+<!-- Main Cryptographic Inspection Suite Canvas (Scrollable) -->
+<div class="overflow-y-auto p-space-lg flex flex-col gap-space-lg">
+<!-- Forensic Grid Architecture: 55% Left / 45% Right -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-space-lg items-start">
+<!-- Column 1 (Left 55% -> 7 Cols) -->
+<div class="lg:col-span-7 flex flex-col gap-space-md">
+<!-- Certificate Card: Certificado Digital del Firmante -->
+<div class="bg-surface-container-lowest rounded-xl p-space-md shadow-sm flex flex-col gap-space-sm relative overflow-hidden">
+<div class="absolute -right-8 -top-8 w-32 h-32 bg-secondary-fixed/30 rounded-full blur-2xl pointer-events-none"></div>
+<div class="flex items-center justify-between pb-space-xs">
+<div class="flex items-center gap-space-sm">
+<div class="w-7 h-7 rounded-md bg-surface-container flex items-center justify-center text-secondary">
+<span class="material-symbols-outlined text-[18px]">badge</span>
+</div>
+<span class="font-title-sm text-title-sm text-on-surface">Certificado Digital del Firmante (X.509 v3)</span>
+</div>
+<span class="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full bg-secondary-fixed text-on-secondary-fixed font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-[13px]">check_circle</span>
+                  VIGENTE / NO REVOCADO
+                </span>
+</div>
+<!-- Subject DN Info Table -->
+<div class="bg-surface-container-low rounded-lg p-space-sm flex flex-col gap-1.5">
+<div class="text-label-sm font-label-sm text-on-surface-variant uppercase tracking-wider">Distinguished Name (Subject DN)</div>
+<div class="font-data-mono text-body-sm text-on-surface leading-relaxed break-all bg-surface-container-lowest p-space-xs rounded shadow-inner">
+                  CN=Carlos Mendoza P., O=TransporteOps Andino S.A., OU=Despacho Aduanero Binacional, C=EC, SERIALNUMBER=EC-0928371928-Q
+                </div>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-space-xs pt-1 font-body-sm text-body-sm text-on-surface-variant">
+<div>
+<span class="font-label-md text-label-md text-on-surface">Rol Funcional:</span>
+<span>Agente de Despacho Senior CAN</span>
+</div>
+<div>
+<span class="font-label-md text-label-md text-on-surface">ID Tributario:</span>
+<span class="font-data-mono">RUC 1792849201001</span>
+</div>
+</div>
+</div>
+<!-- Issuer CA Details -->
+<div class="flex flex-col gap-1">
+<span class="font-label-md text-label-md text-on-surface-variant">Autoridad Emisora Raíz (Issuer CA)</span>
+<div class="flex items-start gap-space-sm bg-surface-container-low p-space-sm rounded-lg">
+<span class="material-symbols-outlined text-secondary text-[20px] mt-0.5">account_balance</span>
+<div class="flex flex-col">
+<span class="font-body-md text-body-md text-on-surface font-semibold">Autoridad Certificadora Banco Central del Ecuador (BCE Sub-CA Operadores Seguros)</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Acreditación Binacional Transfronteriza INDECOPI Perú · Decisión CAN 671 / 837</span>
+</div>
+</div>
+</div>
+<!-- Validity & Public Key Matrix -->
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-space-sm">
+<div class="bg-surface-container-low p-space-sm rounded-lg flex flex-col gap-1">
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase">Periodo de Validez</span>
+<div class="flex items-center gap-1.5 text-on-surface font-data-mono text-body-sm">
+<span class="material-symbols-outlined text-secondary text-[16px]">event_available</span>
+<span>14 Ene 2024</span>
+<span class="text-on-surface-variant">→</span>
+<span>14 Ene 2026</span>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Restante: 241 días de vigencia legal</span>
+</div>
+<div class="bg-surface-container-low p-space-sm rounded-lg flex flex-col gap-1">
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase">Criptografía Asimétrica</span>
+<div class="flex items-center gap-1.5 text-on-surface font-data-mono text-body-sm">
+<span class="material-symbols-outlined text-secondary text-[16px]">key</span>
+<span>RSA 4096-bit (e: 65537)</span>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Nivel de Fortaleza: FIPS 186-4</span>
+</div>
+</div>
+<!-- Certificate Fingerprints (Hashes) -->
+<div class="flex flex-col gap-space-xs pt-1">
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wide">Huellas Digitales del Certificado (Fingerprints)</span>
+<span class="font-label-sm text-label-sm text-secondary">Algoritmo FIPS-180-4</span>
+</div>
+<div class="flex items-center justify-between bg-surface-container-low px-space-sm py-1.5 rounded-lg text-body-sm">
+<div class="flex items-center gap-2 min-w-0">
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase w-14 shrink-0">SHA-256</span>
+<span class="font-data-mono text-data-mono text-on-surface truncate">9B:4A:88:C2:51:D4:F0:77:E9:12:0A:7D:6F:09:A3:E1:92:4B:DC:FE:80:21:6E:91:02:88:AA:77:D2:19:1A:30</span>
+</div>
+<button class="p-1 text-on-surface-variant hover:text-secondary rounded hover:bg-surface-container transition-colors" onclick="navigator.clipboard.writeText('9B:4A:88:C2:51:D4:F0:77:E9:12:0A:7D:6F:09:A3:E1:92:4B:DC:FE:80:21:6E:91:02:88:AA:77:D2:19:1A:30')" title="Copiar SHA-256">
+<span class="material-symbols-outlined text-[16px]">content_copy</span>
+</button>
+</div>
+<div class="flex items-center justify-between bg-surface-container-low px-space-sm py-1.5 rounded-lg text-body-sm">
+<div class="flex items-center gap-2 min-w-0">
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase w-14 shrink-0">SHA-1</span>
+<span class="font-data-mono text-data-mono text-on-surface truncate">4E:82:19:BC:A0:53:DF:11:09:76:83:2A:EE:51:70:92:1C:6B:8F:D4</span>
+</div>
+<button class="p-1 text-on-surface-variant hover:text-secondary rounded hover:bg-surface-container transition-colors" onclick="navigator.clipboard.writeText('4E:82:19:BC:A0:53:DF:11:09:76:83:2A:EE:51:70:92:1C:6B:8F:D4')" title="Copiar SHA-1">
+<span class="material-symbols-outlined text-[16px]">content_copy</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Digital Signature Data Container -->
+<div class="bg-surface-container-lowest rounded-xl p-space-md shadow-sm flex flex-col gap-space-sm">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-space-sm">
+<div class="w-7 h-7 rounded-md bg-secondary text-on-secondary flex items-center justify-center">
+<span class="material-symbols-outlined text-[18px]">draw</span>
+</div>
+<div class="flex flex-col">
+<span class="font-title-sm text-title-sm text-on-surface leading-tight">Firma Digital de la Transacción Binacional</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">SHA-256 con RSA PKCS#1 v1.5 / ASN.1 DER Encoded</span>
+</div>
+</div>
+<span class="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full bg-secondary-fixed text-on-secondary-fixed font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-[13px]">format_image_left</span>
+                  Integridad Matemática 100% OK
+                </span>
+</div>
+<!-- Message Digest Hash Banner -->
+<div class="bg-surface-container-low rounded-lg p-space-sm flex flex-col gap-1">
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase">Hash del Payload Original (Message Digest SHA-256)</span>
+<span class="font-data-mono text-label-sm text-secondary">32 bytes · 256 bits</span>
+</div>
+<div class="flex items-center justify-between bg-surface-container-lowest px-space-sm py-1.5 rounded font-data-mono text-data-mono text-on-surface break-all">
+<span>e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855</span>
+<button class="p-1 text-on-surface-variant hover:text-secondary rounded" onclick="navigator.clipboard.writeText('e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855')">
+<span class="material-symbols-outlined text-[16px]">content_copy</span>
+</button>
+</div>
+</div>
+<!-- Raw Signature Value Monospace Box -->
+<div class="flex flex-col gap-1.5">
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase">Valor Criptográfico de Firma (Raw Hex Dump · 384 Bytes)</span>
+<button class="inline-flex items-center gap-1 text-secondary hover:text-on-secondary-fixed-variant font-label-md text-label-md" id="copy-signature-btn">
+<span class="material-symbols-outlined text-[15px]">content_copy</span>
+<span>Copiar Firma</span>
+</button>
+</div>
+<div class="relative bg-primary-container text-inverse-on-surface rounded-lg p-space-sm font-data-mono text-[11px] leading-5 tracking-wide overflow-x-auto shadow-inner max-h-36 overflow-y-auto">
+<p class="select-all break-all">
+                    7c8a01f9b3c4d5e2a188394012ab9901fe23d56789aa1029384756c0b1a2d3e4<br/>
+                    8990123456789abcdef0123456789abcdef0987654321fedcba0123456789abcdef<br/>
+                    a4b3c2d1e0f9a8b7c6d5e4f3a2b100112233445566778899aabbccddeeff001122<br/>
+                    9021839281928371928371928371928301928371928371928371928371928371<br/>
+                    ff00ea91b2c3d4e5f60718293a4b5c6d7e8f90a1b2c3d4e5f60718293a4b5c6d<br/>
+                    142536475869708192a3b4c5d6e7f8091a2b3c4d5e6f708192a3b4c5d6e7f809<br/>
+                    5847382910293847561029384756102938475610293847561029384756102938<br/>
+                    99aa88bb77cc66dd55ee44ff330022110099887766554433221100ffeeddccbb
+                  </p>
+</div>
+</div>
+</div>
+</div>
+<!-- Column 2 (Right 45% -> 5 Cols) -->
+<div class="lg:col-span-5 flex flex-col gap-space-md">
+<!-- Hardware Security Token (FIDO2 / WebAuthn) -->
+<div class="bg-surface-container-lowest rounded-xl p-space-md shadow-sm flex flex-col gap-space-sm">
+<div class="flex items-center justify-between pb-space-xs">
+<div class="flex items-center gap-space-sm">
+<div class="w-7 h-7 rounded-md bg-secondary text-on-secondary flex items-center justify-center">
+<span class="material-symbols-outlined text-[18px]">usb</span>
+</div>
+<span class="font-title-sm text-title-sm text-on-surface">Hardware Token &amp; Protocolo FIDO2</span>
+</div>
+<span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-secondary-fixed text-on-secondary-fixed font-label-sm text-label-sm">
+<span class="w-1.5 h-1.5 rounded-full bg-secondary"></span>
+                  FIPS 140-2 L3
+                </span>
+</div>
+<div class="space-y-2">
+<div class="flex items-center justify-between bg-surface-container-low p-space-sm rounded-lg">
+<span class="font-body-sm text-body-sm text-on-surface-variant">Dispositivo Físico:</span>
+<div class="flex items-center gap-1.5 font-label-md text-label-md text-on-surface">
+<span class="material-symbols-outlined text-secondary text-[16px]">memory</span>
+<span>YubiKey 5C NFC</span>
+</div>
+</div>
+<div class="flex flex-col bg-surface-container-low p-space-sm rounded-lg gap-1">
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase">AAGUID Identificador de Modelo</span>
+<span class="font-data-mono text-data-mono text-on-surface break-all">ee882853-3b68-45e1-b129-ad20e4aa0e45</span>
+</div>
+<div class="grid grid-cols-2 gap-space-xs">
+<div class="bg-surface-container-low p-space-sm rounded-lg flex flex-col">
+<span class="font-label-sm text-label-sm text-on-surface-variant">User Presence (UP)</span>
+<div class="flex items-center gap-1 text-on-surface font-title-sm text-title-sm pt-0.5">
+<span class="material-symbols-outlined text-secondary text-[18px]">touch_app</span>
+<span>True (Táctil)</span>
+</div>
+</div>
+<div class="bg-surface-container-low p-space-sm rounded-lg flex flex-col">
+<span class="font-label-sm text-label-sm text-on-surface-variant">User Verif. (UV)</span>
+<div class="flex items-center gap-1 text-on-surface font-title-sm text-title-sm pt-0.5">
+<span class="material-symbols-outlined text-secondary text-[18px]">fingerprint</span>
+<span>True (PIN/Bio)</span>
+</div>
+</div>
+</div>
+<div class="flex items-center justify-between bg-surface-container-low p-space-sm rounded-lg">
+<span class="font-body-sm text-body-sm text-on-surface-variant">Sign Counter Monotónico:</span>
+<span class="font-data-mono text-data-mono text-on-surface font-bold">#1,842 (Válido, No Replay)</span>
+</div>
+</div>
+</div>
+<!-- Time Stamping Authority RFC 3161 (TSA) -->
+<div class="bg-surface-container-lowest rounded-xl p-space-md shadow-sm flex flex-col gap-space-sm">
+<div class="flex items-center justify-between pb-space-xs">
+<div class="flex items-center gap-space-sm">
+<div class="w-7 h-7 rounded-md bg-surface-container flex items-center justify-center text-secondary">
+<span class="material-symbols-outlined text-[18px]">alarm_on</span>
+</div>
+<span class="font-title-sm text-title-sm text-on-surface">Sellado de Tiempo (RFC 3161)</span>
+</div>
+<span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-secondary-fixed text-on-secondary-fixed font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-[13px]">verified</span>
+                  TSA Verificada
+                </span>
+</div>
+<div class="space-y-2">
+<div class="flex flex-col bg-surface-container-low p-space-sm rounded-lg gap-0.5">
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase">Proveedor TSA Autorizado</span>
+<span class="font-body-md text-body-md text-on-surface font-semibold">Entidad Oficial de Sellado de Tiempo BCE</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Certificación Mutua CAN · Res. 1928</span>
+</div>
+<div class="bg-surface-container-low p-space-sm rounded-lg flex flex-col gap-1">
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase">Timestamp UTC Certificado</span>
+<div class="flex items-center gap-2 font-data-mono text-title-sm text-on-surface">
+<span class="material-symbols-outlined text-secondary text-[20px]">timer</span>
+<span>2025-05-18T15:14:22.104Z</span>
+</div>
+<div class="flex items-center justify-between font-body-sm text-body-sm text-on-surface-variant pt-0.5">
+<span>Desviación: <strong class="text-on-surface">±0.002s</strong></span>
+<span>Sincronía: NTP Stratum 1</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Real-time OCSP / CRL Validation -->
+<div class="bg-surface-container-lowest rounded-xl p-space-md shadow-sm flex flex-col gap-space-sm">
+<div class="flex items-center justify-between pb-space-xs">
+<div class="flex items-center gap-space-sm">
+<div class="w-7 h-7 rounded-md bg-secondary text-on-secondary flex items-center justify-center">
+<span class="material-symbols-outlined text-[18px]">wifi_tethering</span>
+</div>
+<span class="font-title-sm text-title-sm text-on-surface">Verificación OCSP / CRL</span>
+</div>
+<span class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-secondary-fixed text-on-secondary-fixed font-data-mono text-label-sm font-semibold">
+<span class="w-2 h-2 rounded-full bg-secondary"></span>
+                  STATUS: GOOD
+                </span>
+</div>
+<div class="bg-surface-container-low p-space-sm rounded-lg flex flex-col gap-1.5">
+<div class="flex items-center justify-between text-body-sm">
+<span class="text-on-surface-variant">Servidor OCSP:</span>
+<span class="font-data-mono text-on-surface">ocsp.bce.fin.ec:443</span>
+</div>
+<div class="flex items-center justify-between text-body-sm">
+<span class="text-on-surface-variant">Latencia de Respuesta:</span>
+<span class="font-data-mono text-on-surface font-semibold text-secondary">14 ms (Caché Criptográfica)</span>
+</div>
+<div class="flex items-center justify-between text-body-sm">
+<span class="text-on-surface-variant">Nonce Criptográfico:</span>
+<span class="font-data-mono text-on-surface text-[11px]">0x9948271038df29</span>
+</div>
+<div class="flex items-center justify-between text-body-sm pt-1 border-t-0 bg-surface-container-lowest p-space-xs rounded">
+<span class="text-on-surface-variant font-label-sm text-label-sm">Próxima Actualización:</span>
+<span class="font-data-mono text-body-sm text-on-surface">19/05/2025 04:00 UTC</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Forensic Modal Footer Actions -->
+<div class="flex flex-wrap items-center justify-between gap-space-md bg-surface-container-low px-space-lg py-space-md mt-auto">
+<div class="flex items-center gap-space-sm min-w-0">
+<span class="material-symbols-outlined text-secondary text-[22px] shrink-0">verified_user</span>
+<p class="font-body-sm text-body-sm text-on-surface-variant line-clamp-2">
+            Certificación PKI conforme a <strong class="text-on-surface font-semibold">Ley de Comercio Electrónico Ecuador Art. 14</strong> y <strong class="text-on-surface font-semibold">Ley 27269 de Firmas Digitales Perú</strong>.
+          </p>
+</div>
+<div class="flex items-center gap-space-sm ml-auto">
+<button class="inline-flex items-center gap-1.5 px-4 py-2 rounded-lg bg-surface-container-lowest text-on-surface font-title-sm text-title-sm shadow-sm hover:bg-surface-container-high transition-colors" id="btn-recompute">
+<span class="material-symbols-outlined text-[18px] text-secondary">refresh</span>
+<span>Re-computar Firma (WebCrypto API)</span>
+</button>
+<button class="inline-flex items-center gap-2 px-5 py-2.5 rounded-lg bg-secondary text-on-secondary font-title-sm text-title-sm shadow-md hover:bg-secondary-container transition-all" id="btn-export-pdf">
+<span class="material-symbols-outlined text-[20px]">picture_as_pdf</span>
+<span>Exportar Ficha Pericial (PDF)</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+<script>
+    // Lightweight Micro-interactions for Modal Dialog
+    (function initCryptographicModal() {
+      const closeBtn = document.getElementById('btn-modal-close');
+      const modalContainer = document.getElementById('modal-container');
+      const copySigBtn = document.getElementById('copy-signature-btn');
+      const recomputeBtn = document.getElementById('btn-recompute');
+      const verifyOcspBtn = document.getElementById('btn-verify-ocsp');
+      const downloadCertBtn = document.getElementById('btn-download-cert');
+      const exportPdfBtn = document.getElementById('btn-export-pdf');
+
+      const rawSigText = "7c8a01f9b3c4d5e2a188394012ab9901fe23d56789aa1029384756c0b1a2d3e48990123456789abcdef0123456789abcdef0987654321fedcba0123456789abcdefa4b3c2d1e0f9a8b7c6d5e4f3a2b100112233445566778899aabbccddeeff0011229021839281928371928371928371928301928371928371928371928371928371ff00ea91b2c3d4e5f60718293a4b5c6d7e8f90a1b2c3d4e5f60718293a4b5c6d142536475869708192a3b4c5d6e7f8091a2b3c4d5e6f708192a3b4c5d6e7f809584738291029384756102938475610293847561029384756102938475610293899aa88bb77cc66dd55ee44ff330022110099887766554433221100ffeeddccbb";
+
+      // Copy signature raw string
+      if (copySigBtn) {
+        copySigBtn.addEventListener('click', () => {
+          navigator.clipboard.writeText(rawSigText).then(() => {
+            const originalHTML = copySigBtn.innerHTML;
+            copySigBtn.innerHTML = '<span class="material-symbols-outlined text-[15px]">done</span><span>¡Copiado!</span>';
+            setTimeout(() => { copySigBtn.innerHTML = originalHTML; }, 2000);
+          });
+        });
+      }
+
+      // Re-compute WebCrypto Simulation
+      if (recomputeBtn) {
+        recomputeBtn.addEventListener('click', () => {
+          const originalHTML = recomputeBtn.innerHTML;
+          recomputeBtn.innerHTML = '<span class="material-symbols-outlined text-[18px] animate-spin text-secondary">sync</span><span>Verificando con WebCrypto...</span>';
+          recomputeBtn.disabled = true;
+          setTimeout(() => {
+            recomputeBtn.innerHTML = '<span class="material-symbols-outlined text-[18px] text-secondary">check_circle</span><span>Matemáticamente Válido (0.8ms)</span>';
+            setTimeout(() => {
+              recomputeBtn.innerHTML = originalHTML;
+              recomputeBtn.disabled = false;
+            }, 2500);
+          }, 800);
+        });
+      }
+
+      // Live OCSP Refresh Simulation
+      if (verifyOcspBtn) {
+        verifyOcspBtn.addEventListener('click', () => {
+          const originalHTML = verifyOcspBtn.innerHTML;
+          verifyOcspBtn.innerHTML = '<span class="material-symbols-outlined text-[18px] animate-spin text-secondary">hourglass_empty</span><span>Consultando OCSP...</span>';
+          setTimeout(() => {
+            verifyOcspBtn.innerHTML = '<span class="material-symbols-outlined text-[18px] text-secondary">task_alt</span><span>OCSP Válido (11ms)</span>';
+            setTimeout(() => { verifyOcspBtn.innerHTML = originalHTML; }, 2500);
+          }, 900);
+        });
+      }
+
+      // Close handlers
+      const closeModal = () => {
+        modalContainer.classList.add('opacity-0', 'pointer-events-none');
+      };
+
+      if (closeBtn) closeBtn.addEventListener('click', closeModal);
+      
+      // Backdrop click dismiss
+      if (modalContainer) {
+        modalContainer.addEventListener('click', (e) => {
+          if (e.target === modalContainer) closeModal();
+        });
+      }
+
+      // Escape key dismiss
+      document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape' && !modalContainer.classList.contains('opacity-0')) {
+          closeModal();
+        }
+      });
+    })();
+  </script>
+</div></main></div></body></html>

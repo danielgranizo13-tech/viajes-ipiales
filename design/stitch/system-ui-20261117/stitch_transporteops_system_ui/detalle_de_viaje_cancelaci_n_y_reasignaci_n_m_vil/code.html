@@ -1,0 +1,424 @@
+<!DOCTYPE html>
+
+<html lang="es"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" name="viewport"/><meta content="mobile_tab" name="shell-type"/><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@500;600&amp;display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{width:100vw;margin:0;padding:0;}body{overscroll-behavior:none;}.pb-safe{padding-bottom:env(safe-area-inset-bottom,0px);}.pt-safe{padding-top:env(safe-area-inset-top,0px);}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { colors: { "on-secondary-fixed": "#00174b", "on-tertiary-fixed-variant": "#005323", "on-tertiary-fixed": "#00210a", "outline-variant": "#c5c6cd", "surface": "#f8f9ff", "error": "#ba1a1a", "surface-container-highest": "#d3e4fe", "on-secondary": "#ffffff", "surface-container-lowest": "#ffffff", "inverse-primary": "#bac7e1", "primary": "#000000", "on-secondary-fixed-variant": "#003ea8", "tertiary-fixed-dim": "#79db8d", "secondary-fixed-dim": "#b4c5ff", "inverse-on-surface": "#eaf1ff", "secondary": "#0051d5", "surface-container-low": "#eff4ff", "on-surface": "#0b1c30", "tertiary-fixed": "#95f8a7", "on-primary-container": "#77849c", "secondary-fixed": "#dbe1ff", "on-primary-fixed": "#0e1c2f", "primary-fixed": "#d6e3fe", "on-primary-fixed-variant": "#3a475c", "outline": "#75777d", "on-primary": "#ffffff", "surface-dim": "#cbdbf5", "surface-bright": "#f8f9ff", "inverse-surface": "#213145", "surface-tint": "#525f75", "secondary-container": "#316bf3", "primary-fixed-dim": "#bac7e1", "surface-container": "#e5eeff", "on-error": "#ffffff", "on-tertiary": "#ffffff", "tertiary-container": "#00210a", "tertiary": "#000000", "on-error-container": "#93000a", "error-container": "#ffdad6", "on-surface-variant": "#44474c", "on-tertiary-container": "#339650", "on-background": "#0b1c30", "on-secondary-container": "#fefcff", "primary-container": "#0e1c2f", "surface-variant": "#d3e4fe", "surface-container-high": "#dce9ff", "background": "#f8f9ff" }, borderRadius: { "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px" }, spacing: { "space-md": "1rem", "gutter": "1rem", "space-lg": "1.5rem", "margin-mobile": "1rem", "space-xs": "0.25rem", "gutter-mobile": "0.75rem", "margin": "1.5rem", "space-xl": "2rem", "space-sm": "0.5rem" }, fontFamily: { "code-md": ["JetBrains Mono"], "body-md": ["Inter"], "headline-xl-mobile": ["Inter"], "headline-lg": ["Inter"], "body-sm": ["Inter"], "headline-xl": ["Inter"], "code-sm": ["JetBrains Mono"], "title-sm": ["Inter"], "label-caps": ["Inter"], "headline-md": ["Inter"], "code-lg": ["JetBrains Mono"] }, fontSize: { "code-md": ["13px", { "lineHeight": "18px", "fontWeight": "500" }], "body-md": ["14px", { "lineHeight": "20px", "fontWeight": "400" }], "headline-xl-mobile": ["24px", { "lineHeight": "32px", "letterSpacing": "-0.01em", "fontWeight": "700" }], "headline-lg": ["24px", { "lineHeight": "32px", "letterSpacing": "-0.01em", "fontWeight": "600" }], "body-sm": ["12px", { "lineHeight": "16px", "fontWeight": "400" }], "headline-xl": ["32px", { "lineHeight": "40px", "letterSpacing": "-0.02em", "fontWeight": "700" }], "code-sm": ["11px", { "lineHeight": "16px", "fontWeight": "500" }], "title-sm": ["16px", { "lineHeight": "24px", "fontWeight": "600" }], "label-caps": ["11px", { "lineHeight": "16px", "letterSpacing": "0.05em", "fontWeight": "600" }], "headline-md": ["20px", { "lineHeight": "28px", "fontWeight": "600" }], "code-lg": ["16px", { "lineHeight": "24px", "fontWeight": "600" }] } } } };</script><style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head><body class="bg-surface font-body-md text-body-md text-on-surface flex flex-col min-h-screen"><header class="fixed top-0 w-full z-50 bg-surface/90 backdrop-blur-xl shadow-[0_1px_8px_rgba(11,28,48,0.06)] pt-safe"><div class="h-14 px-gutter-mobile flex items-center justify-between gap-space-sm"><div class="flex items-center gap-space-sm min-w-0 flex-1"><div class="w-7 h-7 rounded-lg bg-primary-container flex items-center justify-center shrink-0"><span class="material-symbols-outlined text-secondary text-[18px]">local_shipping</span></div><div class="flex flex-col min-w-0 leading-none"><span class="font-label-caps text-label-caps text-secondary uppercase tracking-wider truncate">TransporteOps</span><h1 class="font-title-sm text-title-sm text-on-surface font-semibold truncate">Viajes</h1></div></div><div class="flex items-center gap-space-xs shrink-0"><button aria-label="Alertas y Notificaciones" class="w-11 h-11 flex items-center justify-center rounded-full text-on-surface-variant hover:text-on-surface transition-colors relative"><span class="material-symbols-outlined text-[22px]">notifications</span><span class="absolute top-2.5 right-2.5 w-2 h-2 rounded-full bg-error"></span></button><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center shrink-0"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></div></header><main class="flex flex-col relative w-full pt-14 pb-20 bg-surface flex-1"><div class="flex flex-col w-full relative">
+<!-- Tarjeta Resumen Viaje de Fondo (VJ-2026-0011) -->
+<div class="px-margin-mobile pt-space-sm pb-space-md flex flex-col gap-space-md">
+<!-- Banner de Alerta Aduanera / Fronteriza Activa -->
+<div class="bg-surface-container-high rounded-xl p-space-sm flex items-center justify-between shadow-sm">
+<div class="flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-secondary text-[20px]">hub</span>
+<span class="font-body-sm text-body-sm text-on-surface font-medium">Control Binacional: DIAN / SUNAT</span>
+</div>
+<span class="font-code-sm text-code-sm px-2 py-0.5 rounded-full bg-secondary-fixed text-on-secondary-fixed font-semibold">TUMBES-EJE</span>
+</div>
+<!-- Tarjeta Principal de Viaje -->
+<div class="bg-surface-container-lowest rounded-xl p-space-md shadow-md flex flex-col gap-space-sm">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-space-xs">
+<span class="font-code-lg text-code-lg text-on-surface font-semibold tracking-tight">VJ-2026-0011</span>
+<span class="material-symbols-outlined text-on-surface-variant text-[18px]">verified</span>
+</div>
+<span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-surface-container-highest text-secondary font-label-caps text-label-caps uppercase font-bold">
+<span class="w-2 h-2 rounded-full bg-secondary animate-pulse"></span>
+          En Tránsito
+        </span>
+</div>
+<!-- Ruta Binacional -->
+<div class="flex items-center justify-between py-1">
+<div class="flex flex-col">
+<span class="font-label-caps text-label-caps text-on-surface-variant uppercase">Origen</span>
+<span class="font-title-sm text-title-sm text-on-surface font-bold">Ipiales (COL)</span>
+</div>
+<div class="flex flex-col items-center px-2 flex-1">
+<span class="font-code-sm text-code-sm text-secondary font-semibold">1,480 km</span>
+<div class="w-full flex items-center gap-1 my-1">
+<span class="w-2 h-2 rounded-full bg-secondary"></span>
+<div class="flex-1 h-1 bg-secondary-fixed rounded-full relative overflow-hidden">
+<div class="h-full bg-secondary w-2/3 rounded-full"></div>
+</div>
+<span class="w-2 h-2 rounded-full bg-outline-variant"></span>
+</div>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Paso Rumichaca</span>
+</div>
+<div class="flex flex-col items-end">
+<span class="font-label-caps text-label-caps text-on-surface-variant uppercase">Destino</span>
+<span class="font-title-sm text-title-sm text-on-surface font-bold">Lima (PER)</span>
+</div>
+</div>
+<!-- Recursos Asignados Actuales -->
+<div class="bg-surface-container-low rounded-lg p-space-sm grid grid-cols-2 gap-space-sm">
+<div class="flex items-center gap-space-xs">
+<div class="w-8 h-8 rounded bg-surface-container flex items-center justify-center">
+<span class="material-symbols-outlined text-on-surface text-[18px]">local_shipping</span>
+</div>
+<div class="flex flex-col min-w-0">
+<span class="font-label-caps text-label-caps text-on-surface-variant uppercase">Unidad</span>
+<span class="font-code-md text-code-md text-on-surface font-semibold truncate">WXQ-892</span>
+</div>
+</div>
+<div class="flex items-center gap-space-xs">
+<div class="w-8 h-8 rounded bg-surface-container flex items-center justify-center">
+<span class="material-symbols-outlined text-on-surface text-[18px]">badge</span>
+</div>
+<div class="flex flex-col min-w-0">
+<span class="font-label-caps text-label-caps text-on-surface-variant uppercase">Conductor</span>
+<span class="font-body-md text-body-md text-on-surface font-semibold truncate">M. Valencia</span>
+</div>
+</div>
+</div>
+<!-- Botones de Acción de Fondo (Quick Triggers) -->
+<div class="grid grid-cols-2 gap-space-sm pt-space-xs">
+<button class="w-full py-2.5 px-space-sm rounded-lg bg-secondary text-on-secondary font-title-sm text-title-sm font-semibold flex items-center justify-center gap-1.5 shadow-sm active:scale-95 transition-transform" id="trigger-reassign">
+<span class="material-symbols-outlined text-[18px]">sync_alt</span>
+          Reasignar
+        </button>
+<button class="w-full py-2.5 px-space-sm rounded-lg bg-surface-container-highest text-error font-title-sm text-title-sm font-semibold flex items-center justify-center gap-1.5 active:scale-95 transition-transform" id="trigger-cancel">
+<span class="material-symbols-outlined text-[18px]">cancel</span>
+          Cancelar
+        </button>
+</div>
+</div>
+<!-- Extracto de Auditoría y Bitácora Operativa -->
+<div class="bg-surface-container-lowest rounded-xl p-space-md shadow-sm flex flex-col gap-space-sm">
+<div class="flex items-center justify-between pb-1">
+<h2 class="font-title-sm text-title-sm text-on-surface font-bold flex items-center gap-1.5">
+<span class="material-symbols-outlined text-secondary text-[20px]">history_edu</span>
+          Registro de Auditoría en Vivo
+        </h2>
+<span class="font-code-sm text-code-sm text-on-surface-variant">2 Eventos</span>
+</div>
+<!-- Evento 1: Reasignación Previa Auditada -->
+<div class="flex gap-space-sm items-start">
+<div class="w-7 h-7 rounded-full bg-secondary-fixed flex items-center justify-center shrink-0 mt-0.5">
+<span class="material-symbols-outlined text-secondary text-[16px]">swap_horiz</span>
+</div>
+<div class="flex flex-col min-w-0 flex-1">
+<div class="flex items-center justify-between">
+<span class="font-body-md text-body-md text-on-surface font-semibold">Carlos Mendoza (Supervisor)</span>
+<span class="font-code-sm text-code-sm text-on-surface-variant">10:42 AM</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-0.5">
+            Viaje reasignado por Carlos Mendoza · Motivo: <strong class="text-on-surface">Falla de suspensión en WXQ-892</strong>
+</p>
+<div class="mt-1 flex items-center gap-2">
+<span class="font-code-sm text-code-sm px-2 py-0.5 rounded bg-surface-container text-on-surface font-medium">Acta #AUD-4921</span>
+<span class="font-body-sm text-body-sm text-tertiary-container font-semibold">Validado GPS</span>
+</div>
+</div>
+</div>
+<!-- Separador visual -->
+<div class="h-px bg-surface-container-high my-1"></div>
+<!-- Evento 2: Previo Cancelado -->
+<div class="flex gap-space-sm items-start">
+<div class="w-7 h-7 rounded-full bg-error-container flex items-center justify-center shrink-0 mt-0.5">
+<span class="material-symbols-outlined text-error text-[16px]">cancel</span>
+</div>
+<div class="flex flex-col min-w-0 flex-1">
+<div class="flex items-center justify-between">
+<span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-error-container text-error font-label-caps text-label-caps font-bold">
+<span class="material-symbols-outlined text-[13px]">block</span>
+              Cancelado Previo
+            </span>
+<span class="font-code-sm text-code-sm text-on-surface-variant">08:15 AM</span>
+</div>
+<p class="font-body-sm text-body-sm text-error font-medium mt-1">
+            Anulación de Manifiesto VJ-2026-0004 por discrepancia en precintos aduaneros SUNAT.
+          </p>
+</div>
+</div>
+</div>
+</div>
+<!-- HOJA INFERIOR TÁCTIL (BOTTOM SHEET MODAL) -->
+<div class="sticky bottom-0 z-40 w-full bg-surface-container-lowest rounded-t-3xl shadow-[0_-8px_30px_rgba(11,28,48,0.18)] flex flex-col pt-space-xs pb-space-lg transition-all duration-300" id="bottom-sheet">
+<!-- Drag Handle Táctil -->
+<div class="w-full flex items-center justify-center py-2 cursor-pointer" id="sheet-handle">
+<div class="w-12 h-1.5 rounded-full bg-outline-variant"></div>
+</div>
+<div class="px-margin-mobile flex flex-col gap-space-md">
+<!-- Selector de Pestañas Superiores -->
+<div class="bg-surface-container-low p-1 rounded-xl flex items-center justify-between">
+<button class="flex-1 py-2 px-space-sm rounded-lg bg-surface-container-lowest text-secondary font-title-sm text-title-sm font-bold shadow-sm transition-all flex items-center justify-center gap-1.5" id="tab-btn-reassign">
+<span class="material-symbols-outlined text-[18px]">sync_alt</span>
+          Reasignar viaje
+        </button>
+<button class="flex-1 py-2 px-space-sm rounded-lg text-on-surface-variant font-title-sm text-title-sm font-semibold hover:text-on-surface transition-all flex items-center justify-center gap-1.5" id="tab-btn-cancel">
+<span class="material-symbols-outlined text-[18px]">cancel</span>
+          Cancelar viaje
+        </button>
+</div>
+<!-- CONTENIDO PESTAÑA 1: REASIGNAR VIAJE -->
+<div class="flex flex-col gap-space-md" id="panel-reassign">
+<!-- Comparativa Compacta Unidad Actual vs Nueva -->
+<div class="bg-surface-container-low rounded-xl p-space-sm flex items-center justify-between gap-space-xs">
+<!-- Actual -->
+<div class="flex-1 flex flex-col bg-surface-container-lowest p-space-xs rounded-lg">
+<span class="font-label-caps text-label-caps text-error font-bold uppercase">Unidad Actual</span>
+<span class="font-code-lg text-code-lg text-on-surface font-bold">WXQ-892</span>
+<span class="font-body-sm text-body-sm text-error flex items-center gap-0.5 mt-0.5">
+<span class="material-symbols-outlined text-[14px]">warning</span>
+              Falla mecánica
+            </span>
+</div>
+<div class="w-8 h-8 rounded-full bg-secondary-fixed flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-secondary text-[20px]">arrow_forward</span>
+</div>
+<!-- Nueva Unidad Seleccionada Dinámicamente -->
+<div class="flex-1 flex flex-col bg-surface-container-highest p-space-xs rounded-lg">
+<span class="font-label-caps text-label-caps text-secondary font-bold uppercase">Nueva Asignación</span>
+<span class="font-code-lg text-code-lg text-secondary font-bold" id="selected-truck-preview">TKB-441</span>
+<span class="font-body-sm text-body-sm text-on-tertiary-container flex items-center gap-0.5 mt-0.5 font-medium">
+<span class="material-symbols-outlined text-[14px]">check_circle</span>
+              Apto para ruta
+            </span>
+</div>
+</div>
+<!-- Lista de Vehículos Disponibles con Semáforos Explícitos -->
+<div class="flex flex-col gap-space-xs">
+<label class="font-title-sm text-title-sm text-on-surface font-bold flex items-center justify-between">
+<span>Seleccionar Vehículo Sustituto</span>
+<span class="font-label-caps text-label-caps text-on-surface-variant font-normal">Requisito Binacional</span>
+</label>
+<!-- Opción Vehículo 1: TKB-441 (Disponible - Seleccionada) -->
+<div class="flex items-center justify-between p-space-sm rounded-xl bg-surface-container-lowest shadow-sm cursor-pointer hover:bg-surface-container-low transition-colors">
+<div class="flex items-center gap-space-sm">
+<div class="w-4 h-4 rounded-full bg-secondary flex items-center justify-center">
+<div class="w-1.5 h-1.5 rounded-full bg-on-secondary"></div>
+</div>
+<div class="flex flex-col">
+<div class="flex items-center gap-2">
+<span class="font-code-md text-code-md text-on-surface font-bold">TKB-441</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Kenworth T680</span>
+</div>
+<!-- Semáforo Verde Explícito -->
+<span class="font-body-sm text-body-sm font-semibold flex items-center gap-1 text-on-tertiary-container mt-0.5">
+<span class="w-2 h-2 rounded-full bg-tertiary-fixed-dim"></span>
+                  Disponible en patio
+                </span>
+</div>
+</div>
+<span class="material-symbols-outlined text-secondary text-[22px]">radio_button_checked</span>
+</div>
+<!-- Opción Vehículo 2: NVZ-105 (Bloqueado - Mantenimiento) -->
+<div class="flex items-center justify-between p-space-sm rounded-xl bg-surface-container-low opacity-75 cursor-not-allowed">
+<div class="flex items-center gap-space-sm">
+<div class="w-4 h-4 rounded-full bg-surface-variant flex items-center justify-center"></div>
+<div class="flex flex-col">
+<div class="flex items-center gap-2">
+<span class="font-code-md text-code-md text-on-surface-variant font-bold line-through">NVZ-105</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Volvo FH540</span>
+</div>
+<!-- Semáforo Rojo Explícito y Motivo -->
+<span class="font-body-sm text-body-sm font-semibold flex items-center gap-1 text-error mt-0.5">
+<span class="w-2 h-2 rounded-full bg-error"></span>
+                  No disponible · En mantenimiento
+                </span>
+</div>
+</div>
+<span class="material-symbols-outlined text-outline text-[20px]">lock</span>
+</div>
+</div>
+<!-- Lista de Conductores de Reemplazo con Semáforos -->
+<div class="flex flex-col gap-space-xs">
+<label class="font-title-sm text-title-sm text-on-surface font-bold">
+            Asignar Conductor Certificado
+          </label>
+<!-- Conductor 1: Andrés Jaramillo (Disponible) -->
+<div class="flex items-center justify-between p-space-sm rounded-xl bg-surface-container-lowest shadow-sm cursor-pointer">
+<div class="flex items-center gap-space-sm">
+<div class="w-8 h-8 rounded-full bg-surface-container-highest flex items-center justify-center font-bold text-secondary text-body-sm">
+                AJ
+              </div>
+<div class="flex flex-col">
+<span class="font-body-md text-body-md text-on-surface font-semibold">Andrés Jaramillo</span>
+<!-- Semáforo Verde -->
+<span class="font-body-sm text-body-sm font-semibold flex items-center gap-1 text-on-tertiary-container mt-0.5">
+<span class="w-2 h-2 rounded-full bg-tertiary-fixed-dim"></span>
+                  Disponible (Licencia A-III-C vigente)
+                </span>
+</div>
+</div>
+<span class="material-symbols-outlined text-secondary text-[22px]">radio_button_checked</span>
+</div>
+<!-- Conductor 2: C. Benavides (Ocupado - Rojo) -->
+<div class="flex items-center justify-between p-space-sm rounded-xl bg-surface-container-low opacity-75 cursor-not-allowed">
+<div class="flex items-center gap-space-sm">
+<div class="w-8 h-8 rounded-full bg-surface-container flex items-center justify-center font-bold text-outline text-body-sm">
+                CB
+              </div>
+<div class="flex flex-col">
+<span class="font-body-md text-body-md text-on-surface-variant font-medium">C. Benavides</span>
+<!-- Semáforo Rojo -->
+<span class="font-body-sm text-body-sm font-semibold flex items-center gap-1 text-error mt-0.5">
+<span class="w-2 h-2 rounded-full bg-error"></span>
+                  Ocupado en VJ-2026-0008
+                </span>
+</div>
+</div>
+<span class="material-symbols-outlined text-outline text-[20px]">lock</span>
+</div>
+</div>
+<!-- Campo Obligatorio Motivo Reasignación -->
+<div class="flex flex-col gap-1">
+<label class="font-title-sm text-title-sm text-on-surface font-bold flex items-center justify-between" for="reassign-reason">
+<span>Motivo de la reasignación <span class="text-error">*</span></span>
+<span class="font-label-caps text-label-caps text-secondary uppercase font-semibold">Auditoría DIAN</span>
+</label>
+<div class="relative">
+<textarea class="w-full bg-surface-container-lowest rounded-xl p-space-sm font-body-md text-body-md text-on-surface shadow-sm focus:outline-none focus:bg-surface-container-highest/20 transition-all placeholder:text-on-surface-variant/60" id="reassign-reason" placeholder="Especifique reporte técnico de falla o decisión de despacho..." rows="2"></textarea>
+</div>
+<span class="font-body-sm text-body-sm text-on-surface-variant">
+            Quedará registrado con firma digital del Administrador / Supervisor activo.
+          </span>
+</div>
+<!-- Botón Azul Confirmar Reasignación -->
+<button class="w-full py-3.5 px-space-md rounded-xl bg-secondary text-on-secondary font-title-sm text-title-sm font-bold flex items-center justify-center gap-2 shadow-md active:scale-[0.98] transition-transform" id="btn-submit-reassign">
+<span class="material-symbols-outlined text-[20px]">verified</span>
+          Confirmar reasignación
+        </button>
+</div>
+<!-- CONTENIDO PESTAÑA 2: CANCELAR VIAJE (Colapsable / Oculto por defecto o conmutable) -->
+<div class="hidden flex-col gap-space-md" id="panel-cancel">
+<!-- Advertencia en Ámbar (#B45309) -->
+<div class="bg-surface-container-high rounded-xl p-space-md flex gap-space-sm shadow-sm">
+<div class="w-8 h-8 rounded-full bg-secondary-fixed flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-on-secondary-fixed-variant text-[20px]">warning</span>
+</div>
+<div class="flex flex-col flex-1">
+<span class="font-title-sm text-title-sm text-on-secondary-fixed font-bold">Alerta Crítica de Cancelación</span>
+<p class="font-body-md text-body-md text-on-secondary-fixed-variant mt-1 leading-relaxed">
+              El viaje ya superó la etapa de carga. Cancelar libera recursos y exige acta de descarga y notificación a aduanas binacionales.
+            </p>
+</div>
+</div>
+<!-- Protocolo de Devolución -->
+<div class="bg-surface-container-low rounded-xl p-space-sm flex flex-col gap-2">
+<span class="font-label-caps text-label-caps text-on-surface-variant uppercase font-semibold">Requerimientos inmediatos</span>
+<div class="flex items-center gap-2 text-on-surface font-body-sm text-body-sm">
+<span class="material-symbols-outlined text-error text-[18px]">check_box</span>
+<span>Retorno de mercadería a Zona Primaria Aduanera</span>
+</div>
+<div class="flex items-center gap-2 text-on-surface font-body-sm text-body-sm">
+<span class="material-symbols-outlined text-error text-[18px]">check_box</span>
+<span>Ruptura y peritaje de precinto de seguridad</span>
+</div>
+</div>
+<!-- Motivo de Cancelación Forzosa -->
+<div class="flex flex-col gap-1">
+<label class="font-title-sm text-title-sm text-on-surface font-bold" for="cancel-reason">
+            Motivo documentado de cancelación <span class="text-error">*</span>
+</label>
+<textarea class="w-full bg-surface-container-lowest rounded-xl p-space-sm font-body-md text-body-md text-on-surface shadow-sm focus:outline-none placeholder:text-on-surface-variant/60" id="cancel-reason" placeholder="Indicar razón justificada para la anulación..." rows="2"></textarea>
+</div>
+<!-- Botón Rojo Cancelar Viaje -->
+<button class="w-full py-3.5 px-space-md rounded-xl bg-error text-on-error font-title-sm text-title-sm font-bold flex items-center justify-center gap-2 shadow-md active:scale-[0.98] transition-transform" id="btn-submit-cancel">
+<span class="material-symbols-outlined text-[20px]">delete_forever</span>
+          Cancelar viaje y anular manifiesto
+        </button>
+</div>
+</div>
+</div>
+<!-- Toast Notificación de Éxito / Feedback táctil interactivo -->
+<div class="fixed top-16 left-4 right-4 z-50 bg-inverse-surface text-inverse-on-surface p-space-sm rounded-xl shadow-xl flex items-center justify-between opacity-0 pointer-events-none transition-all duration-300 transform -translate-y-2" id="toast-feedback">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-tertiary-fixed text-[22px]">check_circle</span>
+<span class="font-body-md text-body-md font-medium" id="toast-text">Reasignación procesada correctamente</span>
+</div>
+<button class="text-inverse-on-surface/80 hover:text-inverse-on-surface" id="toast-close">
+<span class="material-symbols-outlined text-[18px]">close</span>
+</button>
+</div>
+</div>
+<script>
+  (function initLogisticsSheet() {
+    const tabReassign = document.getElementById('tab-btn-reassign');
+    const tabCancel = document.getElementById('tab-btn-cancel');
+    const panelReassign = document.getElementById('panel-reassign');
+    const panelCancel = document.getElementById('panel-cancel');
+    
+    const triggerReassign = document.getElementById('trigger-reassign');
+    const triggerCancel = document.getElementById('trigger-cancel');
+    const sheet = document.getElementById('bottom-sheet');
+    const toast = document.getElementById('toast-feedback');
+    const toastText = document.getElementById('toast-text');
+    const toastClose = document.getElementById('toast-close');
+    
+    const btnSubmitReassign = document.getElementById('btn-submit-reassign');
+    const btnSubmitCancel = document.getElementById('btn-submit-cancel');
+
+    function showReassignTab() {
+      tabReassign.classList.add('bg-surface-container-lowest', 'text-secondary', 'shadow-sm', 'font-bold');
+      tabReassign.classList.remove('text-on-surface-variant');
+      tabCancel.classList.remove('bg-surface-container-lowest', 'text-error', 'shadow-sm', 'font-bold');
+      tabCancel.classList.add('text-on-surface-variant');
+      
+      panelReassign.classList.remove('hidden');
+      panelReassign.classList.add('flex');
+      panelCancel.classList.add('hidden');
+      panelCancel.classList.remove('flex');
+    }
+
+    function showCancelTab() {
+      tabCancel.classList.add('bg-surface-container-lowest', 'text-error', 'shadow-sm', 'font-bold');
+      tabCancel.classList.remove('text-on-surface-variant');
+      tabReassign.classList.remove('bg-surface-container-lowest', 'text-secondary', 'shadow-sm', 'font-bold');
+      tabReassign.classList.add('text-on-surface-variant');
+
+      panelCancel.classList.remove('hidden');
+      panelCancel.classList.add('flex');
+      panelReassign.classList.add('hidden');
+      panelReassign.classList.remove('flex');
+    }
+
+    function showToast(message, isError) {
+      toastText.textContent = message;
+      toast.classList.remove('opacity-0', 'pointer-events-none', '-translate-y-2');
+      toast.classList.add('opacity-100', 'translate-y-0');
+      
+      setTimeout(() => {
+        toast.classList.add('opacity-0', 'pointer-events-none', '-translate-y-2');
+        toast.classList.remove('opacity-100', 'translate-y-0');
+      }, 3500);
+    }
+
+    if (tabReassign) tabReassign.addEventListener('click', showReassignTab);
+    if (tabCancel) tabCancel.addEventListener('click', showCancelTab);
+
+    if (triggerReassign) {
+      triggerReassign.addEventListener('click', () => {
+        showReassignTab();
+        sheet.scrollIntoView({ behavior: 'smooth' });
+      });
+    }
+
+    if (triggerCancel) {
+      triggerCancel.addEventListener('click', () => {
+        showCancelTab();
+        sheet.scrollIntoView({ behavior: 'smooth' });
+      });
+    }
+
+    if (btnSubmitReassign) {
+      btnSubmitReassign.addEventListener('click', () => {
+        showToast('¡Unidad TKB-441 y Conductor asignados con éxito!');
+      });
+    }
+
+    if (btnSubmitCancel) {
+      btnSubmitCancel.addEventListener('click', () => {
+        showToast('Viaje VJ-2026-0011 cancelado. Acta generada.', true);
+      });
+    }
+
+    if (toastClose) {
+      toastClose.addEventListener('click', () => {
+        toast.classList.add('opacity-0', 'pointer-events-none', '-translate-y-2');
+      });
+    }
+  })();
+</script></main><nav class="fixed bottom-0 w-full z-50 pb-safe bg-surface/95 backdrop-blur-xl shadow-[0_-2px_12px_rgba(11,28,48,0.05)]" data-active-classes="text-secondary font-semibold"><div class="flex items-center justify-around h-16 px-space-xs"><a class="flex flex-col items-center justify-center min-w-[56px] h-12 text-on-surface-variant hover:text-on-surface transition-colors" data-path="inicio" href="#"><span class="material-symbols-outlined text-[22px]">grid_view</span><span class="font-body-sm text-body-sm tracking-tight text-[11px]">Inicio</span></a><a class="flex flex-col items-center justify-center min-w-[56px] h-12 text-on-surface-variant hover:text-on-surface transition-colors" data-path="flota" href="#"><span class="material-symbols-outlined text-[22px]">rv_hookup</span><span class="font-body-sm text-body-sm tracking-tight text-[11px]">Flota</span></a><a aria-current="page" class="flex flex-col items-center justify-center min-w-[56px] h-12 transition-colors text-secondary font-semibold" data-path="viajes" href="#"><span class="material-symbols-outlined text-[22px]">route</span><span class="font-body-sm text-body-sm tracking-tight text-[11px]">Viajes</span></a><a class="flex flex-col items-center justify-center min-w-[56px] h-12 text-on-surface-variant hover:text-on-surface transition-colors" data-path="maestros" href="#"><span class="material-symbols-outlined text-[22px]">inventory_2</span><span class="font-body-sm text-body-sm tracking-tight text-[11px]">Maestros</span></a><a class="flex flex-col items-center justify-center min-w-[56px] h-12 text-on-surface-variant hover:text-on-surface transition-colors" data-path="mas" href="#"><span class="material-symbols-outlined text-[22px]">more_horiz</span><span class="font-body-sm text-body-sm tracking-tight text-[11px]">Más</span></a></div></nav></body></html>

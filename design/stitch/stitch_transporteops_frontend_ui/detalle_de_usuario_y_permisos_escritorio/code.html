@@ -1,0 +1,631 @@
+<!DOCTYPE html>
+
+<html lang="es"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_dashboard" name="shell-type"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config={"darkMode":"class","theme":{"extend":{"colors":{"on-primary-container":"#77849c","background":"#f8f9ff","surface-dim":"#cbdbf5","surface":"#f8f9ff","on-surface-variant":"#44474c","outline-variant":"#c5c6cd","primary":"#000000","inverse-on-surface":"#eaf1ff","primary-fixed-dim":"#bac7e1","tertiary-container":"#00164e","surface-bright":"#f8f9ff","surface-variant":"#d3e4fe","surface-tint":"#525f75","on-background":"#0b1c30","on-secondary-fixed":"#00174b","primary-fixed":"#d6e3fe","error-container":"#ffdad6","surface-container-low":"#eff4ff","on-secondary":"#ffffff","on-secondary-fixed-variant":"#003ea8","on-tertiary-container":"#6780d3","error":"#ba1a1a","on-tertiary-fixed-variant":"#264191","on-primary-fixed-variant":"#3a475c","secondary-fixed":"#dbe1ff","on-tertiary-fixed":"#00164e","on-error":"#ffffff","on-primary":"#ffffff","tertiary-fixed":"#dce1ff","inverse-primary":"#bac7e1","secondary-fixed-dim":"#b4c5ff","on-primary-fixed":"#0e1c2f","on-tertiary":"#ffffff","outline":"#75777d","surface-container":"#e5eeff","surface-container-high":"#dce9ff","tertiary":"#000000","on-error-container":"#93000a","secondary":"#0051d5","on-surface":"#0b1c30","surface-container-highest":"#d3e4fe","secondary-container":"#316bf3","tertiary-fixed-dim":"#b6c4ff","primary-container":"#0e1c2f","on-secondary-container":"#fefcff","inverse-surface":"#213145","surface-container-lowest":"#ffffff"},"borderRadius":{"DEFAULT":"0.25rem","lg":"0.5rem","xl":"0.75rem","full":"9999px"},"spacing":{"space-xl":"2rem","space-md":"1rem","margin":"1rem","gutter":"1rem","space-sm":"0.5rem","space-lg":"1.5rem","space-2xl":"3rem","gutter-desktop":"1.5rem","margin-desktop":"2rem","space-xs":"0.25rem"},"fontFamily":{"headline-lg":["Inter"],"data-mono":["JetBrains Mono"],"label-sm":["Inter"],"headline-xl":["Inter"],"body-md":["Inter"],"label-lg":["Inter"],"title-md":["Inter"],"title-sm":["Inter"],"headline-xl-mobile":["Inter"],"body-sm":["Inter"],"headline-lg-mobile":["Inter"],"body-lg":["Inter"],"label-md":["Inter"]},"fontSize":{"headline-lg":["24px",{"lineHeight":"32px","letterSpacing":"-0.01em","fontWeight":"600"}],"data-mono":["13px",{"lineHeight":"18px","fontWeight":"500"}],"label-sm":["11px",{"lineHeight":"14px","letterSpacing":"0.04em","fontWeight":"700"}],"headline-xl":["36px",{"lineHeight":"44px","letterSpacing":"-0.02em","fontWeight":"700"}],"body-md":["14px",{"lineHeight":"20px","fontWeight":"400"}],"label-lg":["14px",{"lineHeight":"20px","fontWeight":"500"}],"title-md":["18px",{"lineHeight":"24px","fontWeight":"600"}],"title-sm":["16px",{"lineHeight":"22px","fontWeight":"600"}],"headline-xl-mobile":["28px",{"lineHeight":"36px","letterSpacing":"-0.01em","fontWeight":"700"}],"body-sm":["12px",{"lineHeight":"16px","fontWeight":"400"}],"headline-lg-mobile":["20px",{"lineHeight":"28px","fontWeight":"600"}],"body-lg":["16px",{"lineHeight":"24px","fontWeight":"400"}],"label-md":["12px",{"lineHeight":"16px","letterSpacing":"0.02em","fontWeight":"600"}]}}}}</script></head><body class="bg-surface font-body-md text-body-md text-on-surface antialiased"><aside class="fixed left-0 top-0 h-full w-72 bg-surface-container-low z-50 flex flex-col justify-between shadow-[0_1px_8px_rgba(0,0,0,0.04)]"><div class="flex flex-col"><div class="h-16 px-space-md flex items-center gap-space-sm bg-surface-container-low"><div class="w-9 h-9 rounded-lg bg-primary-container flex items-center justify-center text-on-secondary shadow-sm"><span class="material-symbols-outlined text-[20px]">local_shipping</span></div><div class="flex flex-col"><span class="font-title-sm text-title-sm tracking-tight text-on-surface font-bold">TransporteOps</span><span class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider">CAN Ecuador - Perú</span></div></div><div class="px-space-md py-space-sm"><div class="p-space-sm rounded-lg bg-surface-container-lowest shadow-[0_1px_3px_0_rgba(15,23,42,0.05)]"><div class="flex items-center justify-between text-on-surface-variant mb-space-xs"><span class="font-label-sm text-label-sm uppercase tracking-wide">Eje Logístico Activo</span><span class="material-symbols-outlined text-[14px]">swap_horiz</span></div><div class="flex items-center gap-space-xs"><span class="material-symbols-outlined text-secondary text-[16px]">alt_route</span><span class="font-data-mono text-data-mono font-semibold text-on-surface truncate">UIO-IPI-HUA-LIM</span></div><p class="font-body-sm text-body-sm text-on-surface-variant mt-space-xs truncate">Quito · Ipiales · Huaquillas · Lima</p></div></div><nav class="flex flex-col px-space-md mt-space-xs space-y-1" data-active-classes="bg-primary-container text-on-secondary font-semibold shadow-sm"><div class="pt-space-xs pb-space-xs"><span class="px-space-sm font-label-sm text-label-sm uppercase tracking-wider text-on-surface-variant font-bold">Operaciones y Gestión</span></div><a class="flex items-center px-space-sm py-2 rounded-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" data-path="inicio" href="#"><span class="font-label-lg text-label-lg">Inicio</span></a><a class="flex items-center px-space-sm py-2 rounded-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" data-path="tablero-de-disponibilidad" href="#"><span class="font-label-lg text-label-lg">Tablero de disponibilidad</span></a><a class="flex items-center px-space-sm py-2 rounded-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" data-path="planificacion-de-viajes" href="#"><span class="font-label-lg text-label-lg">Planificación de viajes</span></a><a class="flex items-center px-space-sm py-2 rounded-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" data-path="seguimiento-de-viajes" href="#"><span class="font-label-lg text-label-lg">Seguimiento de viajes</span></a><a class="flex items-center px-space-sm py-2 rounded-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" data-path="contabilidad" href="#"><span class="font-label-lg text-label-lg">Contabilidad</span></a><div class="pt-space-sm pb-space-xs"><span class="px-space-sm font-label-sm text-label-sm uppercase tracking-wider text-on-surface-variant font-bold">Configuración Base</span></div><a class="flex items-center px-space-sm py-2 rounded-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" data-path="maestros" href="#"><span class="font-label-lg text-label-lg">Maestros</span></a><a class="flex items-center px-space-sm py-2 rounded-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" data-path="reportes" href="#"><span class="font-label-lg text-label-lg">Reportes</span></a><a class="flex items-center px-space-sm py-2 rounded-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" data-path="usuarios-y-auditoria" href="#"><span class="font-label-lg text-label-lg">Usuarios y auditoría</span></a></nav></div><div class="p-space-md"><div class="p-space-sm rounded-lg bg-surface-container flex items-center justify-between"><div class="flex items-center gap-space-xs"><span class="material-symbols-outlined text-secondary text-[18px]">hub</span><div class="flex flex-col"><span class="font-label-sm text-label-sm text-on-surface font-semibold">Nodo Control CAN</span><span class="font-body-sm text-body-sm text-on-surface-variant">Huaquillas - Tumbes</span></div></div><div class="w-2.5 h-2.5 rounded-full bg-secondary"></div></div></div></aside><div class="pl-72"><header class="fixed top-0 left-72 right-0 h-16 bg-surface/80 backdrop-blur-xl shadow-[0_1px_8px_rgba(0,0,0,0.04)] z-40 flex items-center justify-between px-space-lg"><div class="flex items-center gap-space-lg"><div class="flex items-center gap-space-xs bg-surface-container-lowest px-space-sm py-1.5 rounded-lg shadow-[0_1px_3px_0_rgba(15,23,42,0.05)] w-80"><span class="material-symbols-outlined text-on-surface-variant text-[18px]">search</span><input class="w-full bg-transparent text-on-surface placeholder:text-on-surface-variant outline-none font-body-sm text-body-sm" placeholder="Buscar viaje, placa, conductor, MIC/DTA..." type="text"/></div><div class="hidden xl:flex items-center gap-space-xs px-space-sm py-1 bg-surface-container-lowest rounded-full shadow-[0_1px_3px_0_rgba(15,23,42,0.05)]"><span class="font-label-sm text-label-sm uppercase text-on-surface-variant font-bold pr-1">Flota Binacional:</span><span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-surface-container text-on-surface font-data-mono text-data-mono font-semibold"><span class="w-2 h-2 rounded-full bg-secondary"></span>42 Disp.</span><span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-surface-container text-on-surface font-data-mono text-data-mono font-semibold"><span class="w-2 h-2 rounded-full bg-outline"></span>18 24-48h</span><span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-surface-container text-on-surface font-data-mono text-data-mono font-semibold"><span class="w-2 h-2 rounded-full bg-error"></span>5 En aduana</span></div></div><div class="flex items-center gap-space-md"><div class="flex items-center gap-space-xs"><button class="w-9 h-9 rounded-lg flex items-center justify-center text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" type="button"><span class="material-symbols-outlined text-[20px]">notifications</span></button><button class="w-9 h-9 rounded-lg flex items-center justify-center text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" type="button"><span class="material-symbols-outlined text-[20px]">help</span></button></div><div class="h-6 w-px bg-surface-container-high"></div><div class="flex items-center gap-space-sm"><div class="flex flex-col text-right"><span class="font-label-md text-label-md text-on-surface font-semibold leading-tight">Carlos Mendoza</span><span class="font-body-sm text-body-sm text-on-surface-variant leading-tight">Sup. Operaciones</span></div><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></div></header><main class="relative w-full pt-16 bg-surface px-gutter-desktop py-space-lg"><div class="flex flex-col w-full gap-space-lg">
+<!-- Top Navigation & Action Bar -->
+<section class="flex flex-col lg:flex-row lg:items-center justify-between gap-space-md">
+<div class="flex flex-col gap-space-xs">
+<nav class="flex items-center gap-space-xs text-on-surface-variant font-label-md text-label-md">
+<a class="hover:text-secondary transition-colors" href="#">Configuración Base</a>
+<span class="material-symbols-outlined text-[14px]">chevron_right</span>
+<a class="hover:text-secondary transition-colors" href="#">Usuarios y Auditoría</a>
+<span class="material-symbols-outlined text-[14px]">chevron_right</span>
+<span class="text-on-surface font-semibold">Carlos Mendoza</span>
+<span class="font-data-mono text-data-mono px-2 py-0.5 rounded-full bg-surface-container text-on-surface font-semibold ml-1">USR-001</span>
+</nav>
+<div class="flex items-center gap-space-sm">
+<span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-surface-container-high text-secondary font-label-sm text-label-sm font-semibold">
+<span class="w-2 h-2 rounded-full bg-secondary animate-pulse"></span>
+          ACTIVO · EN LÍNEA
+        </span>
+<span class="font-body-sm text-body-sm text-on-surface-variant flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px]">laptop_mac</span>
+          MacBook Pro · IP: <span class="font-data-mono text-data-mono font-semibold text-on-surface">190.152.44.12</span> (Hoy 07:45 AM)
+        </span>
+</div>
+</div>
+<!-- Action Toolbar -->
+<div class="flex items-center flex-wrap gap-space-sm">
+<button class="inline-flex items-center gap-1.5 px-3 py-2 rounded-lg bg-surface-container-lowest text-on-surface font-label-md text-label-md hover:bg-surface-container-high transition-colors shadow-sm" type="button">
+<span class="material-symbols-outlined text-[18px]">key</span>
+        Restablecer Contraseña
+      </button>
+<button class="inline-flex items-center gap-1.5 px-3 py-2 rounded-lg bg-surface-container-lowest text-on-surface font-label-md text-label-md hover:bg-surface-container-high transition-colors shadow-sm" type="button">
+<span class="material-symbols-outlined text-[18px]">power_settings_new</span>
+        Revocar Sesiones
+        <span class="px-1.5 py-0.2 rounded-full bg-surface-container-high font-data-mono text-data-mono text-xs">1</span>
+</button>
+<button class="inline-flex items-center gap-1.5 px-3 py-2 rounded-lg bg-error-container text-on-error-container font-label-md text-label-md hover:opacity-90 transition-opacity" type="button">
+<span class="material-symbols-outlined text-[18px]">block</span>
+        Suspender Usuario
+      </button>
+<button class="inline-flex items-center gap-2 px-4 py-2.5 rounded-lg bg-secondary text-on-secondary font-title-sm text-title-sm shadow hover:bg-secondary-container transition-colors" id="btn-save-permissions" type="button">
+<span class="material-symbols-outlined text-[20px]">save</span>
+        Guardar Cambios de Permisos
+      </button>
+</div>
+</section>
+<!-- Notification Banner (Dynamic feedback simulation) -->
+<div class="hidden flex items-center justify-between p-space-sm rounded-lg bg-surface-container-high text-on-surface" id="save-banner">
+<div class="flex items-center gap-space-xs font-body-md text-body-md">
+<span class="material-symbols-outlined text-secondary">verified</span>
+<span>Matriz de permisos sincronizada correctamente. Firma criptográfica sellada en bloque de auditoría <span class="font-data-mono font-bold">#SHA-9924-CAN</span>.</span>
+</div>
+<button class="p-1 text-on-surface-variant hover:text-on-surface" onclick="document.getElementById('save-banner').classList.add('hidden')">
+<span class="material-symbols-outlined text-[18px]">close</span>
+</button>
+</div>
+<!-- User Identity Card -->
+<section class="bg-surface-container-lowest rounded-xl p-space-lg shadow-sm flex flex-col xl:flex-row gap-space-lg justify-between items-start xl:items-center">
+<div class="flex flex-col sm:flex-row items-start sm:items-center gap-space-lg">
+<div class="relative">
+<div class="w-20 h-20 rounded-xl bg-primary-container text-on-primary flex items-center justify-center font-headline-xl text-headline-xl font-bold tracking-tight shadow">
+          CM
+        </div>
+<div class="absolute -bottom-1 -right-1 bg-surface-container-lowest p-0.5 rounded-full shadow-sm" title="Credencial y Firma CAN Validada">
+<span class="material-symbols-outlined text-secondary text-[22px]" style="font-variation-settings: 'FILL' 1;">verified_user</span>
+</div>
+</div>
+<div class="flex flex-col gap-space-xs">
+<div class="flex flex-wrap items-center gap-space-xs">
+<h1 class="font-headline-lg text-headline-lg text-on-surface font-semibold tracking-tight">Carlos Mendoza</h1>
+<span class="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full bg-surface-container text-on-surface font-data-mono text-data-mono font-semibold">
+<span class="material-symbols-outlined text-[14px] text-secondary">fingerprint</span>
+            CAN-EC-884920
+          </span>
+<span class="inline-flex items-center gap-1 px-2 py-0.5 rounded bg-surface-container-high text-on-surface-variant font-label-sm text-label-sm font-semibold">
+            TOKEN PKI ACTIVO (DECISIÓN 399/837)
+          </span>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-x-space-lg gap-y-1 font-body-sm text-body-sm text-on-surface-variant mt-1">
+<div class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-[16px]">mail</span>
+<span>carlos.mendoza@transporteops.ec</span>
+</div>
+<div class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-[16px]">phone</span>
+<span class="font-data-mono text-data-mono">+593 99 876 5432</span>
+</div>
+<div class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-[16px]">badge</span>
+<span>C.I. <span class="font-data-mono text-data-mono font-semibold text-on-surface">1718940281</span> (Reg. Civil EC Verificado)</span>
+</div>
+</div>
+<div class="flex flex-wrap items-center gap-space-md pt-space-xs text-on-surface-variant font-body-sm text-body-sm">
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px] text-secondary">alt_route</span>
+<span>Corredores: <strong class="text-on-surface">UIO-IPI</strong> (Quito - Ipiales) y <strong class="text-on-surface">HUA-LIM</strong> (Huaquillas - Lima)</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Quick Role & Node Selectors -->
+<div class="w-full xl:w-auto flex flex-col sm:flex-row xl:flex-col gap-space-sm bg-surface-container-low p-space-md rounded-xl">
+<div class="flex flex-col gap-1 min-w-[240px]">
+<label class="font-label-md text-label-md text-on-surface-variant font-semibold" for="sede-select">Sede Operativa Asignada</label>
+<div class="relative">
+<select class="w-full h-[44px] bg-surface-container-lowest text-on-surface font-body-md text-body-md rounded-lg px-3 pr-8 appearance-none shadow-sm focus:outline-none focus:ring-2 focus:ring-secondary" id="sede-select">
+<option selected="">Hub Carcelén (Quito - EC)</option>
+<option>CEBAF Huaquillas (Frontera EC-PE)</option>
+<option>Puente Rumichaca (Tulcán - EC)</option>
+<option>Terminal Marítimo Callao (Lima - PE)</option>
+</select>
+<span class="material-symbols-outlined pointer-events-none absolute right-2.5 top-3 text-[18px] text-on-surface-variant">arrow_drop_down</span>
+</div>
+</div>
+<div class="flex flex-col gap-1 min-w-[240px]">
+<label class="font-label-md text-label-md text-on-surface-variant font-semibold" for="rol-select">Rol RBAC Principal</label>
+<div class="relative">
+<select class="w-full h-[44px] bg-surface-container-lowest text-on-surface font-body-md text-body-md rounded-lg px-3 pr-8 appearance-none shadow-sm focus:outline-none focus:ring-2 focus:ring-secondary" id="rol-select">
+<option selected="">Supervisor CAN Nivel 2</option>
+<option>Despachador de Patio y Plataforma</option>
+<option>Chofer de Ruta Binacional</option>
+<option>Administrador General de Operaciones</option>
+<option>Contabilidad y Fletes CAN</option>
+</select>
+<span class="material-symbols-outlined pointer-events-none absolute right-2.5 top-3 text-[18px] text-on-surface-variant">arrow_drop_down</span>
+</div>
+</div>
+</div>
+</section>
+<!-- Metrics Ribbon -->
+<section class="grid grid-cols-1 md:grid-cols-3 gap-space-md">
+<div class="bg-surface-container-lowest p-space-md rounded-xl shadow-sm flex items-center justify-between">
+<div class="flex flex-col">
+<span class="font-label-md text-label-md text-on-surface-variant uppercase tracking-wider">Acciones Auditadas (Mes)</span>
+<span class="font-headline-lg text-headline-lg font-bold text-on-surface mt-1">142</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Registro inmutable en libro contable</span>
+</div>
+<div class="w-12 h-12 rounded-xl bg-surface-container flex items-center justify-center text-secondary">
+<span class="material-symbols-outlined text-[24px]">history_edu</span>
+</div>
+</div>
+<div class="bg-surface-container-lowest p-space-md rounded-xl shadow-sm flex items-center justify-between">
+<div class="flex flex-col">
+<span class="font-label-md text-label-md text-on-surface-variant uppercase tracking-wider">Manifiestos Aprobados</span>
+<span class="font-headline-lg text-headline-lg font-bold text-on-surface mt-1">38</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">32 DTA · 6 MIC Binacionales</span>
+</div>
+<div class="w-12 h-12 rounded-xl bg-surface-container flex items-center justify-center text-secondary">
+<span class="material-symbols-outlined text-[24px]">assignment_turned_in</span>
+</div>
+</div>
+<div class="bg-surface-container-lowest p-space-md rounded-xl shadow-sm flex items-center justify-between">
+<div class="flex flex-col">
+<span class="font-label-md text-label-md text-on-surface-variant uppercase tracking-wider">Incidentes de Seguridad</span>
+<span class="font-headline-lg text-headline-lg font-bold text-on-surface mt-1">0</span>
+<span class="font-body-sm text-body-sm text-secondary font-semibold">Cumplimiento BASC 100%</span>
+</div>
+<div class="w-12 h-12 rounded-xl bg-surface-container flex items-center justify-center text-secondary">
+<span class="material-symbols-outlined text-[24px]">format_image_left</span>
+</div>
+</div>
+</section>
+<!-- Tabs Navigation -->
+<section class="flex border-b-0 gap-space-xs bg-surface-container-low p-1.5 rounded-xl">
+<button class="tab-btn flex-1 sm:flex-none flex items-center justify-center gap-2 px-space-md py-2.5 rounded-lg bg-surface-container-lowest text-on-surface font-title-sm text-title-sm shadow-sm transition-all" data-tab="permissions" type="button">
+<span class="material-symbols-outlined text-[18px] text-secondary">admin_panel_settings</span>
+      Matriz de Permisos Operativos
+    </button>
+<button class="tab-btn flex-1 sm:flex-none flex items-center justify-center gap-2 px-space-md py-2.5 rounded-lg text-on-surface-variant font-title-sm text-title-sm hover:bg-surface-container-high hover:text-on-surface transition-all" data-tab="routes" type="button">
+<span class="material-symbols-outlined text-[18px]">map</span>
+      Jurisdicción y Rutas CAN
+    </button>
+<button class="tab-btn flex-1 sm:flex-none flex items-center justify-center gap-2 px-space-md py-2.5 rounded-lg text-on-surface-variant font-title-sm text-title-sm hover:bg-surface-container-high hover:text-on-surface transition-all" data-tab="security" type="button">
+<span class="material-symbols-outlined text-[18px]">lock</span>
+      Seguridad y 2FA
+    </button>
+<button class="tab-btn flex-1 sm:flex-none flex items-center justify-center gap-2 px-space-md py-2.5 rounded-lg text-on-surface-variant font-title-sm text-title-sm hover:bg-surface-container-high hover:text-on-surface transition-all" data-tab="audit" type="button">
+<span class="material-symbols-outlined text-[18px]">receipt_long</span>
+      Historial de Auditoría SHA-256
+    </button>
+</section>
+<!-- Main Matrix Content & Context Sidebar -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-space-lg items-start">
+<!-- Left Column: Permissions Matrix Accordions/Panels (8 Cols) -->
+<div class="lg:col-span-8 flex flex-col gap-space-lg">
+<!-- Module A: Despacho y Planificación de Viajes -->
+<article class="bg-surface-container-lowest rounded-xl shadow-sm overflow-hidden">
+<header class="p-space-md bg-surface-container-low flex flex-col sm:flex-row sm:items-center justify-between gap-space-sm">
+<div class="flex items-center gap-space-sm">
+<div class="w-10 h-10 rounded-lg bg-surface-container flex items-center justify-center text-secondary">
+<span class="material-symbols-outlined text-[22px]">departure_board</span>
+</div>
+<div>
+<h2 class="font-title-md text-title-md text-on-surface font-semibold">Módulo A: Despacho y Planificación de Viajes</h2>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Gestión de flota, asignación de tractocamiones y manifiestos de ruta</p>
+</div>
+</div>
+<div class="flex items-center gap-space-sm">
+<span class="font-label-md text-label-md text-on-surface-variant font-semibold">Módulo Habilitado</span>
+<label class="relative inline-flex items-center cursor-pointer">
+<input checked="" class="sr-only peer" type="checkbox"/>
+<div class="w-11 h-6 bg-surface-container-high peer-focus:outline-none rounded-full peer peer-checked:after:translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-[2px] after:left-[2px] after:bg-white after:rounded-full after:h-5 after:w-5 after:transition-all peer-checked:bg-secondary"></div>
+</label>
+</div>
+</header>
+<div class="p-space-md flex flex-col gap-space-md divide-y divide-surface-container">
+<!-- Item A1 -->
+<div class="pt-space-sm first:pt-0 flex flex-col sm:flex-row sm:items-center justify-between gap-space-md">
+<div class="flex-1">
+<div class="flex items-center gap-space-xs">
+<span class="font-label-lg text-label-lg font-semibold text-on-surface">Creación y emisión de viajes y manifiestos MIC/DTA</span>
+<span class="inline-flex items-center px-2 py-0.5 rounded bg-surface-container text-on-surface font-label-sm text-label-sm font-bold">NIVEL APROBADOR</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-0.5">Autorizado para generar numeración oficial y transmitirlas a aduanas CAN.</p>
+</div>
+<div class="flex items-center gap-space-md">
+<select class="h-9 px-3 rounded-lg bg-surface-container font-body-sm text-body-sm text-on-surface focus:outline-none">
+<option>Solo Lectura</option>
+<option>Operador</option>
+<option selected="">Aprobador / Firma</option>
+</select>
+<label class="relative inline-flex items-center cursor-pointer">
+<input checked="" class="sr-only peer" type="checkbox"/>
+<div class="w-10 h-5 bg-surface-container-high peer-focus:outline-none rounded-full peer peer-checked:after:translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-[2px] after:left-[2px] after:bg-white after:rounded-full after:h-4 after:w-4 after:transition-all peer-checked:bg-secondary"></div>
+</label>
+</div>
+</div>
+<!-- Item A2 -->
+<div class="pt-space-sm flex flex-col sm:flex-row sm:items-center justify-between gap-space-md">
+<div class="flex-1">
+<div class="flex items-center gap-space-xs">
+<span class="font-label-lg text-label-lg font-semibold text-on-surface">Reasignación de tracto, remolque y chofer en ruta</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-0.5">Habilidad para cambiar activos por fallas mecánicas o contingencias viales.</p>
+</div>
+<div class="flex items-center gap-space-md">
+<select class="h-9 px-3 rounded-lg bg-surface-container font-body-sm text-body-sm text-on-surface focus:outline-none">
+<option>Solo Lectura</option>
+<option selected="">Operador</option>
+<option>Aprobador</option>
+</select>
+<label class="relative inline-flex items-center cursor-pointer">
+<input checked="" class="sr-only peer" type="checkbox"/>
+<div class="w-10 h-5 bg-surface-container-high peer-focus:outline-none rounded-full peer peer-checked:after:translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-[2px] after:left-[2px] after:bg-white after:rounded-full after:h-4 after:w-4 after:transition-all peer-checked:bg-secondary"></div>
+</label>
+</div>
+</div>
+<!-- Item A3 -->
+<div class="pt-space-sm flex flex-col sm:flex-row sm:items-center justify-between gap-space-md">
+<div class="flex-1">
+<div class="flex items-center gap-space-xs">
+<span class="font-label-lg text-label-lg font-semibold text-on-surface">Liberación y despacho prioritario en patio</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-0.5">Autorización de salida física de unidades desde patios de transferencia Carcelén/CEBAF.</p>
+</div>
+<div class="flex items-center gap-space-md">
+<select class="h-9 px-3 rounded-lg bg-surface-container font-body-sm text-body-sm text-on-surface focus:outline-none">
+<option>Solo Lectura</option>
+<option selected="">Operador</option>
+<option>Aprobador</option>
+</select>
+<label class="relative inline-flex items-center cursor-pointer">
+<input checked="" class="sr-only peer" type="checkbox"/>
+<div class="w-10 h-5 bg-surface-container-high peer-focus:outline-none rounded-full peer peer-checked:after:translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-[2px] after:left-[2px] after:bg-white after:rounded-full after:h-4 after:w-4 after:transition-all peer-checked:bg-secondary"></div>
+</label>
+</div>
+</div>
+<!-- Item A4 (Restricted) -->
+<div class="pt-space-sm flex flex-col sm:flex-row sm:items-center justify-between gap-space-md opacity-75">
+<div class="flex-1">
+<div class="flex items-center gap-space-xs">
+<span class="font-label-lg text-label-lg font-semibold text-on-surface">Anulación de manifiestos oficiales</span>
+<span class="inline-flex items-center gap-1 px-2 py-0.5 rounded bg-error-container text-on-error-container font-label-sm text-label-sm font-semibold">
+<span class="material-symbols-outlined text-[13px]">lock</span>
+                  REQUIERE ROL ADMINISTRADOR
+                </span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-0.5">Revocatoria de manifiestos ya asentados en los portales SENAE o SUNAT.</p>
+</div>
+<div class="flex items-center gap-space-md">
+<label class="relative inline-flex items-center cursor-not-allowed">
+<input class="sr-only peer" disabled="" type="checkbox"/>
+<div class="w-10 h-5 bg-surface-container-high rounded-full peer peer-checked:after:translate-x-full after:content-[''] after:absolute after:top-[2px] after:left-[2px] after:bg-white after:rounded-full after:h-4 after:w-4 peer-checked:bg-secondary"></div>
+</label>
+</div>
+</div>
+</div>
+</article>
+<!-- Module B: Control Aduanero y Fronteras (CAN) -->
+<article class="bg-surface-container-lowest rounded-xl shadow-sm overflow-hidden">
+<header class="p-space-md bg-surface-container-low flex flex-col sm:flex-row sm:items-center justify-between gap-space-sm">
+<div class="flex items-center gap-space-sm">
+<div class="w-10 h-10 rounded-lg bg-surface-container flex items-center justify-center text-secondary">
+<span class="material-symbols-outlined text-[22px]">policy</span>
+</div>
+<div>
+<h2 class="font-title-md text-title-md text-on-surface font-semibold">Módulo B: Control Aduanero y Fronteras (CAN)</h2>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Documentación transfronteriza, precintos electrónicos y aduanas binacionales</p>
+</div>
+</div>
+<div class="flex items-center gap-space-sm">
+<span class="font-label-md text-label-md text-on-surface-variant font-semibold">Módulo Habilitado</span>
+<label class="relative inline-flex items-center cursor-pointer">
+<input checked="" class="sr-only peer" type="checkbox"/>
+<div class="w-11 h-6 bg-surface-container-high peer-focus:outline-none rounded-full peer peer-checked:after:translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-[2px] after:left-[2px] after:bg-white after:rounded-full after:h-5 after:w-5 after:transition-all peer-checked:bg-secondary"></div>
+</label>
+</div>
+</header>
+<div class="p-space-md flex flex-col gap-space-md divide-y divide-surface-container">
+<!-- Item B1 -->
+<div class="pt-space-sm first:pt-0 flex flex-col sm:flex-row sm:items-center justify-between gap-space-md">
+<div class="flex-1">
+<div class="flex items-center gap-space-xs">
+<span class="font-label-lg text-label-lg font-semibold text-on-surface">Firma electrónica tokenizada de Declaración Andina (DTA)</span>
+<span class="material-symbols-outlined text-secondary text-[16px]">verified</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-0.5">Aplica certificado digital homologado bajo Decisión 399 de la Comunidad Andina.</p>
+</div>
+<div class="flex items-center gap-space-md">
+<select class="h-9 px-3 rounded-lg bg-surface-container font-body-sm text-body-sm text-on-surface focus:outline-none">
+<option>Sin Firma</option>
+<option selected="">Firma Digital Delegada</option>
+</select>
+<label class="relative inline-flex items-center cursor-pointer">
+<input checked="" class="sr-only peer" type="checkbox"/>
+<div class="w-10 h-5 bg-surface-container-high peer-focus:outline-none rounded-full peer peer-checked:after:translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-[2px] after:left-[2px] after:bg-white after:rounded-full after:h-4 after:w-4 after:transition-all peer-checked:bg-secondary"></div>
+</label>
+</div>
+</div>
+<!-- Item B2 -->
+<div class="pt-space-sm flex flex-col sm:flex-row sm:items-center justify-between gap-space-md">
+<div class="flex-1">
+<div class="flex items-center gap-space-xs">
+<span class="font-label-lg text-label-lg font-semibold text-on-surface">Modificación de estatus ante retención SENAE / SUNAT</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-0.5">Carga de pruebas de aforo físico, canal rojo/naranja y subsanación de aforo.</p>
+</div>
+<div class="flex items-center gap-space-md">
+<label class="relative inline-flex items-center cursor-pointer">
+<input checked="" class="sr-only peer" type="checkbox"/>
+<div class="w-10 h-5 bg-surface-container-high peer-focus:outline-none rounded-full peer peer-checked:after:translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-[2px] after:left-[2px] after:bg-white after:rounded-full after:h-4 after:w-4 after:transition-all peer-checked:bg-secondary"></div>
+</label>
+</div>
+</div>
+<!-- Item B3 -->
+<div class="pt-space-sm flex flex-col sm:flex-row sm:items-center justify-between gap-space-md">
+<div class="flex-1">
+<div class="flex items-center gap-space-xs">
+<span class="font-label-lg text-label-lg font-semibold text-on-surface">Declaración y desprecintado de emergencia</span>
+<span class="inline-flex items-center px-1.5 py-0.5 rounded bg-surface-container-high text-on-surface-variant font-data-mono text-xs">LOG AUDIT</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-0.5">Protocolo de rotura justificada de precinto electrónico por siniestro o inspección policial.</p>
+</div>
+<div class="flex items-center gap-space-md">
+<label class="relative inline-flex items-center cursor-pointer">
+<input checked="" class="sr-only peer" type="checkbox"/>
+<div class="w-10 h-5 bg-surface-container-high peer-focus:outline-none rounded-full peer peer-checked:after:translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-[2px] after:left-[2px] after:bg-white after:rounded-full after:h-4 after:w-4 after:transition-all peer-checked:bg-secondary"></div>
+</label>
+</div>
+</div>
+</div>
+</article>
+<!-- Module C: Telemetría y Flota en Vivo -->
+<article class="bg-surface-container-lowest rounded-xl shadow-sm overflow-hidden">
+<header class="p-space-md bg-surface-container-low flex flex-col sm:flex-row sm:items-center justify-between gap-space-sm">
+<div class="flex items-center gap-space-sm">
+<div class="w-10 h-10 rounded-lg bg-surface-container flex items-center justify-center text-secondary">
+<span class="material-symbols-outlined text-[22px]">satellite_alt</span>
+</div>
+<div>
+<h2 class="font-title-md text-title-md text-on-surface font-semibold">Módulo C: Telemetría y Flota en Vivo</h2>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Sistemas SITRAN, sensores de frío e inmovilización vehicular</p>
+</div>
+</div>
+<div class="flex items-center gap-space-sm">
+<span class="font-label-md text-label-md text-on-surface-variant font-semibold">Módulo Habilitado</span>
+<label class="relative inline-flex items-center cursor-pointer">
+<input checked="" class="sr-only peer" type="checkbox"/>
+<div class="w-11 h-6 bg-surface-container-high peer-focus:outline-none rounded-full peer peer-checked:after:translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-[2px] after:left-[2px] after:bg-white after:rounded-full after:h-5 after:w-5 after:transition-all peer-checked:bg-secondary"></div>
+</label>
+</div>
+</header>
+<div class="p-space-md flex flex-col gap-space-md divide-y divide-surface-container">
+<!-- Item C1 -->
+<div class="pt-space-sm first:pt-0 flex flex-col sm:flex-row sm:items-center justify-between gap-space-md">
+<div class="flex-1">
+<div class="flex items-center gap-space-xs">
+<span class="font-label-lg text-label-lg font-semibold text-on-surface">Acceso a monitoreo GPS satelital SITRAN</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-0.5">Visualización de posición en tiempo real, geocercas y paradas no programadas.</p>
+</div>
+<div class="flex items-center gap-space-md">
+<label class="relative inline-flex items-center cursor-pointer">
+<input checked="" class="sr-only peer" type="checkbox"/>
+<div class="w-10 h-5 bg-surface-container-high peer-focus:outline-none rounded-full peer peer-checked:after:translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-[2px] after:left-[2px] after:bg-white after:rounded-full after:h-4 after:w-4 after:transition-all peer-checked:bg-secondary"></div>
+</label>
+</div>
+</div>
+<!-- Item C2 -->
+<div class="pt-space-sm flex flex-col sm:flex-row sm:items-center justify-between gap-space-md">
+<div class="flex-1">
+<div class="flex items-center gap-space-xs">
+<span class="font-label-lg text-label-lg font-semibold text-on-surface">Bloqueo remoto de encendido / apertura de quinta rueda</span>
+<span class="inline-flex items-center px-2 py-0.5 rounded bg-error-container text-on-error-container font-label-sm text-label-sm font-semibold">CRÍTICO</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-0.5">Acción directa contra siniestros o desvío de ruta no autorizado con confirmación 2FA.</p>
+</div>
+<div class="flex items-center gap-space-md">
+<label class="relative inline-flex items-center cursor-pointer">
+<input checked="" class="sr-only peer" type="checkbox"/>
+<div class="w-10 h-5 bg-surface-container-high peer-focus:outline-none rounded-full peer peer-checked:after:translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-[2px] after:left-[2px] after:bg-white after:rounded-full after:h-4 after:w-4 after:transition-all peer-checked:bg-secondary"></div>
+</label>
+</div>
+</div>
+<!-- Item C3 -->
+<div class="pt-space-sm flex flex-col sm:flex-row sm:items-center justify-between gap-space-md">
+<div class="flex-1">
+<div class="flex items-center gap-space-xs">
+<span class="font-label-lg text-label-lg font-semibold text-on-surface">Gestión de alertas de temperatura y cadena de frío</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-0.5">Umbrales para furgones refrigerados transportando productos perecibles/farmacéuticos.</p>
+</div>
+<div class="flex items-center gap-space-md">
+<label class="relative inline-flex items-center cursor-pointer">
+<input checked="" class="sr-only peer" type="checkbox"/>
+<div class="w-10 h-5 bg-surface-container-high peer-focus:outline-none rounded-full peer peer-checked:after:translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-[2px] after:left-[2px] after:bg-white after:rounded-full after:h-4 after:w-4 after:transition-all peer-checked:bg-secondary"></div>
+</label>
+</div>
+</div>
+</div>
+</article>
+<!-- Module D: Contabilidad, Fletes y Liquidaciones -->
+<article class="bg-surface-container-lowest rounded-xl shadow-sm overflow-hidden">
+<header class="p-space-md bg-surface-container-low flex flex-col sm:flex-row sm:items-center justify-between gap-space-sm">
+<div class="flex items-center gap-space-sm">
+<div class="w-10 h-10 rounded-lg bg-surface-container flex items-center justify-center text-on-surface-variant">
+<span class="material-symbols-outlined text-[22px]">account_balance_wallet</span>
+</div>
+<div>
+<div class="flex items-center gap-space-xs">
+<h2 class="font-title-md text-title-md text-on-surface font-semibold">Módulo D: Contabilidad, Fletes y Liquidaciones</h2>
+<span class="inline-flex items-center px-2 py-0.5 rounded bg-surface-container-high text-on-surface-variant font-label-sm text-label-sm font-semibold">ACCESO PARCIAL</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Costos de viaje, diesel, viáticos de tripulación y liquidación final</p>
+</div>
+</div>
+<div class="flex items-center gap-space-sm">
+<span class="font-label-md text-label-md text-on-surface-variant font-semibold">Solo Lectura</span>
+<label class="relative inline-flex items-center cursor-pointer">
+<input checked="" class="sr-only peer" type="checkbox"/>
+<div class="w-11 h-6 bg-surface-container-high peer-focus:outline-none rounded-full peer peer-checked:after:translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-[2px] after:left-[2px] after:bg-white after:rounded-full after:h-5 after:w-5 after:transition-all peer-checked:bg-secondary"></div>
+</label>
+</div>
+</header>
+<div class="p-space-md flex flex-col gap-space-md divide-y divide-surface-container">
+<!-- Item D1 -->
+<div class="pt-space-sm first:pt-0 flex flex-col sm:flex-row sm:items-center justify-between gap-space-md">
+<div class="flex-1">
+<div class="flex items-center gap-space-xs">
+<span class="font-label-lg text-label-lg font-semibold text-on-surface">Consulta de liquidaciones de fletes y anticipos</span>
+<span class="inline-flex items-center px-1.5 py-0.5 rounded bg-surface-container text-on-surface font-label-sm text-label-sm">SOLO LECTURA</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-0.5">Visibilidad de adelantos entregados a choferes para peajes en Ecuador y Perú.</p>
+</div>
+<div class="flex items-center gap-space-md">
+<label class="relative inline-flex items-center cursor-pointer">
+<input checked="" class="sr-only peer" type="checkbox"/>
+<div class="w-10 h-5 bg-surface-container-high peer-focus:outline-none rounded-full peer peer-checked:after:translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-[2px] after:left-[2px] after:bg-white after:rounded-full after:h-4 after:w-4 after:transition-all peer-checked:bg-secondary"></div>
+</label>
+</div>
+</div>
+<!-- Item D2 -->
+<div class="pt-space-sm flex flex-col sm:flex-row sm:items-center justify-between gap-space-md">
+<div class="flex-1">
+<div class="flex items-center gap-space-xs">
+<span class="font-label-lg text-label-lg font-semibold text-on-surface">Aprobación y pago de viáticos y peajes</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-0.5">Desembolso bancario directo a tarjetas corporativas de choferes.</p>
+</div>
+<div class="flex items-center gap-space-md">
+<label class="relative inline-flex items-center cursor-pointer">
+<input class="sr-only peer" type="checkbox"/>
+<div class="w-10 h-5 bg-surface-container-high peer-focus:outline-none rounded-full peer peer-checked:after:translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-[2px] after:left-[2px] after:bg-white after:rounded-full after:h-4 after:w-4 after:transition-all peer-checked:bg-secondary"></div>
+</label>
+</div>
+</div>
+<!-- Item D3 -->
+<div class="pt-space-sm flex flex-col sm:flex-row sm:items-center justify-between gap-space-md">
+<div class="flex-1">
+<div class="flex items-center gap-space-xs">
+<span class="font-label-lg text-label-lg font-semibold text-on-surface">Cierre contable definitivo de viaje</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-0.5">Conciliación de facturas de combustible (Petroperú / Petroecuador) y flete pactado.</p>
+</div>
+<div class="flex items-center gap-space-md">
+<label class="relative inline-flex items-center cursor-pointer">
+<input class="sr-only peer" type="checkbox"/>
+<div class="w-10 h-5 bg-surface-container-high peer-focus:outline-none rounded-full peer peer-checked:after:translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-[2px] after:left-[2px] after:bg-white after:rounded-full after:h-4 after:w-4 after:transition-all peer-checked:bg-secondary"></div>
+</label>
+</div>
+</div>
+</div>
+</article>
+</div>
+<!-- Right Column: Security & Compliance Context Sidebar (4 Cols) -->
+<aside class="lg:col-span-4 flex flex-col gap-space-lg">
+<!-- Card: Security & 2FA Status -->
+<section class="bg-surface-container-lowest p-space-md rounded-xl shadow-sm flex flex-col gap-space-md">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-secondary text-[22px]">security</span>
+<h3 class="font-title-sm text-title-sm font-semibold text-on-surface">Autenticación Multifactor (2FA)</h3>
+</div>
+<span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-surface-container text-secondary font-label-sm text-label-sm font-bold">
+            BLINDADO
+          </span>
+</div>
+<div class="flex flex-col gap-space-sm font-body-sm text-body-sm">
+<div class="flex items-center justify-between p-2.5 rounded-lg bg-surface-container-low">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-secondary text-[20px]">phonelink_lock</span>
+<div class="flex flex-col">
+<span class="font-semibold text-on-surface">Google Authenticator (TOTP)</span>
+<span class="text-on-surface-variant text-xs">Sincronizado vía app móvil</span>
+</div>
+</div>
+<span class="material-symbols-outlined text-secondary text-[18px]">check_circle</span>
+</div>
+<div class="flex items-center justify-between p-2.5 rounded-lg bg-surface-container-low">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-secondary text-[20px]">usb</span>
+<div class="flex flex-col">
+<span class="font-semibold text-on-surface">Llave Física FIDO2 / YubiKey</span>
+<span class="text-on-surface-variant text-xs">Registrada: CAN-SEC-USB-9</span>
+</div>
+</div>
+<span class="material-symbols-outlined text-secondary text-[18px]">check_circle</span>
+</div>
+</div>
+<button class="w-full py-2.5 px-3 rounded-lg bg-surface-container text-on-surface font-label-md text-label-md hover:bg-surface-container-high transition-colors flex items-center justify-center gap-2" type="button">
+<span class="material-symbols-outlined text-[18px]">sync_lock</span>
+          Regenerar Códigos de Respaldo
+        </button>
+</section>
+<!-- Card: Permission Expiration Policy -->
+<section class="bg-surface-container-lowest p-space-md rounded-xl shadow-sm flex flex-col gap-space-md">
+<div class="flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-secondary text-[22px]">timer</span>
+<h3 class="font-title-sm text-title-sm font-semibold text-on-surface">Vigencia de este Perfil</h3>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+          Establece un periodo de renovación periódica obligatoria de privilegios de despacho internacional.
+        </p>
+<div class="flex flex-col gap-2">
+<label class="flex items-center gap-3 p-2.5 rounded-lg bg-surface-container-low cursor-pointer hover:bg-surface-container transition-colors">
+<input class="w-4 h-4 text-secondary focus:ring-secondary" name="expiration_policy" type="radio"/>
+<div class="flex flex-col">
+<span class="font-label-md text-label-md font-semibold text-on-surface">Indefinido</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Sin fecha de vencimiento automática</span>
+</div>
+</label>
+<label class="flex items-center gap-3 p-2.5 rounded-lg bg-surface-container-low cursor-pointer hover:bg-surface-container transition-colors">
+<input class="w-4 h-4 text-secondary focus:ring-secondary" name="expiration_policy" type="radio"/>
+<div class="flex flex-col">
+<span class="font-label-md text-label-md font-semibold text-on-surface">30 Días (Auditoría Continua)</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Revocación si no hay actividad en 30 días</span>
+</div>
+</label>
+<label class="flex items-center gap-3 p-2.5 rounded-lg bg-surface-container cursor-pointer">
+<input checked="" class="w-4 h-4 text-secondary focus:ring-secondary" name="expiration_policy" type="radio"/>
+<div class="flex flex-col">
+<span class="font-label-md text-label-md font-semibold text-on-surface">90 Días con Revalidación CAN</span>
+<span class="font-body-sm text-body-sm text-secondary font-medium">Recomendado por Acuerdo Binacional</span>
+</div>
+</label>
+</div>
+<div class="pt-space-xs text-xs text-on-surface-variant flex items-center gap-1 font-body-sm">
+<span class="material-symbols-outlined text-[16px]">event_repeat</span>
+          Próxima recertificación obligatoria: <strong class="text-on-surface">15 de Julio de 2025</strong>
+</div>
+</section>
+<!-- Immutable Audit Notice Banner -->
+<section class="p-space-md rounded-xl bg-surface-container-low text-on-surface flex flex-col gap-space-sm">
+<div class="flex items-center gap-space-xs text-secondary font-label-md text-label-md font-bold">
+<span class="material-symbols-outlined text-[20px]">fingerprint</span>
+          SELLADO DIGITAL INMUTABLE
+        </div>
+<p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">
+          Cualquier cambio realizado en esta matriz de permisos generará inmediatamente un registro auditado, firmado con certificado PKI y sellado mediante función hash <strong class="text-on-surface font-data-mono">SHA-256</strong> en concordancia con la <strong>Decisión 399 y 837 de la Comunidad Andina</strong>.
+        </p>
+<div class="pt-2 flex items-center justify-between text-xs text-on-surface-variant border-t-0 font-data-mono">
+<span>HASH DE REVISIÓN ACTUAL:</span>
+<span class="font-bold text-on-surface">8f1a...c4e9</span>
+</div>
+</section>
+</aside>
+</div>
+</div>
+<script>
+  // Simple micro-interaction for Save button demonstration
+  document.getElementById('btn-save-permissions')?.addEventListener('click', function() {
+    const originalText = this.innerHTML;
+    this.disabled = true;
+    this.innerHTML = '<span class="material-symbols-outlined animate-spin text-[20px]">autorenew</span> Guardando...';
+    
+    setTimeout(() => {
+      this.disabled = false;
+      this.innerHTML = originalText;
+      const banner = document.getElementById('save-banner');
+      if (banner) {
+        banner.classList.remove('hidden');
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+      }
+    }, 700);
+  });
+
+  // Simple Tab switching highlight simulation
+  const tabs = document.querySelectorAll('.tab-btn');
+  tabs.forEach(tab => {
+    tab.addEventListener('click', () => {
+      tabs.forEach(t => {
+        t.classList.remove('bg-surface-container-lowest', 'text-on-surface', 'shadow-sm');
+        t.classList.add('text-on-surface-variant');
+      });
+      tab.classList.add('bg-surface-container-lowest', 'text-on-surface', 'shadow-sm');
+      tab.classList.remove('text-on-surface-variant');
+    });
+  });
+</script></main></div></body></html>

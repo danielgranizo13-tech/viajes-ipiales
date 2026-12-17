@@ -1,0 +1,339 @@
+.masters-page {
+  min-width: 0;
+}
+.masters-tabs {
+  display: flex;
+  gap: 5px;
+  padding: 7px;
+  overflow-x: auto;
+  background: #fff;
+  border: 1px solid #e4eaf2;
+  border-radius: 11px;
+  margin-bottom: 16px;
+  scrollbar-width: thin;
+}
+.masters-tab {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  padding: 13px 16px;
+  border: 0;
+  border-radius: 7px;
+  background: transparent;
+  color: #57677e;
+  white-space: nowrap;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  flex: 1 0 auto;
+}
+.masters-tab.is-selected {
+  background: #1859df;
+  color: #fff;
+}
+.masters-tab-count {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 23px;
+  padding: 3px 5px;
+  font-family: "JetBrains Mono", monospace;
+  font-size: 10px;
+  background: #edf2fb;
+  color: #40526e;
+  border-radius: 5px;
+}
+.masters-tab.is-selected .masters-tab-count {
+  background: #ffffff25;
+  color: #fff;
+}
+.masters-toolbar {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  padding: 16px 18px;
+  border: 1px solid #e4eaf2;
+  border-radius: 10px;
+  background: #fff;
+}
+.masters-toolbar .search-input {
+  flex: 1 1 260px;
+}
+.masters-toolbar .search-input input {
+  border: 0;
+  background: #f4f7fc;
+}
+.masters-toolbar > select {
+  flex: 0 1 210px;
+}
+.masters-summary {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  color: #6a7a90;
+  font-size: 11px;
+  padding: 16px 4px;
+}
+.masters-summary strong {
+  color: #203550;
+  margin-right: 3px;
+}
+.masters-active-count {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  color: #168244;
+}
+.masters-active-count i {
+  width: 6px;
+  height: 6px;
+  background: currentColor;
+  border-radius: 50%;
+}
+.masters-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.45fr) minmax(320px, 1fr);
+  gap: 18px;
+  align-items: start;
+}
+.masters-directory,
+.masters-detail,
+.masters-detail-card {
+  min-width: 0;
+}
+.masters-table th {
+  background: #12233a;
+  color: #dce6f6;
+  padding: 13px 14px;
+}
+.masters-table td {
+  padding: 15px 14px;
+  max-width: 210px;
+  overflow-wrap: anywhere;
+}
+.masters-table .badge {
+  white-space: normal;
+  text-align: left;
+}
+.masters-record-link {
+  background: transparent;
+  border: 0;
+  color: #174fbd;
+  font-size: 12px;
+  font-weight: 600;
+  text-align: left;
+  cursor: pointer;
+  padding: 5px 0;
+  overflow-wrap: anywhere;
+}
+.masters-record-link:hover {
+  text-decoration: underline;
+}
+.masters-counts {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  font-size: 10px;
+  color: #66768c;
+}
+.masters-directory-note {
+  display: flex;
+  gap: 9px;
+  align-items: flex-start;
+  padding: 15px 18px;
+  background: #f6f8fd;
+  color: #708098;
+  font-size: 11px;
+  line-height: 1.5;
+}
+.masters-directory-note svg,
+.masters-notice svg {
+  flex: 0 0 auto;
+}
+.masters-detail {
+  scroll-margin-top: 85px;
+}
+.masters-detail-card > .panel-heading {
+  background: #14263e;
+  border-radius: 10px 10px 0 0;
+  padding: 20px;
+}
+.masters-detail-card > .panel-heading h2 {
+  color: #fff;
+  overflow-wrap: anywhere;
+  font-size: 16px;
+}
+.masters-detail-card > .panel-heading p {
+  color: #b3c3db;
+}
+.masters-detail-body {
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+.masters-detail-body .detail-grid {
+  margin: 0;
+}
+.masters-notice {
+  display: flex;
+  gap: 10px;
+  align-items: flex-start;
+  background: #eff4ff;
+  color: #3d5279;
+  border: 1px solid #e2eaff;
+  border-radius: 9px;
+  padding: 13px;
+  line-height: 1.5;
+  font-size: 12px;
+}
+.masters-notice p {
+  margin: 0;
+}
+.masters-notice strong {
+  display: block;
+  margin-bottom: 5px;
+}
+.masters-notice.is-warning {
+  background: #fff1ef;
+  color: #a12f29;
+  border-color: #ffd8d3;
+}
+.masters-usage {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 13px;
+  background: #f5f7fc;
+  font-size: 11px;
+  border-radius: 7px;
+}
+.masters-detail-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  border-top: 1px solid #e8edf5;
+  padding-top: 17px;
+}
+.masters-detail-actions .button {
+  flex: 1;
+}
+.masters-form {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+.masters-form .form-grid {
+  gap: 15px;
+}
+.masters-hint {
+  color: #91621b;
+  font-size: 11px;
+  line-height: 1.5;
+  margin-top: 8px;
+}
+@media (max-width: 1150px) {
+  .masters-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .masters-detail-body .form-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+@media (max-width: 650px) {
+  .masters-tabs {
+    border: 0;
+    padding: 5px 0;
+    background: transparent;
+    gap: 6px;
+  }
+  .masters-tab {
+    flex: 0 0 auto;
+    padding: 10px 13px;
+    background: #edf2fd;
+    border-radius: 20px;
+  }
+  .masters-toolbar {
+    padding: 13px;
+    gap: 10px;
+  }
+  .masters-toolbar .search-input {
+    flex-basis: 100%;
+    min-width: 0;
+  }
+  .masters-toolbar > select {
+    flex: 1 1 130px;
+    width: 100%;
+    font-size: 12px;
+  }
+  .masters-page .masters-table,
+  .masters-table tbody,
+  .masters-table tr,
+  .masters-table td {
+    display: block;
+    width: 100%;
+    min-width: 0;
+    max-width: none;
+  }
+  .masters-table thead {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+  }
+  .masters-table tbody {
+    padding: 0 12px 12px;
+  }
+  .masters-table tr {
+    border: 1px solid #e1e8f3;
+    border-radius: 10px;
+    margin-bottom: 12px;
+    padding: 10px 13px;
+  }
+  .masters-table td {
+    display: flex;
+    gap: 12px;
+    justify-content: space-between;
+    align-items: center;
+    padding: 6px 0;
+    border: 0;
+    font-size: 12px;
+  }
+  .masters-table td::before {
+    content: attr(data-label);
+    color: #7d8aa0;
+    font-size: 11px;
+    flex: 0 0 90px;
+  }
+  .masters-table td:first-child::before {
+    display: none;
+  }
+  .masters-record-link {
+    font-size: 14px;
+    padding: 6px 0;
+    min-height: 35px;
+  }
+  .masters-table td small {
+    margin-top: 2px;
+  }
+  .masters-counts {
+    text-align: right;
+    font-size: 11px;
+  }
+  .masters-summary {
+    gap: 15px;
+    font-size: 10px;
+  }
+  .masters-detail-body {
+    padding: 17px;
+  }
+  .masters-detail-body .form-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .masters-detail-actions .button {
+    min-height: 43px;
+  }
+}

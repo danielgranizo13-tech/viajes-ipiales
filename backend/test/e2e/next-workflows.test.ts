@@ -1,0 +1,90 @@
+import test from "node:test";
+import assert from "node:assert/strict";
+import ExcelJS from "exceljs";
+import { apiHarness } from "../fixtures/api-harness";
+import { isActiveTrip } from "../../src/domain/types";
+
+test("Nuevos recorridos: permisos, borrador, agenda, tarifa, liquidación e importación", async () => {
+  const h = await apiHarness();
+  try {
+    const login = async (email: string) => {
+      const result = await h.api("/auth/login", "POST", { email, password: "RutaDemo2026!" });
+      assert.equal(result.status, 200);
+      return result.data.token as string;
+    };
+    const admin = await login("admin@ruta.local");
+    const supervisor = await login("supervisor@ruta.local");
+    const contador = await login("contador@ruta.local");
+    const gerencia = await login("gerencia@ruta.local");
+    assert.equal((await h.api("/routes/tariffs", "GET", undefined, supervisor)).status, 403);
+    assert.equal((await h.api("/routes/tariffs", "GET", undefined, contador)).status, 200);
+    assert.equal((await h.api("/routes/tariff-options", "GET", undefined, supervisor)).status, 403);
+    const tariffOptions = await h.api("/routes/tariff-options", "GET", undefined, contador);
+    assert.equal(tariffOptions.status, 200);
+    assert.ok(tariffOptions.data.routes.length > 0);
+    assert.equal(JSON.stringify(tariffOptions.data).includes("phone"), false);
+    assert.equal((await h.api("/reports/operations-summary", "GET", undefined, gerencia)).status, 200);
+    assert.equal((await h.api("/reports/operations", "GET", undefined, gerencia)).status, 403);
+    assert.equal((await h.api("/availability/agenda", "GET", undefined, contador)).status, 403);
+
+    const state = await h.store().repository.read();
+    const route = state.routes[0];
+    const vehicle = state.vehicles.find((item) => item.ownerDriverId && !state.trips.some((trip) => isActiveTrip(trip) && trip.vehicleId === item.id) && !state.trips.some((trip) => isActiveTrip(trip) && trip.driverId === item.ownerDriverId))!;
+    const driver = state.drivers.find((item) => item.id === vehicle.ownerDriverId)!;
+    const departureAt = new Date(Date.now() + 3 * 86400000).toISOString();
+    const draft = await h.api("/trips/drafts", "POST", { routeId: route.id, departureAt, cargo: "Carga", client: "Cliente", vehicleId: vehicle.id, driverId: driver.id }, supervisor);
+    assert.equal(draft.status, 201);
+    assert.equal(draft.data.status, "DRAFT");
+    const mismatchedDriver = state.drivers.find((item) => item.id !== driver.id)!;
+    const mismatchedDraft = await h.api("/trips/drafts", "POST", { routeId: route.id, departureAt, cargo: "Carga", client: "Cliente", vehicleId: vehicle.id, driverId: mismatchedDriver.id }, supervisor);
+    assert.equal(mismatchedDraft.status, 409);
+    assert.equal((await h.api("/availability/agenda", "GET", undefined, supervisor)).data.vehicles.find((item: { vehicleId: string }) => item.vehicleId === vehicle.id).draftCount, 1);
+    const dispatched = await h.api(`/trips/drafts/${draft.data.id}/dispatch`, "POST", undefined, supervisor);
+    assert.equal(dispatched.status, 201);
+    assert.equal(dispatched.data.draft.status, "DISPATCHED");
+    assert.equal((await h.api(`/trips/drafts/${draft.data.id}/dispatch`, "POST", undefined, supervisor)).status, 409);
+    const agenda = await h.api("/availability/agenda", "GET", undefined, supervisor);
+    const row = agenda.data.vehicles.find((item: { vehicleId: string }) => item.vehicleId === vehicle.id);
+    assert.equal(row.confidence, "ESTIMATED");
+    assert.equal(row.draftCount, 0);
+    const metric = await h.api("/reports/operations", "GET", undefined, supervisor);
+    assert.equal(metric.status, 200);
+    assert.ok(metric.data.totals.active >= 1);
+    assert.ok(metric.data.byRoute.find((item: { routeId: string }) => item.routeId === route.id).completedWithEvents >= 0);
+
+    const tariff = await h.api("/routes/tariffs", "POST", { routeId: route.id, currency: "USD", amount: 1200, effectiveFrom: "2026-01-01", note: "Tarifa de prueba" }, contador);
+    assert.equal(tariff.status, 201);
+    assert.equal((await h.api("/routes/tariffs", "POST", { routeId: route.id, currency: "USD", amount: 1300, effectiveFrom: "2026-02-01" }, contador)).status, 409);
+    const detail = await h.api(`/accounting/trips/${dispatched.data.trip.id}/operation`, "PUT", { planilla: "PLA-1", motivo: "Referencia verificada" }, contador);
+    assert.equal(detail.status, 200);
+    assert.equal((await h.api(`/accounting/trips/${dispatched.data.trip.id}/operation`, "PUT", { cpi: "00012", motivo: "Campo de otro país" }, contador)).status, 400);
+    const routeDetail = await h.api(`/reports/routes/${dispatched.data.trip.id}`, "GET", undefined, admin);
+    assert.equal(routeDetail.data.fields.planilla, "PLA-1");
+    assert.equal((await h.api(`/accounting/trips/${dispatched.data.trip.id}/operation`, "PUT", { planilla: "PLA-1", motivo: "Sin cambios reales" }, contador)).status, 400);
+    assert.equal((await h.api(`/accounting/trips/${dispatched.data.trip.id}/operation`, "GET", undefined, contador)).data.fields.planilla, "PLA-1");
+    const requirement = await h.api(`/routes/${route.id}/requirements`, "PUT", { requiredDocuments: [{ entityType: "TRIP", category: "Manifiesto" }], active: true, motivo: "Exigir manifiesto antes del cierre" }, admin);
+    assert.equal(requirement.status, 200);
+    assert.equal((await h.api(`/accounting/trips/${dispatched.data.trip.id}/operation`, "GET", undefined, contador)).data.readiness.canClose, false);
+
+    const alias = await h.api("/import/aliases", "POST", { source: "IPIALES PRUEBA", routeId: route.id, motivo: "Equivalencia revisada" }, admin);
+    assert.equal(alias.status, 201);
+    const workbook = new ExcelJS.Workbook();
+    const sheet = workbook.addWorksheet("Viajes");
+    sheet.addRow(["FECHA", "CONDUCTOR", "PLACA", "EMPRESA", "RUTA", "PRODUCTO"]);
+    sheet.addRow([new Date("2000-01-01T00:00:00Z"), "Conductor prueba", "ABC-123", "Empresa prueba", "ipiales prueba", "Carga"]);
+    const form = new FormData();
+    form.set("file", new Blob([new Uint8Array(await workbook.xlsx.writeBuffer()) as BlobPart]), "prueba.xlsx");
+    form.set("options", JSON.stringify({ includeFinancials: false }));
+    const preview = await h.api("/import/preview", "POST", form, admin);
+    assert.equal(preview.status, 201);
+    assert.equal(preview.data.summary.valid, 1);
+    const quality = await h.api(`/import/${preview.data.batchId}/quality`, "GET", undefined, admin);
+    assert.equal(quality.status, 200);
+    assert.equal(quality.data.counts.imported, 0);
+    assert.equal(quality.data.counts.eligible, 1);
+    await h.restart();
+    assert.equal((await h.api("/import/aliases", "GET", undefined, admin)).data.length, 1);
+    assert.equal((await h.api("/routes/tariffs", "GET", undefined, contador)).data.length, 1);
+    assert.equal((await h.api("/trips/drafts", "GET", undefined, supervisor)).data[0].status, "DISPATCHED");
+  } finally { await h.close(); }
+});

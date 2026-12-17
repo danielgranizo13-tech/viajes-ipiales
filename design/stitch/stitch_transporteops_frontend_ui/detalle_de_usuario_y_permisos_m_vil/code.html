@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+
+<html class="h-full" lang="es"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" name="viewport"/><meta content="mobile_tab" name="shell-type"/><title>TransporteOps</title><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@500;600&amp;display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { colors: { "on-primary-container": "#77849c", "background": "#f8f9ff", "surface-dim": "#cbdbf5", "surface": "#f8f9ff", "on-surface-variant": "#44474c", "outline-variant": "#c5c6cd", "primary": "#000000", "inverse-on-surface": "#eaf1ff", "primary-fixed-dim": "#bac7e1", "tertiary-container": "#00164e", "surface-bright": "#f8f9ff", "surface-variant": "#d3e4fe", "surface-tint": "#525f75", "on-background": "#0b1c30", "on-secondary-fixed": "#00174b", "primary-fixed": "#d6e3fe", "error-container": "#ffdad6", "surface-container-low": "#eff4ff", "on-secondary": "#ffffff", "on-secondary-fixed-variant": "#003ea8", "on-tertiary-container": "#6780d3", "error": "#ba1a1a", "on-tertiary-fixed-variant": "#264191", "on-primary-fixed-variant": "#3a475c", "secondary-fixed": "#dbe1ff", "on-tertiary-fixed": "#00164e", "on-error": "#ffffff", "on-primary": "#ffffff", "tertiary-fixed": "#dce1ff", "inverse-primary": "#bac7e1", "secondary-fixed-dim": "#b4c5ff", "on-primary-fixed": "#0e1c2f", "on-tertiary": "#ffffff", "outline": "#75777d", "surface-container": "#e5eeff", "surface-container-high": "#dce9ff", "tertiary": "#000000", "on-error-container": "#93000a", "secondary": "#0051d5", "on-surface": "#0b1c30", "surface-container-highest": "#d3e4fe", "secondary-container": "#316bf3", "tertiary-fixed-dim": "#b6c4ff", "primary-container": "#0e1c2f", "on-secondary-container": "#fefcff", "inverse-surface": "#213145", "surface-container-lowest": "#ffffff" }, borderRadius: { "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px" }, spacing: { "space-xl": "2rem", "space-md": "1rem", "margin": "1rem", "gutter": "1rem", "space-sm": "0.5rem", "space-lg": "1.5rem", "space-2xl": "3rem", "gutter-desktop": "1.5rem", "margin-desktop": "2rem", "space-xs": "0.25rem" }, fontFamily: { "headline-lg": ["Inter"], "data-mono": ["JetBrains Mono"], "label-sm": ["Inter"], "headline-xl": ["Inter"], "body-md": ["Inter"], "label-lg": ["Inter"], "title-md": ["Inter"], "title-sm": ["Inter"], "headline-xl-mobile": ["Inter"], "body-sm": ["Inter"], "headline-lg-mobile": ["Inter"], "body-lg": ["Inter"], "label-md": ["Inter"] }, fontSize: { "headline-lg": ["24px", { lineHeight: "32px", letterSpacing: "-0.01em", fontWeight: "600" }], "data-mono": ["13px", { lineHeight: "18px", fontWeight: "500" }], "label-sm": ["11px", { lineHeight: "14px", letterSpacing: "0.04em", fontWeight: "700" }], "headline-xl": ["36px", { lineHeight: "44px", letterSpacing: "-0.02em", fontWeight: "700" }], "body-md": ["14px", { lineHeight: "20px", fontWeight: "400" }], "label-lg": ["14px", { lineHeight: "20px", fontWeight: "500" }], "title-md": ["18px", { lineHeight: "24px", fontWeight: "600" }], "title-sm": ["16px", { lineHeight: "22px", fontWeight: "600" }], "headline-xl-mobile": ["28px", { lineHeight: "36px", letterSpacing: "-0.01em", fontWeight: "700" }], "body-sm": ["12px", { lineHeight: "16px", fontWeight: "400" }], "headline-lg-mobile": ["20px", { lineHeight: "28px", fontWeight: "600" }], "body-lg": ["16px", { lineHeight: "24px", fontWeight: "400" }], "label-md": ["12px", { lineHeight: "16px", letterSpacing: "0.02em", fontWeight: "600" }] } } } };</script><style>@layer base{html,body{width:100%;min-height:100%;margin:0;padding:0;}body{-webkit-tap-highlight-color:transparent;overscroll-behavior-y:none;}.pb-safe{padding-bottom:env(safe-area-inset-bottom,0px);}.pt-safe{padding-top:env(safe-area-inset-top,0px);}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><style>body{min-height:max(884px,100dvh);}</style><style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head><body class="bg-surface font-body-md text-on-surface min-h-screen flex flex-col antialiased selection:bg-secondary-fixed"><header class="fixed top-0 w-full z-50 bg-surface/90 backdrop-blur-xl shadow-[0_1px_8px_rgba(0,0,0,0.04)] pt-safe"><div class="h-14 px-margin flex items-center justify-between gap-space-sm"><div class="flex items-center gap-space-sm min-w-0"><div class="flex items-center justify-center w-8 h-8 rounded-lg bg-secondary text-on-secondary shrink-0 shadow-[0_1px_4px_rgba(0,81,213,0.3)]"><span class="material-symbols-outlined text-[20px]">local_shipping</span></div><div class="flex flex-col min-w-0"><div class="flex items-center gap-space-xs"><span class="font-title-sm text-title-sm text-on-surface tracking-tight truncate">TransporteOps</span></div><div class="flex items-center gap-1"><span class="w-1.5 h-1.5 rounded-full bg-[#15803D] animate-pulse"></span><span class="font-label-sm text-label-sm uppercase tracking-wider text-on-surface-variant">EC-PE EN LÍNEA</span></div></div></div><div class="flex items-center gap-space-xs shrink-0"><button aria-label="Notificaciones y alertas de despacho" class="relative w-11 h-11 flex items-center justify-center rounded-lg text-on-surface hover:bg-surface-container active:bg-surface-container-high transition-colors" type="button"><span class="material-symbols-outlined text-[22px]">notifications</span><span class="absolute top-2 right-2 w-2.5 h-2.5 bg-error rounded-full ring-2 ring-surface"></span></button><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center shrink-0"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></div></header><main class="flex-1 flex flex-col relative w-full px-margin pt-14 pb-24 bg-surface"><div class="flex flex-col w-full pb-20 select-none">
+<!-- Top Context Navigation -->
+<section class="flex items-center justify-between py-space-sm">
+<div class="flex items-center gap-space-sm min-w-0">
+<button aria-label="Volver a lista de usuarios" class="w-11 h-11 flex items-center justify-center rounded-lg bg-surface-container text-on-surface active:bg-surface-container-high transition-colors" type="button">
+<span class="material-symbols-outlined text-[20px]">arrow_back</span>
+</button>
+<div class="flex flex-col min-w-0">
+<div class="flex items-center gap-space-xs">
+<h1 class="font-title-sm text-title-sm text-on-surface truncate">Detalle de Usuario</h1>
+<span class="font-data-mono text-label-sm px-2 py-0.5 rounded-full bg-surface-container-high text-on-surface-variant font-semibold">USR-001</span>
+</div>
+<p class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider">Gestión Operativa CAN</p>
+</div>
+</div>
+<button aria-label="Opciones avanzadas" class="w-11 h-11 flex items-center justify-center rounded-lg bg-surface-container text-on-surface active:bg-surface-container-high transition-colors" type="button">
+<span class="material-symbols-outlined text-[20px]">more_vert</span>
+</button>
+</section>
+<!-- User Identity Card -->
+<section class="mt-space-sm p-space-md rounded-xl bg-surface-container-lowest shadow-sm flex flex-col gap-space-md">
+<div class="flex items-start gap-space-md">
+<div class="relative shrink-0">
+<div class="w-14 h-14 rounded-full bg-primary-container text-on-primary font-headline-lg-mobile text-headline-lg-mobile flex items-center justify-center shadow-md">
+          CM
+        </div>
+<span class="absolute bottom-0 right-0 w-4 h-4 rounded-full bg-[#15803D] ring-2 ring-surface-container-lowest" title="Usuario activo"></span>
+</div>
+<div class="flex-1 min-w-0">
+<div class="flex items-center justify-between gap-1">
+<h2 class="font-title-sm text-title-sm text-on-surface truncate">Carlos Mendoza</h2>
+<span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-[#DCFCE7] text-[#15803D] font-label-sm text-label-sm font-semibold">
+<span class="w-1.5 h-1.5 rounded-full bg-[#15803D]"></span>
+            ACTIVO
+          </span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant truncate mt-0.5">carlos.mendoza@transporteops.ec</p>
+<div class="flex items-center gap-space-xs mt-2 flex-wrap">
+<span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-lg bg-secondary-fixed text-on-secondary-fixed font-label-sm text-label-sm font-semibold">
+<span class="material-symbols-outlined text-[14px]">shield_person</span>
+            Supervisor CAN Nivel 2
+          </span>
+<span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-lg bg-surface-container text-on-surface-variant font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-[14px]">warehouse</span>
+            Hub Carcelén (Quito)
+          </span>
+</div>
+</div>
+</div>
+<!-- Quick Communication & Main Account Toggle -->
+<div class="p-space-sm rounded-lg bg-surface-container-low flex flex-col gap-space-sm">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-[18px] text-secondary">phone_iphone</span>
+<span class="font-data-mono text-data-mono text-on-surface">+593 99 284 1092</span>
+</div>
+<div class="flex items-center gap-1">
+<button class="h-9 px-3 rounded-lg bg-surface-container text-secondary font-label-sm text-label-sm active:bg-secondary active:text-on-secondary transition-colors" onclick="navigator.clipboard?.writeText('+593992841092'); this.innerText='¡Copiado!'" type="button">
+            Copiar
+          </button>
+<a class="h-9 w-9 rounded-lg bg-secondary text-on-secondary flex items-center justify-center shadow-sm" href="tel:+593992841092">
+<span class="material-symbols-outlined text-[18px]">call</span>
+</a>
+</div>
+</div>
+<div class="flex items-center justify-between pt-2 border-t-0">
+<div class="flex flex-col">
+<span class="font-label-md text-label-md text-on-surface">Estado de Acceso Corporativo</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Habilitado en terminales EC &amp; PE</span>
+</div>
+<label class="relative inline-flex items-center cursor-pointer min-h-[44px] min-w-[44px] justify-end">
+<input checked="" class="sr-only peer" id="master-account-toggle" type="checkbox"/>
+<div class="w-12 h-6 bg-outline-variant peer-focus:outline-none rounded-full peer peer-checked:after:translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-[12px] after:left-[22px] after:bg-surface-container-lowest after:border-gray-300 after:border after:rounded-full after:h-5 after:w-5 after:transition-all peer-checked:bg-secondary"></div>
+</label>
+</div>
+</div>
+</section>
+<!-- Navigation Segmented Tabs -->
+<section class="mt-space-md">
+<div class="flex p-1 rounded-xl bg-surface-container-high gap-1">
+<button class="flex-1 py-2.5 rounded-lg bg-surface-container-lowest text-secondary font-label-md text-label-md shadow-sm flex items-center justify-center gap-1.5 transition-all" type="button">
+<span class="material-symbols-outlined text-[16px]">vpn_key</span>
+        Permisos RBAC
+      </button>
+<button class="flex-1 py-2.5 rounded-lg text-on-surface-variant font-label-md text-label-md flex items-center justify-center gap-1.5 hover:text-on-surface transition-colors" type="button">
+<span class="material-symbols-outlined text-[16px]">lock_reset</span>
+        Seguridad &amp; 2FA
+      </button>
+<button class="flex-1 py-2.5 rounded-lg text-on-surface-variant font-label-md text-label-md flex items-center justify-center gap-1.5 hover:text-on-surface transition-colors" type="button">
+<span class="material-symbols-outlined text-[16px]">history</span>
+        Auditoría
+      </button>
+</div>
+</section>
+<!-- Permissions Matrix Accordions -->
+<section class="mt-space-md flex flex-col gap-space-md">
+<!-- Group: Despacho y Viajes -->
+<div class="rounded-xl bg-surface-container-lowest shadow-sm overflow-hidden">
+<div class="p-space-md bg-surface-container flex items-center justify-between">
+<div class="flex items-center gap-space-sm">
+<span class="material-symbols-outlined text-[20px] text-secondary">local_shipping</span>
+<div>
+<h3 class="font-title-sm text-title-sm text-on-surface">Despacho y Viajes</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Control de patio, manifiestos y salidas</p>
+</div>
+</div>
+<span class="font-label-sm text-label-sm px-2 py-0.5 rounded-full bg-secondary-fixed text-on-secondary-fixed font-bold">3/4 ON</span>
+</div>
+<div class="flex flex-col p-space-sm">
+<!-- Item 1 -->
+<label class="flex items-center justify-between p-space-sm rounded-lg active:bg-surface-container-low min-h-[52px] cursor-pointer">
+<div class="flex flex-col pr-2">
+<span class="font-body-md text-body-md text-on-surface font-medium">Emisión de MIC/DTA y Manifiestos</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Documento aduanero internacional CAN</span>
+</div>
+<div class="relative inline-flex items-center shrink-0">
+<input checked="" class="sr-only peer" type="checkbox"/>
+<div class="w-12 h-6 bg-outline-variant peer-focus:outline-none rounded-full peer peer-checked:after:translate-x-full after:content-[''] after:absolute after:top-[2px] after:left-[2px] after:bg-surface-container-lowest after:rounded-full after:h-5 after:w-5 after:transition-all peer-checked:bg-secondary"></div>
+</div>
+</label>
+<!-- Item 2 -->
+<label class="flex items-center justify-between p-space-sm rounded-lg active:bg-surface-container-low min-h-[52px] cursor-pointer">
+<div class="flex flex-col pr-2">
+<span class="font-body-md text-body-md text-on-surface font-medium">Reasignación de flota y choferes</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Modificación directa en ruta activa</span>
+</div>
+<div class="relative inline-flex items-center shrink-0">
+<input checked="" class="sr-only peer" type="checkbox"/>
+<div class="w-12 h-6 bg-outline-variant peer-focus:outline-none rounded-full peer peer-checked:after:translate-x-full after:content-[''] after:absolute after:top-[2px] after:left-[2px] after:bg-surface-container-lowest after:rounded-full after:h-5 after:w-5 after:transition-all peer-checked:bg-secondary"></div>
+</div>
+</label>
+<!-- Item 3 -->
+<label class="flex items-center justify-between p-space-sm rounded-lg active:bg-surface-container-low min-h-[52px] cursor-pointer">
+<div class="flex flex-col pr-2">
+<span class="font-body-md text-body-md text-on-surface font-medium">Liberación en patio Carcelén</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Autorización de compuerta y precintado</span>
+</div>
+<div class="relative inline-flex items-center shrink-0">
+<input checked="" class="sr-only peer" type="checkbox"/>
+<div class="w-12 h-6 bg-outline-variant peer-focus:outline-none rounded-full peer peer-checked:after:translate-x-full after:content-[''] after:absolute after:top-[2px] after:left-[2px] after:bg-surface-container-lowest after:rounded-full after:h-5 after:w-5 after:transition-all peer-checked:bg-secondary"></div>
+</div>
+</label>
+<!-- Item 4 (Locked) -->
+<div class="flex items-center justify-between p-space-sm rounded-lg bg-surface-container-low min-h-[52px] opacity-75">
+<div class="flex flex-col pr-2">
+<div class="flex items-center gap-1.5">
+<span class="font-body-md text-body-md text-on-surface font-medium">Anulación de viajes iniciados</span>
+<span class="material-symbols-outlined text-[14px] text-error">lock</span>
+</div>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Restringido a Gerencia General</span>
+</div>
+<div class="relative inline-flex items-center shrink-0">
+<input class="sr-only peer" disabled="" type="checkbox"/>
+<div class="w-12 h-6 bg-surface-container-highest rounded-full cursor-not-allowed after:content-[''] after:absolute after:top-[2px] after:left-[2px] after:bg-outline after:rounded-full after:h-5 after:w-5"></div>
+</div>
+</div>
+</div>
+</div>
+<!-- Group: Aduana y Fronteras CAN -->
+<div class="rounded-xl bg-surface-container-lowest shadow-sm overflow-hidden">
+<div class="p-space-md bg-surface-container flex items-center justify-between">
+<div class="flex items-center gap-space-sm">
+<span class="material-symbols-outlined text-[20px] text-secondary">verified_user</span>
+<div>
+<h3 class="font-title-sm text-title-sm text-on-surface">Aduana y Fronteras CAN</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Pasos Huaquillas / Tumbes y Tulcán</p>
+</div>
+</div>
+<span class="font-label-sm text-label-sm px-2 py-0.5 rounded-full bg-secondary-fixed text-on-secondary-fixed font-bold">3/3 ON</span>
+</div>
+<div class="flex flex-col p-space-sm">
+<label class="flex items-center justify-between p-space-sm rounded-lg active:bg-surface-container-low min-h-[52px] cursor-pointer">
+<div class="flex flex-col pr-2">
+<span class="font-body-md text-body-md text-on-surface font-medium">Firma digital tokenizada CAN</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Homologación aduanera binacional</span>
+</div>
+<div class="relative inline-flex items-center shrink-0">
+<input checked="" class="sr-only peer" type="checkbox"/>
+<div class="w-12 h-6 bg-outline-variant peer-focus:outline-none rounded-full peer peer-checked:after:translate-x-full after:content-[''] after:absolute after:top-[2px] after:left-[2px] after:bg-surface-container-lowest after:rounded-full after:h-5 after:w-5 after:transition-all peer-checked:bg-secondary"></div>
+</div>
+</label>
+<label class="flex items-center justify-between p-space-sm rounded-lg active:bg-surface-container-low min-h-[52px] cursor-pointer">
+<div class="flex flex-col pr-2">
+<span class="font-body-md text-body-md text-on-surface font-medium">Gestión de retención SENAE/SUNAT</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Reporte de inspección no intrusiva</span>
+</div>
+<div class="relative inline-flex items-center shrink-0">
+<input checked="" class="sr-only peer" type="checkbox"/>
+<div class="w-12 h-6 bg-outline-variant peer-focus:outline-none rounded-full peer peer-checked:after:translate-x-full after:content-[''] after:absolute after:top-[2px] after:left-[2px] after:bg-surface-container-lowest after:rounded-full after:h-5 after:w-5 after:transition-all peer-checked:bg-secondary"></div>
+</div>
+</label>
+<label class="flex items-center justify-between p-space-sm rounded-lg active:bg-surface-container-low min-h-[52px] cursor-pointer">
+<div class="flex flex-col pr-2">
+<span class="font-body-md text-body-md text-on-surface font-medium">Reporte de precintos rotos</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Notificación inmediata a aseguradora</span>
+</div>
+<div class="relative inline-flex items-center shrink-0">
+<input checked="" class="sr-only peer" type="checkbox"/>
+<div class="w-12 h-6 bg-outline-variant peer-focus:outline-none rounded-full peer peer-checked:after:translate-x-full after:content-[''] after:absolute after:top-[2px] after:left-[2px] after:bg-surface-container-lowest after:rounded-full after:h-5 after:w-5 after:transition-all peer-checked:bg-secondary"></div>
+</div>
+</label>
+</div>
+</div>
+<!-- Group: Contabilidad y Pagos -->
+<div class="rounded-xl bg-surface-container-lowest shadow-sm overflow-hidden">
+<div class="p-space-md bg-surface-container flex items-center justify-between">
+<div class="flex items-center gap-space-sm">
+<span class="material-symbols-outlined text-[20px] text-secondary">payments</span>
+<div>
+<h3 class="font-title-sm text-title-sm text-on-surface">Contabilidad y Pagos</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Tarifas, fletes y viáticos de ruta</p>
+</div>
+</div>
+<span class="font-label-sm text-label-sm px-2 py-0.5 rounded-full bg-surface-container-highest text-on-surface-variant font-bold">1/2</span>
+</div>
+<div class="flex flex-col p-space-sm">
+<div class="flex items-center justify-between p-space-sm rounded-lg min-h-[52px]">
+<div class="flex flex-col pr-2">
+<div class="flex items-center gap-1.5">
+<span class="font-body-md text-body-md text-on-surface font-medium">Consulta de fletes y anticipos</span>
+<span class="px-1.5 py-0.5 rounded bg-surface-container-high text-on-surface-variant font-label-sm text-label-sm">Solo lectura</span>
+</div>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Visualización sin permisos de edición</span>
+</div>
+<div class="relative inline-flex items-center shrink-0">
+<input checked="" class="sr-only peer" type="checkbox"/>
+<div class="w-12 h-6 bg-outline-variant peer-focus:outline-none rounded-full peer peer-checked:after:translate-x-full after:content-[''] after:absolute after:top-[2px] after:left-[2px] after:bg-surface-container-lowest after:rounded-full after:h-5 after:w-5 after:transition-all peer-checked:bg-secondary"></div>
+</div>
+</div>
+<label class="flex items-center justify-between p-space-sm rounded-lg active:bg-surface-container-low min-h-[52px] cursor-pointer">
+<div class="flex flex-col pr-2">
+<span class="font-body-md text-body-md text-on-surface font-medium">Aprobar liquidación de viáticos</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Dispersión a cuentas de choferes</span>
+</div>
+<div class="relative inline-flex items-center shrink-0">
+<input class="sr-only peer" type="checkbox"/>
+<div class="w-12 h-6 bg-outline-variant peer-focus:outline-none rounded-full peer peer-checked:after:translate-x-full after:content-[''] after:absolute after:top-[2px] after:left-[2px] after:bg-surface-container-lowest after:rounded-full after:h-5 after:w-5 after:transition-all peer-checked:bg-secondary"></div>
+</div>
+</label>
+</div>
+</div>
+<!-- Group: Telemetría y Satelital -->
+<div class="rounded-xl bg-surface-container-lowest shadow-sm overflow-hidden">
+<div class="p-space-md bg-surface-container flex items-center justify-between">
+<div class="flex items-center gap-space-sm">
+<span class="material-symbols-outlined text-[20px] text-secondary">satellite_alt</span>
+<div>
+<h3 class="font-title-sm text-title-sm text-on-surface">Telemetría y Satelital</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Geocercas, parada segura y corte de ignición</p>
+</div>
+</div>
+<span class="font-label-sm text-label-sm px-2 py-0.5 rounded-full bg-secondary-fixed text-on-secondary-fixed font-bold">2/2 ON</span>
+</div>
+<div class="flex flex-col p-space-sm">
+<label class="flex items-center justify-between p-space-sm rounded-lg active:bg-surface-container-low min-h-[52px] cursor-pointer">
+<div class="flex flex-col pr-2">
+<span class="font-body-md text-body-md text-on-surface font-medium">Rastreo GPS en tiempo real</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Acceso a streaming de cabina y sensores de combustible</span>
+</div>
+<div class="relative inline-flex items-center shrink-0">
+<input checked="" class="sr-only peer" type="checkbox"/>
+<div class="w-12 h-6 bg-outline-variant peer-focus:outline-none rounded-full peer peer-checked:after:translate-x-full after:content-[''] after:absolute after:top-[2px] after:left-[2px] after:bg-surface-container-lowest after:rounded-full after:h-5 after:w-5 after:transition-all peer-checked:bg-secondary"></div>
+</div>
+</label>
+<label class="flex items-center justify-between p-space-sm rounded-lg active:bg-surface-container-low min-h-[52px] cursor-pointer">
+<div class="flex flex-col pr-2">
+<span class="font-body-md text-body-md text-on-surface font-medium">Bloqueo de motor preventivo</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Comando seguro vía satélite Iridium</span>
+</div>
+<div class="relative inline-flex items-center shrink-0">
+<input checked="" class="sr-only peer" type="checkbox"/>
+<div class="w-12 h-6 bg-outline-variant peer-focus:outline-none rounded-full peer peer-checked:after:translate-x-full after:content-[''] after:absolute after:top-[2px] after:left-[2px] after:bg-surface-container-lowest after:rounded-full after:h-5 after:w-5 after:transition-all peer-checked:bg-secondary"></div>
+</div>
+</label>
+</div>
+</div>
+</section>
+<!-- Security Operations Section -->
+<section class="mt-space-md p-space-md rounded-xl bg-surface-container-low flex flex-col gap-space-sm">
+<div class="flex items-center gap-2 mb-1">
+<span class="material-symbols-outlined text-[18px] text-on-surface-variant">admin_panel_settings</span>
+<h3 class="font-title-sm text-title-sm text-on-surface">Operaciones de Seguridad</h3>
+</div>
+<button class="w-full min-h-[46px] px-space-md rounded-lg bg-surface-container-lowest text-on-surface font-label-lg text-label-lg flex items-center justify-between active:bg-surface-container transition-colors shadow-sm" type="button">
+<div class="flex items-center gap-space-sm">
+<span class="material-symbols-outlined text-[20px] text-secondary">password</span>
+<span>Resetear Credenciales 2FA</span>
+</div>
+<span class="material-symbols-outlined text-[18px] text-outline">chevron_right</span>
+</button>
+<button class="w-full min-h-[46px] px-space-md rounded-lg bg-error-container text-on-error-container font-label-lg text-label-lg flex items-center justify-between active:opacity-90 transition-opacity" type="button">
+<div class="flex items-center gap-space-sm">
+<span class="material-symbols-outlined text-[20px]">phonelink_erase</span>
+<span>Cerrar Sesión en Todos los Terminales</span>
+</div>
+<span class="material-symbols-outlined text-[18px]">logout</span>
+</button>
+</section>
+<!-- Sticky Mobile Action Footer -->
+<div class="sticky bottom-16 left-0 right-0 z-40 mt-space-lg pt-2 pb-3 bg-surface/95 backdrop-blur-md">
+<button class="w-full min-h-[50px] px-space-lg rounded-xl bg-secondary text-on-secondary font-title-sm text-title-sm flex items-center justify-center gap-2 shadow-lg active:bg-secondary-container transition-transform active:scale-[0.99]" id="save-permissions-btn" type="button">
+<span class="material-symbols-outlined text-[20px]" id="btn-save-icon">save</span>
+<span id="btn-save-text">Guardar Cambios de Permisos</span>
+</button>
+</div>
+</div>
+<script>
+  (function() {
+    const saveBtn = document.getElementById('save-permissions-btn');
+    const saveText = document.getElementById('btn-save-text');
+    const saveIcon = document.getElementById('btn-save-icon');
+
+    if (saveBtn) {
+      saveBtn.addEventListener('click', function() {
+        // Haptic feedback if available
+        if (navigator.vibrate) {
+          navigator.vibrate([30, 50, 30]);
+        }
+
+        saveIcon.innerText = 'sync';
+        saveIcon.classList.add('animate-spin');
+        saveText.innerText = 'Sincronizando con Servidor CAN...';
+        saveBtn.disabled = true;
+
+        setTimeout(() => {
+          saveIcon.classList.remove('animate-spin');
+          saveIcon.innerText = 'task_alt';
+          saveText.innerText = '¡Permisos Actualizados en Tiempo Real!';
+          saveBtn.classList.remove('bg-secondary');
+          saveBtn.classList.add('bg-[#15803D]');
+
+          setTimeout(() => {
+            saveIcon.innerText = 'save';
+            saveText.innerText = 'Guardar Cambios de Permisos';
+            saveBtn.classList.add('bg-secondary');
+            saveBtn.classList.remove('bg-[#15803D]');
+            saveBtn.disabled = false;
+          }, 2400);
+        }, 900);
+      });
+    }
+  })();
+</script></main><nav class="fixed bottom-0 w-full z-50 pb-safe bg-surface/90 backdrop-blur-xl shadow-[0_-2px_12px_rgba(0,0,0,0.05)]" data-active-classes="text-secondary"><div class="flex justify-around items-center h-16 px-space-xs"><a class="flex-1 flex flex-col items-center justify-center h-full min-h-[44px] gap-0.5 text-on-surface-variant hover:text-on-surface transition-colors" data-path="inicio" href="#"><span class="material-symbols-outlined text-[24px]">dashboard</span><span class="font-label-sm text-label-sm truncate">Inicio</span></a><a class="flex-1 flex flex-col items-center justify-center h-full min-h-[44px] gap-0.5 text-on-surface-variant hover:text-on-surface transition-colors" data-path="disponibilidad" href="#"><span class="material-symbols-outlined text-[24px]">rv_hookup</span><span class="font-label-sm text-label-sm truncate">Disponibilidad</span></a><a class="flex-1 flex flex-col items-center justify-center h-full min-h-[44px] gap-0.5 text-on-surface-variant hover:text-on-surface transition-colors" data-path="viajes" href="#"><span class="material-symbols-outlined text-[24px]">alt_route</span><span class="font-label-sm text-label-sm truncate">Viajes</span></a><a class="flex-1 flex flex-col items-center justify-center h-full min-h-[44px] gap-0.5 text-on-surface-variant hover:text-on-surface transition-colors" data-path="contabilidad" href="#"><span class="material-symbols-outlined text-[24px]">receipt_long</span><span class="font-label-sm text-label-sm truncate">Contabilidad</span></a><a class="flex-1 flex flex-col items-center justify-center h-full min-h-[44px] gap-0.5 text-on-surface-variant hover:text-on-surface transition-colors" data-path="usuarios-y-auditoria" href="#"><span class="material-symbols-outlined text-[24px]">manage_accounts</span><span class="font-label-sm text-label-sm truncate">Menú</span></a></div></nav></body></html>
